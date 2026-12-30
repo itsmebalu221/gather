@@ -1,0 +1,112 @@
+name: gather-production
+x-runtime-environment: &runtime-env
+  NODE_ENV: production
+  DATABASE_URL: ${DATABASE_URL:?Set the runtime DATABASE_URL}
+  REDIS_URL: ${REDIS_URL:?Set REDIS_URL}
+  WEB_ORIGIN: ${WEB_ORIGIN:?Set WEB_ORIGIN}
+  SESSION_SECRET: ${SESSION_SECRET:?Set SESSION_SECRET}
+  MAIL_ENCRYPTION_KEY: ${MAIL_ENCRYPTION_KEY:?Set MAIL_ENCRYPTION_KEY}
+  SMTP_HOST: ${SMTP_HOST:?Set SMTP_HOST}
+  SMTP_PORT: ${SMTP_PORT:-587}
+  SMTP_USER: ${SMTP_USER:-}
+  SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+  MAIL_FROM: ${MAIL_FROM:?Set MAIL_FROM}
+  CASHFREE_ENV: ${CASHFREE_ENV:-sandbox}
+  CASHFREE_APP_ID: ${CASHFREE_APP_ID:-}
+  CASHFREE_SECRET_KEY: ${CASHFREE_SECRET_KEY:-}
+  CASHFREE_API_VERSION: ${CASHFREE_API_VERSION:-2025-01-01}
+  SEED_DEMO: 'false'
+  STORAGE_DRIVER: ${STORAGE_DRIVER:-local}
+  UPLOAD_DIR: /app/.local/uploads
+  AWS_REGION: ${AWS_REGION:-ap-south-1}
+  S3_BUCKET: ${S3_BUCKET:-}
+  S3_ENDPOINT: ${S3_ENDPOINT:-}
+  S3_FORCE_PATH_STYLE: ${S3_FORCE_PATH_STYLE:-false}
+  AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-}
+  AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-}
+  PLATFORM_BILLING_EMAIL: ${PLATFORM_BILLING_EMAIL:-}
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: gather_admin
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+      POSTGRES_RUNTIME_PASSWORD: ${POSTGRES_RUNTIME_PASSWORD:?Set POSTGRES_RUNTIME_PASSWORD}
+      POSTGRES_DB: gather
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./ops/init-runtime.sh:/docker-entrypoint-initdb.d/01-runtime.sh:ro
+    healthcheck:
+      test: [CMD-SHELL, 'pg_isready -U gather_admin -d gather']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  redis:
+    image: redis:7-alpine
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD:?Set REDIS_PASSWORD}
+    command: [sh, -c, 'exec redis-server --appendonly yes --requirepass "$$REDIS_PASSWORD"']
+    volumes: [redis-data:/data]
+    healthcheck:
+      test: [CMD-SHELL, 'REDISCLI_AUTH="$$REDIS_PASSWORD" redis-cli ping']
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  migrate:
+    build: {context: ., target: migrate}
+    environment:
+      DATABASE_URL: ${MIGRATION_DATABASE_URL:?Set MIGRATION_DATABASE_URL}
+    command: [sh, -c, 'npx prisma migrate deploy && psql "$$DATABASE_URL" -v ON_ERROR_STOP=1 -f /app/ops/runtime-grants.sql']
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    build: {context: ., target: api}
+    environment: *runtime-env
+    volumes: [uploads:/app/.local/uploads]
+    depends_on:
+      migrate: {condition: service_completed_successfully}
+      redis: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, node, -e, "fetch('http://127.0.0.1:4000/api/v1/ready').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 15s
+      timeout: 5s
+      retries: 10
+    init: true
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+  worker:
+    build: {context: ., target: api}
+    environment: *runtime-env
+    command: [node, apps/api/dist/worker.js]
+    depends_on:
+      api: {condition: service_healthy}
+    init: true
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+  web:
+    build: {context: ., target: web, args: {API_INTERNAL_URL: 'http://api:4000'}}
+    environment:
+      NODE_ENV: production
+      API_INTERNAL_URL: http://api:4000
+      WEB_ORIGIN: ${WEB_ORIGIN:?Set WEB_ORIGIN}
+    ports: ['127.0.0.1:3000:3000']
+    depends_on:
+      api: {condition: service_healthy}
+    init: true
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+volumes:
+  postgres-data:
+  redis-data:
+  uploads:

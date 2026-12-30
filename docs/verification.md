@@ -1,0 +1,27 @@
+# Local verification - 11 December 2026
+
+Verified on Windows with Node.js 26, PostgreSQL 19 and Chromium. Deployment containers target Node.js 22/PostgreSQL 17; CI is configured for that matrix, but its remote run is not claimed as executed here.
+
+| Check                                                          | Result                                                                                                                                        |
+| -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| API/web TypeScript                                             | Passed                                                                                                                                        |
+| API production compilation and Next optimized standalone build | Passed                                                                                                                                        |
+| Security/business-rule unit tests                              | 9 passed                                                                                                                                      |
+| PostgreSQL API integration                                     | 31 passed                                                                                                                                     |
+| Browser workflows                                              | 6 passed                                                                                                                                      |
+| Production web smoke                                           | Five public pages; no browser errors; script CSP requires nonces without unsafe-inline/unsafe-eval; three XML sitemap endpoints passed        |
+| Dependency audit                                               | 0 known production dependency vulnerabilities                                                                                                 |
+| Public API load smoke                                          | 100 requests, concurrency 8, 0 failures; p50 22 ms, p95 65 ms, p99 76 ms on this machine                                                      |
+| SMTP                                                           | Real local SMTP server accepted one message under concurrent dispatch; encrypted outbox, failure backoff and active-lease retry denial passed |
+| Backup/restore drill                                           | Custom-format backup verified, restored into a separate empty database, business/migration counts inspected, pending migration applied        |
+| Runtime DB privileges                                          | Runtime reads/audit insertion work; audit deletion, migration-table reads and schema creation denied on isolated restored database            |
+| Docker/CI/Compose configuration                                | YAML parsed; Docker containers and real Redis/BullMQ not executed locally                                                                     |
+| Ticket/invoice PDFs                                            | Generated, rendered with Poppler and visually inspected; one page each without clipping                                                       |
+
+The complete browser journey creates its own draft, edits a required choice question and session/speaker, publishes, books with a valid answer, opens the ticket portal and downloads a PDF. It removes its exact fixture afterward. Other scenarios cover public filtering, protected-route redirection, authorized workspace creation, mobile fit and billing/analytics/settings screens.
+
+API security coverage includes cross-tenant IDs and relationships, RBAC/Owner protection, CSRF/Origin checks, private discovery and file isolation, disguised SVG rejection, eight concurrent reservations against one remaining place, booking/webhook idempotency, real raw HMAC/forgery tests, amount/currency/refund mismatch, check-in duplication, approval/inventory rules, trial expiry, waitlists and refund requests. New checks cover archived question answers, invalid choices, guest email verification and internal-note privacy, sales/account limits, view deduplication/DNT, a CSV export spanning 601+ attendees, immutable tax invoices, same-prefix event/subscription invoice separation, exact settlement imports, real-reference subscription reconciliation, invitation draft/send/status, encrypted SMTP delivery, retry backoff and redacted operations.
+
+Gateway HTTP responses are mocked in API tests. No real Cashfree transaction, refund, recurring mandate, settlement account or provider mailbox was used. The Redis/BullMQ integration check is skipped unless `RUN_REDIS_TESTS=true`; CI provisions Redis and enables it. S3 bucket/IAM and deployed TLS/ingress acceptance require the operator's infrastructure. A passing build and local smoke do not certify those external systems. See [launch checklist](launch-checklist.md).
+
+Reproduce with `npm run typecheck`, `npm test`, `npm run test:integration`, `npm run test:e2e` and `npm run build`. Start the built web on port 3001 for `npm run test:production`; this smoke exercises anonymous pages against the running API. Use `npm run test:load` for the bounded discovery regression check. Production browser smoke output is saved privately under `.local/verification`.

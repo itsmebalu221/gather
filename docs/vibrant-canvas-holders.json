@@ -1,0 +1,654 @@
+[
+  {
+    "pages": [
+      "/",
+      "/admin (campaign preview)"
+    ],
+    "component": "InteractiveHero / CampaignManager",
+    "purpose": "festival campaign scene",
+    "currentImage": "/assets/themes/festival-of-lights/hero.webp",
+    "requiredTopic": "festival campaign scene",
+    "requiredDimensions": {
+      "width": 1100,
+      "height": 733
+    },
+    "aspectRatio": "1100:733",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 3:2 painting for event discovery hero. A real Indian cultural celebration at dusk, female classical dancer in crimson silk and a tabla musician in realistic proportions on the RIGHT half, ornate brass lantern and marigold garlands in foreground, radiant golden fairy lights overhead, burgundy #70263D painted environment across the whole background. Saffron, emerald clothing accents, luminous gold highlights. Focused recognizable scene with generous dark burgundy negative space on LEFT third for live HTML. No portrait likeness reference is available. Sophisticated adult editorial painting.",
+    "newAssetPath": "/assets/themes/vibrant/festival-of-lights/hero.webp",
+    "fallback": "Keep the previous decoded theme until the selected image is ready; HTML remains available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/vibrant/festival-of-lights/hero-mobile.webp",
+        "bytes": 86372
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/admin (campaign preview)"
+    ],
+    "component": "InteractiveHero / CampaignManager",
+    "purpose": "concert campaign scene",
+    "currentImage": "/assets/themes/midnight-concert/hero.webp",
+    "requiredTopic": "concert campaign scene",
+    "requiredDimensions": {
+      "width": 1100,
+      "height": 733
+    },
+    "aspectRatio": "1100:733",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 3:2 painting for a live concert hero. A realistic young adult guitarist in a cobalt jacket performing on stage with clearly accurate electric guitar and vintage microphone, drummer in background, crowd silhouettes low in frame. Main performer fills RIGHT half. Deep midnight cobalt #17233E environment on LEFT third, electric violet and magenta stage lights with golden orange highlights. Expressive energetic brushwork while musician, hands and instrument remain accurate. Stage beams and real event atmosphere. No text.",
+    "newAssetPath": "/assets/themes/vibrant/live-concert/hero.webp",
+    "fallback": "Keep the previous decoded theme until the selected image is ready; HTML remains available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/vibrant/live-concert/hero-mobile.webp",
+        "bytes": 80976
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/admin (campaign preview)"
+    ],
+    "component": "InteractiveHero / CampaignManager",
+    "purpose": "carnival campaign scene",
+    "currentImage": "/assets/themes/celebration-carnival/hero.webp",
+    "requiredTopic": "carnival campaign scene",
+    "requiredDimensions": {
+      "width": 1100,
+      "height": 733
+    },
+    "aspectRatio": "1100:733",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 3:2 editorial painting of a real outdoor music and culture carnival. Adult friends walking past colorful festival stalls, a live stage, ribbons and bunting overhead. Dominant rich burnt coral #AA352F background on LEFT third for HTML, vivid vermilion, golden yellow, cobalt and emerald supporting pigments. Main recognizable people and scene occupy RIGHT two thirds. Mature sophisticated oil painting, realistic bodies, vibrant joyful public festival atmosphere, no cartoon balloons as substitute for event scene.",
+    "newAssetPath": "/assets/themes/vibrant/color-carnival/hero.webp",
+    "fallback": "Keep the previous decoded theme until the selected image is ready; HTML remains available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/vibrant/color-carnival/hero-mobile.webp",
+        "bytes": 112824
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/admin (campaign preview)"
+    ],
+    "component": "InteractiveHero / CampaignManager",
+    "purpose": "winter campaign scene",
+    "currentImage": "/assets/themes/winter-wonderland/hero.webp",
+    "requiredTopic": "winter campaign scene",
+    "requiredDimensions": {
+      "width": 1100,
+      "height": 733
+    },
+    "aspectRatio": "1100:733",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 3:2 editorial oil painting of an evening winter celebration market, adult friends in coats beside a real festive evergreen tree, crimson and gold ornaments, strings of luminous warm lights, a small live acoustic performance, light snowfall. RIGHT two thirds recognizable festive scenery, LEFT third deep pine #143F37 negative space for HTML. Rich crimson, antique gold, luminous ivory highlights and deep pine shadows. Accurate human proportions, sophisticated atmospheric impasto, no cartoon Santa or abstract still life.",
+    "newAssetPath": "/assets/themes/vibrant/winter-celebration/hero.webp",
+    "fallback": "Keep the previous decoded theme until the selected image is ready; HTML remains available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/vibrant/winter-celebration/hero-mobile.webp",
+        "bytes": 103326
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/events/[slug]",
+      "/app/bookings",
+      "/app/tickets",
+      "/org/[slug]/events"
+    ],
+    "component": "CategoryTile / EventPoster / EventArt",
+    "purpose": "Arts & Culture",
+    "currentImage": "/assets/artwork/categories/art.webp",
+    "requiredTopic": "Arts & Culture",
+    "requiredDimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "aspectRatio": "512:512",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Square 1:1 composition for category tile. A classical Indian dancer performing beside a tabla musician on a real theatre stage, accurate traditional crimson and emerald clothing, marigold garlands, dramatic gold spotlights, cobalt backdrop. Dancer and instrument dominate and stay fully recognizable at a 100px thumbnail. Primary topic occupies 75% of image, no excessive empty space, realistic scene, no unrelated floating objects. Topic: Arts & Culture.",
+    "newAssetPath": "/assets/artwork/vibrant/categories/art.webp",
+    "fallback": "Category-matched generated painting only when organizer coverImage is absent",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/categories/art-small.webp",
+        "bytes": 24082
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/events/[slug]",
+      "/app/bookings",
+      "/app/tickets",
+      "/org/[slug]/events"
+    ],
+    "component": "CategoryTile / EventPoster / EventArt",
+    "purpose": "Community",
+    "currentImage": "/assets/artwork/collections/group.webp",
+    "requiredTopic": "Community",
+    "requiredDimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "aspectRatio": "512:512",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Square 1:1 composition for category tile. A diverse group of adult neighbors sharing a meal and conversation around one long outdoor community table, two people warmly greeting in foreground, small real neighborhood gathering, rich teal and vermilion with golden lights. Immediately reads as people gathering. Primary topic occupies 75% of image, no excessive empty space, realistic scene, no unrelated floating objects. Topic: Community.",
+    "newAssetPath": "/assets/artwork/vibrant/categories/community.webp",
+    "fallback": "Category-matched generated painting only when organizer coverImage is absent",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/categories/community-small.webp",
+        "bytes": 26064
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/events/[slug]",
+      "/app/bookings",
+      "/app/tickets",
+      "/org/[slug]/events"
+    ],
+    "component": "CategoryTile / EventPoster / EventArt",
+    "purpose": "Conferences",
+    "currentImage": "/assets/artwork/categories/business.webp",
+    "requiredTopic": "Conferences",
+    "requiredDimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "aspectRatio": "512:512",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Square 1:1 composition for category tile. A professional woman speaker holding a microphone at a podium facing seated adult business attendees, recognizable large presentation stage and auditorium. Deep cobalt, warm amber, restrained teal, realistic conference activity. Primary topic occupies 75% of image, no excessive empty space, realistic scene, no unrelated floating objects. Topic: Conferences.",
+    "newAssetPath": "/assets/artwork/vibrant/categories/business.webp",
+    "fallback": "Category-matched generated painting only when organizer coverImage is absent",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/categories/business-small.webp",
+        "bytes": 22486
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/events/[slug]",
+      "/app/bookings",
+      "/app/tickets",
+      "/org/[slug]/events"
+    ],
+    "component": "CategoryTile / EventPoster / EventArt",
+    "purpose": "Networking",
+    "currentImage": "/assets/artwork/collections/group.webp",
+    "requiredTopic": "Networking",
+    "requiredDimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "aspectRatio": "512:512",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Square 1:1 composition for category tile. Three realistic adult professionals in smart casual clothes greeting one another, a clear handshake in foreground, other attendees conversing at a networking reception, cobalt suits, vermilion wall, emerald accents, golden directional light. Hands anatomically correct. Primary topic occupies 75% of image, no excessive empty space, realistic scene, no unrelated floating objects. Topic: Networking.",
+    "newAssetPath": "/assets/artwork/vibrant/categories/networking.webp",
+    "fallback": "Category-matched generated painting only when organizer coverImage is absent",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/categories/networking-small.webp",
+        "bytes": 22212
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/events/[slug]",
+      "/app/bookings",
+      "/app/tickets",
+      "/org/[slug]/events"
+    ],
+    "component": "CategoryTile / EventPoster / EventArt",
+    "purpose": "Webinars",
+    "currentImage": "/assets/artwork/categories/tech.webp",
+    "requiredTopic": "Webinars",
+    "requiredDimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "aspectRatio": "512:512",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Square 1:1 composition for category tile. A close recognizable open laptop showing an online webinar: one professional presenter large on screen and a row of smaller participant windows with no interface text. In foreground a person wearing headphones watches and takes notes in a notebook. Cobalt and violet, warm golden light. Primary topic occupies 75% of image, no excessive empty space, realistic scene, no unrelated floating objects. Topic: Webinars.",
+    "newAssetPath": "/assets/artwork/vibrant/categories/webinar.webp",
+    "fallback": "Category-matched generated painting only when organizer coverImage is absent",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/categories/webinar-small.webp",
+        "bytes": 22810
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/events/[slug]",
+      "/app/bookings",
+      "/app/tickets",
+      "/org/[slug]/events"
+    ],
+    "component": "CategoryTile / EventPoster / EventArt",
+    "purpose": "Workshops",
+    "currentImage": "/assets/artwork/categories/workshop.webp",
+    "requiredTopic": "Workshops",
+    "requiredDimensions": {
+      "width": 512,
+      "height": 512
+    },
+    "aspectRatio": "512:512",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Square 1:1 composition for category tile. Two adults learning pottery at a real ceramics workshop, hands shaping a recognizable clay bowl on a pottery wheel, teacher demonstrating nearby, brushes and finished bowls on workbench. Accurate hands, rich turquoise wall, terracotta clay and golden yellow light. Primary topic occupies 75% of image, no excessive empty space, realistic scene, no unrelated floating objects. Topic: Workshops.",
+    "newAssetPath": "/assets/artwork/vibrant/categories/workshop.webp",
+    "fallback": "Category-matched generated painting only when organizer coverImage is absent",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/categories/workshop-small.webp",
+        "bytes": 24742
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/ (feed-dependent and scheduled campaign banners)"
+    ],
+    "component": "ConsumerHome / Illustration / PaintedArtwork",
+    "purpose": "weekend editorial collection",
+    "currentImage": "/assets/artwork/collections/weekend.webp",
+    "requiredTopic": "weekend editorial collection",
+    "requiredDimensions": {
+      "width": 1200,
+      "height": 600
+    },
+    "aspectRatio": "1200:600",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 2:1 editorial event collection banner. Friends enjoying a live outdoor weekend street festival, foreground two adults laughing near a food stall, a small musician stage further right. Royal cobalt dominant, coral and golden amber highlights. Main event scene on RIGHT 65 percent, LEFT 35 percent is a deep dark tone of dominant color reserved for live HTML text. Strong recognizable subjects, no empty cream background. Composition must also work in a narrow banner. No text.",
+    "newAssetPath": "/assets/artwork/vibrant/collections/weekend.webp",
+    "fallback": "Live HTML link and copy remain available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/collections/weekend-small.webp",
+        "bytes": 54734
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/ (feed-dependent and scheduled campaign banners)"
+    ],
+    "component": "ConsumerHome / Illustration / PaintedArtwork",
+    "purpose": "music editorial collection",
+    "currentImage": "/assets/artwork/collections/music.webp",
+    "requiredTopic": "music editorial collection",
+    "requiredDimensions": {
+      "width": 1200,
+      "height": 600
+    },
+    "aspectRatio": "1200:600",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 2:1 editorial event collection banner. A realistic guitarist performing on a live stage with a microphone, accurate electric guitar, seated audience silhouettes, cobalt and vermilion with warm stage spotlights. Main event scene on RIGHT 65 percent, LEFT 35 percent is a deep dark tone of dominant color reserved for live HTML text. Strong recognizable subjects, no empty cream background. Composition must also work in a narrow banner. No text.",
+    "newAssetPath": "/assets/artwork/vibrant/collections/music.webp",
+    "fallback": "Live HTML link and copy remain available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/collections/music-small.webp",
+        "bytes": 35324
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/ (feed-dependent and scheduled campaign banners)"
+    ],
+    "component": "ConsumerHome / Illustration / PaintedArtwork",
+    "purpose": "campus editorial collection",
+    "currentImage": "/assets/artwork/collections/campus.webp",
+    "requiredTopic": "campus editorial collection",
+    "requiredDimensions": {
+      "width": 1200,
+      "height": 600
+    },
+    "aspectRatio": "1200:600",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 2:1 editorial event collection banner. Real young adult university students at a campus festival, college building, performance stage and event stalls, bunting, golden yellow dominant with cobalt, emerald and coral. Main event scene on RIGHT 65 percent, LEFT 35 percent is a deep dark tone of dominant color reserved for live HTML text. Strong recognizable subjects, no empty cream background. Composition must also work in a narrow banner. No text.",
+    "newAssetPath": "/assets/artwork/vibrant/collections/campus.webp",
+    "fallback": "Live HTML link and copy remain available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/collections/campus-small.webp",
+        "bytes": 56708
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/ (feed-dependent and scheduled campaign banners)"
+    ],
+    "component": "ConsumerHome / Illustration / PaintedArtwork",
+    "purpose": "tech editorial collection",
+    "currentImage": "/assets/artwork/collections/tech.webp",
+    "requiredTopic": "tech editorial collection",
+    "requiredDimensions": {
+      "width": 1200,
+      "height": 600
+    },
+    "aspectRatio": "1200:600",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 2:1 editorial event collection banner. Young adult software developers collaborating around recognizable laptops at a hackathon, keyboards, coding screens with abstract code strokes but no legible text, cobalt and emerald with golden yellow and violet. Main event scene on RIGHT 65 percent, LEFT 35 percent is a deep dark tone of dominant color reserved for live HTML text. Strong recognizable subjects, no empty cream background. Composition must also work in a narrow banner. No text.",
+    "newAssetPath": "/assets/artwork/vibrant/collections/tech.webp",
+    "fallback": "Live HTML link and copy remain available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/collections/tech-small.webp",
+        "bytes": 51652
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/ (feed-dependent and scheduled campaign banners)"
+    ],
+    "component": "ConsumerHome / Illustration / PaintedArtwork",
+    "purpose": "comedy editorial collection",
+    "currentImage": "/assets/artwork/collections/comedy.webp",
+    "requiredTopic": "comedy editorial collection",
+    "requiredDimensions": {
+      "width": 1200,
+      "height": 600
+    },
+    "aspectRatio": "1200:600",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 2:1 editorial event collection banner. A realistic stand-up comedian holding a wired microphone, red velvet curtain, warm yellow spotlight and audience silhouettes. Crimson dominant with burnt orange and deep navy. Main event scene on RIGHT 65 percent, LEFT 35 percent is a deep dark tone of dominant color reserved for live HTML text. Strong recognizable subjects, no empty cream background. Composition must also work in a narrow banner. No text.",
+    "newAssetPath": "/assets/artwork/vibrant/collections/comedy.webp",
+    "fallback": "Live HTML link and copy remain available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/collections/comedy-small.webp",
+        "bytes": 24498
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/ (feed-dependent and scheduled campaign banners)"
+    ],
+    "component": "ConsumerHome / Illustration / PaintedArtwork",
+    "purpose": "group editorial collection",
+    "currentImage": "/assets/artwork/collections/group.webp",
+    "requiredTopic": "group editorial collection",
+    "requiredDimensions": {
+      "width": 1200,
+      "height": 600
+    },
+    "aspectRatio": "1200:600",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 2:1 editorial event collection banner. A diverse adult group of friends greeting one another at a community event, expressive joyful faces and accurate hands, real public gathering, teal, coral and golden highlights. Main event scene on RIGHT 65 percent, LEFT 35 percent is a deep dark tone of dominant color reserved for live HTML text. Strong recognizable subjects, no empty cream background. Composition must also work in a narrow banner. No text.",
+    "newAssetPath": "/assets/artwork/vibrant/collections/group.webp",
+    "fallback": "Live HTML link and copy remain available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/collections/group-small.webp",
+        "bytes": 43516
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/ (feed-dependent and scheduled campaign banners)"
+    ],
+    "component": "ConsumerHome / Illustration / PaintedArtwork",
+    "purpose": "free editorial collection",
+    "currentImage": "/assets/artwork/collections/free.webp",
+    "requiredTopic": "free editorial collection",
+    "requiredDimensions": {
+      "width": 1200,
+      "height": 600
+    },
+    "aspectRatio": "1200:600",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Landscape 2:1 editorial event collection banner. An inviting public outdoor live performance in a city park, adults gathered on picnic blankets facing a small stage, emerald greenery, cobalt shadows, vivid vermilion and warm gold highlights. No money symbols or ticket prices. Main event scene on RIGHT 65 percent, LEFT 35 percent is a deep dark tone of dominant color reserved for live HTML text. Strong recognizable subjects, no empty cream background. Composition must also work in a narrow banner. No text.",
+    "newAssetPath": "/assets/artwork/vibrant/collections/free.webp",
+    "fallback": "Live HTML link and copy remain available",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/vibrant/collections/free-small.webp",
+        "bytes": 53318
+      }
+    ]
+  },
+  {
+    "pages": [
+      "/"
+    ],
+    "component": "DecorativeCanopy / InteractiveLight",
+    "purpose": "Recognizable physical bulb body; dynamic illumination is a separate layer",
+    "currentImage": "/assets/decorations/bulb.webp",
+    "requiredTopic": "Recognizable physical bulb body; dynamic illumination is a separate layer",
+    "requiredDimensions": {
+      "width": 160,
+      "height": 220
+    },
+    "aspectRatio": "160:220",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. A SINGLE unlit vintage hanging Edison light bulb, accurate amber glass pear-shaped body, brass socket at top, clearly visible dark tungsten filament inside, no wire needed outside image. Front view, isolated transparent background, tightly centered vertical 2:3 composition. Body remains recognizable with light off. No surrounding glow, no cast background shadow. Rich golden amber glass, realistic oil-painted brushwork on its edges.",
+    "newAssetPath": "/assets/decorations/vibrant/bulb.webp",
+    "fallback": "SVG filament and CSS light layers; these are lighting geometry, not replacements for a painting",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/"
+    ],
+    "component": "DecorativeCanopy / InteractiveLight",
+    "purpose": "Recognizable physical lantern body; dynamic illumination is a separate layer",
+    "currentImage": "/assets/decorations/lantern.webp",
+    "requiredTopic": "Recognizable physical lantern body; dynamic illumination is a separate layer",
+    "requiredDimensions": {
+      "width": 160,
+      "height": 220
+    },
+    "aspectRatio": "160:220",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. A SINGLE ornate hanging Indian brass lantern, crimson and amber colored glass panes, clear brass handle and socket, dark unlit inner candle area. Accurate traditional lantern physical structure, front view vertical 2:3 isolated transparent background, tightly framed. No surrounding glow, no floor. Rich antique gold metal highlights, detailed focal areas, impasto brushwork.",
+    "newAssetPath": "/assets/decorations/vibrant/lantern.webp",
+    "fallback": "SVG filament and CSS light layers; these are lighting geometry, not replacements for a painting",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/"
+    ],
+    "component": "DecorativeCanopy / InteractiveLight",
+    "purpose": "Recognizable physical ornament body; dynamic illumination is a separate layer",
+    "currentImage": "/assets/decorations/ornament.webp",
+    "requiredTopic": "Recognizable physical ornament body; dynamic illumination is a separate layer",
+    "requiredDimensions": {
+      "width": 160,
+      "height": 220
+    },
+    "aspectRatio": "160:220",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. A SINGLE sophisticated festive glass ornament globe with crimson, emerald and gold painted detailing, gold metal cap and small hanging loop. Front view vertical 2:3 isolated transparent background. Opaque rich crimson globe remains recognizable off. No background, no external glow. Fine expressive brushwork and directional highlights.",
+    "newAssetPath": "/assets/decorations/vibrant/ornament.webp",
+    "fallback": "SVG filament and CSS light layers; these are lighting geometry, not replacements for a painting",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/app/bookings",
+      "/org/[slug]"
+    ],
+    "component": "ConsumerEmpty / Empty / booking confirmation",
+    "purpose": "empty-calendar",
+    "currentImage": "/assets/artwork/empty-states/empty-calendar.webp",
+    "requiredTopic": "empty-calendar",
+    "requiredDimensions": {
+      "width": 640,
+      "height": 640
+    },
+    "aspectRatio": "640:640",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. A real physical open calendar on a desk beside one bright vermilion admission ticket with NO text and a small cobalt pencil. All calendar page squares blank. A clear calendar for no upcoming plans. Central still life, square composition, deep cobalt desk, golden directional light, rich oil-painted surfaces.",
+    "newAssetPath": "/assets/artwork/vibrant/empty-states/empty-calendar.webp",
+    "fallback": "Live explanatory text and action",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/saved"
+    ],
+    "component": "ConsumerEmpty / Empty / booking confirmation",
+    "purpose": "saved",
+    "currentImage": "/assets/artwork/empty-states/saved.webp",
+    "requiredTopic": "saved",
+    "requiredDimensions": {
+      "width": 640,
+      "height": 640
+    },
+    "aspectRatio": "640:640",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. A realistic empty event scrapbook open on a desk with a crimson ribbon bookmark, one plain unprinted gold admission ticket beside it and a small blue pen. Recognizable saving memories and future plans. Square composition, rich cobalt desk and burgundy shadows, golden highlights. No text or diagrams.",
+    "newAssetPath": "/assets/artwork/vibrant/empty-states/saved.webp",
+    "fallback": "Live explanatory text and action",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/events",
+      "/ (search suggestions)"
+    ],
+    "component": "ConsumerEmpty / Empty / booking confirmation",
+    "purpose": "search",
+    "currentImage": "/assets/artwork/empty-states/search.webp",
+    "requiredTopic": "search",
+    "requiredDimensions": {
+      "width": 640,
+      "height": 640
+    },
+    "aspectRatio": "640:640",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. A large realistic brass magnifying glass resting over a blank cream admission ticket on a deep cobalt desk, the lens and handle clearly recognizable. Central strong simple recognizable composition for no search results, golden highlights, vermilion accent. No lettering.",
+    "newAssetPath": "/assets/artwork/vibrant/empty-states/search.webp",
+    "fallback": "Live explanatory text and action",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/app/bookings",
+      "/app/tickets (confirmation)"
+    ],
+    "component": "ConsumerEmpty / Empty / booking confirmation",
+    "purpose": "confirmation",
+    "currentImage": "/assets/artwork/empty-states/confirmation.webp",
+    "requiredTopic": "confirmation",
+    "requiredDimensions": {
+      "width": 640,
+      "height": 640
+    },
+    "aspectRatio": "640:640",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Two realistic rich crimson and cobalt paper event admission tickets with perforated edges and no writing beside a small gold confetti ribbon. Clearly communicates event booking celebration. Square composition, deep teal background, luminous golden highlights, detailed paper textures, no logos no checkmark text.",
+    "newAssetPath": "/assets/artwork/vibrant/empty-states/confirmation.webp",
+    "fallback": "Live explanatory text and action",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/login",
+      "/register",
+      "/onboarding"
+    ],
+    "component": "Auth / Onboarding",
+    "purpose": "onboarding",
+    "currentImage": "/assets/artwork/onboarding/welcome.webp",
+    "requiredTopic": "onboarding",
+    "requiredDimensions": {
+      "width": 640,
+      "height": 960
+    },
+    "aspectRatio": "640:960",
+    "prompt": "Create a premium contemporary expressive oil painting with rich impasto brushwork, thick visible paint strokes, layered pigment textures, realistic subject proportions, recognizable objects, sophisticated editorial composition, vibrant saturated colors, dramatic directional lighting, rich dark shadows, luminous highlights, strong subject separation, painterly edges, controlled visual detail and handcrafted artistic depth. The subject must be immediately identifiable and accurately represent the specified topic. Use bright complementary colors without artificial neon. Traditional expressive oil-painted realism combined with modern commercial editorial art direction. No text, logos, watermarks, vector illustration, washed-out pastel colors, plastic 3D render, abstract substitute, distorted anatomy, extra limbs, blurry subjects, or stock-photo appearance. Portrait 2:3 expressive oil painting of an inviting live event entrance: adult friends walking through a theatre doorway toward a warmly lit stage, crimson velvet curtains, golden festoon bulbs, cobalt jackets, lush burgundy shadows. The doorway and people dominate. Visually says enter a world of experiences. No text or signage.",
+    "newAssetPath": "/assets/artwork/vibrant/onboarding/welcome.webp",
+    "fallback": "Live explanatory text and action",
+    "generationStatus": "generated; optimized; installed",
+    "derivatives": []
+  },
+  {
+    "pages": [
+      "/",
+      "/events",
+      "/events/[slug]",
+      "/app",
+      "/org/[slug]"
+    ],
+    "component": "EventPoster",
+    "purpose": "Authentic organizer event media",
+    "currentImage": "event.coverImage",
+    "requiredTopic": "Actual event",
+    "fallback": "Category-matched painting",
+    "generationStatus": "preserved; never replaced by fictional artwork"
+  },
+  {
+    "pages": [
+      "/",
+      "/organizations/[slug]",
+      "/org/[slug]/settings"
+    ],
+    "component": "OrganizerHighlight / organization settings",
+    "purpose": "Organization identity",
+    "currentImage": "organization.logo",
+    "requiredTopic": "Actual organization logo",
+    "fallback": "Existing organization initials",
+    "generationStatus": "preserved"
+  },
+  {
+    "pages": [
+      "/app/tickets",
+      "/app/bookings/[id]"
+    ],
+    "component": "DigitalTicket",
+    "purpose": "Scannable QR credential",
+    "currentImage": "authenticated ticket QR response",
+    "requiredTopic": "Actual ticket",
+    "fallback": "Authenticated ticket error state",
+    "generationStatus": "preserved; not decorative"
+  },
+  {
+    "pages": [
+      "all routes"
+    ],
+    "component": "Logo / navigation / form icons",
+    "purpose": "Gather brand and functional symbols",
+    "currentImage": "Existing code-native logo and Lucide icons",
+    "requiredTopic": "Functional UI",
+    "fallback": "Accessible labels",
+    "generationStatus": "preserved; vector icons are appropriate functional graphics"
+  }
+]

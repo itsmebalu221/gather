@@ -1,0 +1,816 @@
+/* Shared reading and interaction defaults */
+:root {
+  --control-edge: #958d8d;
+  --ui-ease: cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+html {
+  scroll-padding-block: 90px 30px;
+}
+:where(input, textarea)::placeholder {
+  color: #686265;
+  opacity: 1;
+}
+.field :is(input:not([type='radio'], [type='checkbox']), select, textarea),
+.account-select select,
+.toolbar select,
+.search-input {
+  border-color: var(--control-edge);
+  min-height: 44px;
+}
+.field > span {
+  color: var(--text-primary);
+  font-size: 14px;
+  font-weight: 600;
+}
+.field small,
+.form-section > p,
+.page-note,
+.panel-header p,
+.page-heading p,
+.field-error,
+.notice {
+  font-size: 13px;
+  line-height: 1.55;
+}
+.field small {
+  color: var(--text-secondary);
+}
+.field .field-error,
+.field-error {
+  color: var(--brand-hover);
+}
+.field :is(input, textarea, select):focus,
+.account-select select:focus,
+.search-input:focus-within {
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px var(--brand-soft);
+}
+.field input[readonly] {
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+}
+:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 3px;
+}
+.button.secondary {
+  border-color: #bcb4b4;
+  color: var(--text-primary);
+}
+.button.secondary:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--surface-warm);
+}
+.button.primary:hover {
+  background: var(--brand-hover);
+}
+.icon-button {
+  color: #51494c;
+  min-width: 38px;
+  min-height: 38px;
+}
+.icon-button:hover {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+.text-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.toast {
+  border-radius: 12px;
+  padding: 10px 14px;
+  box-shadow: 0 6px 24px #24131f1f;
+}
+.toast button {
+  display: grid;
+  place-items: center;
+  min-height: 32px;
+  min-width: 32px;
+}
+.toast > svg {
+  color: var(--success);
+  flex-shrink: 0;
+}
+.toast-error > svg {
+  color: var(--error);
+}
+.badge.green {
+  color: #145c40;
+  background: #e5f6ef;
+}
+.badge.amber {
+  color: #724605;
+  background: #fff3da;
+}
+.badge.red {
+  color: #972238;
+  background: #ffedef;
+}
+.badge.neutral {
+  color: #51455b;
+  background: #f4f0f8;
+}
+.badge {
+  font-size: 12px;
+  font-weight: 600;
+}
+.consumer-shell:not(:has(.consumer-masthead)) .consumer-header,
+.consumer-subnav {
+  background: var(--surface);
+  border-color: var(--border);
+}
+.consumer-header .global-search {
+  border-color: #b7b0af;
+}
+.consumer-header .location-picker {
+  border-color: var(--border);
+}
+.consumer-header .consumer-avatar {
+  background: var(--brand-soft);
+  border-color: #ead2d7;
+  color: var(--brand);
+}
+.consumer-header .location-picker small,
+.consumer-footer p,
+.consumer-footer > span,
+.consumer-subnav .organizer-link,
+.consumer-account-menu > small,
+.auth-visual-footer,
+.auth-form .demo-hint,
+.auth-form .field small,
+.auth-form a:not(.button),
+.digital-ticket-type,
+.ticket-reference,
+.plan-price small,
+.plan-card ul li,
+.data-footer,
+.tabs button,
+.chart-tabs button,
+.plan-banner,
+.nav-group-label {
+  font-size: 12px;
+}
+.consumer-footer nav,
+.consumer-account-menu > a,
+.consumer-account-menu > button {
+  font-size: 14px;
+}
+.consumer-account-menu {
+  max-height: calc(100dvh - 130px);
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+.consumer-account-menu > :is(button, a):not(.button):hover {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+.consumer-footer nav a:hover,
+.consumer-subnav a:hover {
+  color: var(--brand);
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-subnav a:hover {
+  color: var(--stage-accent);
+}
+.consumer-shell .market-card-info h3 a:hover,
+.consumer-shell .market-card-info h3 a:focus-visible {
+  color: var(--brand);
+}
+.market-event-card .poster-topline {
+  font-size: 11px;
+}
+.save-event {
+  min-width: 40px;
+  min-height: 40px;
+}
+.save-event:focus-visible {
+  outline-offset: -4px;
+}
+.consumer-shell .event-date-line {
+  color: #53484b !important;
+}
+.consumer-shell .event-location,
+.consumer-shell .market-price span,
+.consumer-shell .event-date-line > span {
+  font-size: 12px;
+}
+.consumer-shell .event-date-line > span {
+  max-width: 100px;
+}
+.discovery-paper :is(.interest-section, .city-discovery) > h2 {
+  font-size: 25px;
+  letter-spacing: -0.65px;
+  margin-bottom: 16px;
+  line-height: 1.25;
+  font-weight: 750;
+}
+.living-canvas .discovery-paper .canvas-discovery-content > * + * {
+  margin-top: 32px;
+}
+.living-canvas .city-discovery button {
+  background: white;
+}
+.living-canvas .discovery-promos .discovery-promo {
+  min-height: 160px;
+  padding: 20px 26px;
+}
+.living-canvas .discovery-promos .discovery-promo > img {
+  height: 145px;
+}
+.living-canvas .promo-free {
+  background: #fff1c8;
+}
+.living-canvas .promo-minds {
+  background: #eee8fb;
+}
+.living-canvas .program-filters {
+  gap: 8px;
+}
+.upcoming-program .market-section-heading {
+  gap: 16px;
+}
+.program-filters button {
+  font-weight: 600;
+}
+.program-filters button[aria-pressed='true'] {
+  color: var(--brand-hover);
+  background: var(--brand-soft);
+  border-color: var(--brand);
+}
+.program-filters button:focus-visible {
+  outline-offset: 1px;
+}
+.program-controls button:disabled {
+  opacity: 0.62;
+}
+.card-ticket .ticket-date {
+  font-size: 12px;
+}
+.card-ticket .market-price strong {
+  font-size: 18px;
+}
+.card-ticket .event-date-line {
+  flex-wrap: wrap;
+}
+.card-ticket .event-date-line time {
+  font-size: 12px;
+}
+.market-card-info .event-location {
+  color: var(--text-secondary);
+}
+/* Personal account */
+.consumer-account-layout {
+  grid-template-columns: 218px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 60px);
+  max-width: 1232px;
+}
+.consumer-account-sidebar {
+  padding-right: 20px;
+}
+.account-identity {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 4px 20px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.account-identity > span,
+.account-workspace .workspace-symbol {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-size: 15px;
+  font-weight: 700;
+  font-family: var(--font-sans);
+}
+.account-identity strong,
+.account-identity small {
+  display: block;
+}
+.account-identity small {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.account-select {
+  display: none;
+}
+.consumer-account-sidebar nav a {
+  font-size: 14px;
+  padding-inline: 12px;
+  gap: 12px;
+  color: #514b4e;
+}
+.consumer-account-sidebar nav a:hover {
+  background: var(--surface-subtle);
+}
+.consumer-account-sidebar nav a[aria-current='page'] {
+  color: var(--brand);
+  background: var(--brand-soft);
+}
+.consumer-account-content .page-heading p {
+  font-size: 14px;
+  max-width: none;
+}
+.consumer-account-content .page-heading {
+  margin-bottom: 24px;
+}
+.consumer-account-content .page-heading .button {
+  font-size: 14px;
+}
+.account-sections {
+  display: grid;
+  gap: 18px;
+}
+.account-panel,
+.profile-section .form-section {
+  padding: 20px 24px;
+  border: 1px solid #e6e1de;
+  border-radius: 14px;
+  background: white;
+  box-shadow: 0 2px 6px #29161f05;
+  min-width: 0;
+}
+.account-panel h2,
+.profile-section .form-section h2 {
+  font-size: 18px;
+  letter-spacing: -0.35px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 4px;
+}
+.account-panel h2 svg,
+.profile-section h2 svg,
+.account-workspace > svg {
+  color: var(--brand);
+}
+.profile-section .form-section h2 {
+  margin-bottom: 22px;
+}
+.account-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: center;
+  padding-block: 15px;
+  border-bottom: 1px solid var(--border);
+  overflow-wrap: anywhere;
+}
+.account-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+.account-row strong {
+  font-weight: 600;
+  font-size: 15px;
+}
+.account-panel p {
+  font-size: 13px;
+  margin: 3px 0 0;
+  line-height: 1.6;
+  color: #5f575a;
+}
+.account-row > :is(.badge, .button, .text-link) {
+  flex-shrink: 0;
+}
+.account-row .button {
+  min-height: 42px;
+  font-size: 13px;
+}
+.account-row .badge {
+  margin-left: 5px;
+}
+.account-panel .text-link {
+  font-size: 14px;
+  min-height: 40px;
+  font-weight: 600;
+}
+.account-panel > .text-link {
+  margin-top: 8px;
+}
+.account-workspace {
+  justify-content: flex-start;
+  gap: 14px;
+}
+.account-workspace > svg {
+  margin-left: auto;
+}
+.account-workspace:hover strong {
+  color: var(--brand);
+}
+.session-count {
+  display: inline-flex;
+  justify-content: center;
+  min-width: 24px;
+  line-height: 24px;
+  background: var(--surface-subtle);
+  border-radius: 30px;
+  padding-inline: 7px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.device-summary {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.device-summary > svg {
+  flex-shrink: 0;
+  color: var(--text-secondary);
+}
+.account-panel .session-list .account-row {
+  padding-block: 13px;
+}
+.session-list:has(+ .more-sessions) .account-row:last-child {
+  border-bottom: 1px solid var(--border);
+}
+.account-panel .more-sessions {
+  margin-bottom: -8px;
+}
+.profile-section {
+  max-width: 780px;
+}
+.profile-section .field input {
+  min-height: 48px;
+  font-size: 15px;
+}
+.profile-section .form-actions {
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+}
+/* Workspace */
+.workspace-shell {
+  --muted: var(--text-secondary);
+  background: #f8f7f7;
+}
+.workspace-content,
+.workspace-main,
+.workspace-topbar,
+.workspace-shell
+  :is(
+    .detail-grid,
+    .form-grid,
+    .settings-grid,
+    .page-heading,
+    .panel,
+    .toolbar,
+    .panel-header,
+    .field,
+    .heading-actions
+  )
+  > * {
+  min-width: 0;
+}
+.workspace-main {
+  overflow-wrap: anywhere;
+}
+.workspace-main :is(.toolbar-controls, .heading-actions, .panel-header, .form-actions) {
+  flex-wrap: wrap;
+}
+.workspace-shell .sidebar-nav a.active,
+.workspace-shell .nav-item.active {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+.workspace-shell .nav-item {
+  font-size: 14px;
+  min-height: 40px;
+  color: #50484c;
+}
+.workspace-shell .nav-item:hover {
+  background: var(--surface-subtle);
+  color: var(--brand);
+}
+.workspace-shell .page-heading p,
+.workspace-shell .page-note,
+.workspace-shell .panel-header p,
+.workspace-shell table td {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.workspace-shell .heading-actions .button {
+  font-size: 13px;
+  min-height: 40px;
+}
+.workspace-shell .panel-header h2 {
+  font-size: 17px;
+}
+.workspace-shell .breadcrumbs,
+.workspace-shell .topbar-search,
+.workspace-shell .stat-foot,
+.workspace-shell .workspace-switcher small,
+.workspace-shell .profile-button small {
+  font-size: 12px;
+}
+.workspace-shell table th,
+.consumer-account-content table th {
+  font-size: 12px;
+  color: #564f53;
+}
+.table-wrap:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: -3px;
+}
+.workspace-shell .table-wrap,
+.consumer-account-content .table-wrap {
+  overscroll-behavior-inline: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #a09999 transparent;
+}
+.workspace-shell :is(.form-grid, .settings-grid) {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.form-grid > .field {
+  margin-bottom: 0;
+}
+.form-grid {
+  margin-bottom: 18px;
+}
+.sidebar:not(.open) .profile-button small {
+  color: var(--text-secondary);
+}
+.admin-shell .sidebar .profile-button small,
+.admin-shell .sidebar .workspace-switcher small,
+.admin-shell .sidebar .nav-group-label {
+  color: #e1dae7;
+}
+@media (max-width: 960px) {
+  .consumer-account-layout {
+    grid-template-columns: 175px minmax(0, 1fr);
+    gap: 20px;
+    padding-inline: 16px;
+  }
+  .consumer-account-sidebar {
+    padding-right: 12px;
+  }
+  .consumer-account-sidebar nav a {
+    font-size: 13px;
+    gap: 8px;
+  }
+  .workspace-shell .settings-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .account-panel,
+  .profile-section .form-section {
+    padding: 17px;
+  }
+}
+@media (max-width: 700px) {
+  html {
+    scroll-padding-block: 80px 96px;
+  }
+  .toast {
+    bottom: calc(82px + env(safe-area-inset-bottom));
+    width: max-content;
+  }
+  .consumer-shell :is(input, select, textarea):not([type='checkbox'], [type='radio']),
+  .workspace-shell :is(input, select, textarea):not([type='checkbox'], [type='radio']) {
+    font-size: 16px;
+  }
+  .discovery-paper :is(.interest-section, .city-discovery) > h2 {
+    font-size: 20px;
+    margin-bottom: 14px;
+  }
+  .living-canvas .discovery-paper .canvas-discovery-content > * + * {
+    margin-top: 24px;
+  }
+  .living-canvas .illustrated-category {
+    font-size: clamp(11px, 3.1vw, 13px);
+    gap: 6px;
+  }
+  .living-canvas .illustrated-categories {
+    row-gap: 14px;
+  }
+  .living-canvas .discovery-promos .discovery-promo {
+    min-height: 144px;
+    padding: 16px;
+  }
+  .living-canvas .discovery-promos .discovery-promo > img {
+    height: 120px;
+  }
+  .upcoming-program .market-section-heading {
+    gap: 4px 6px;
+  }
+  .program-filters button {
+    min-height: 40px;
+  }
+  .consumer-account-layout {
+    padding: 18px 16px 32px;
+    gap: 20px;
+  }
+  .consumer-account-sidebar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 0;
+  }
+  .consumer-account-sidebar nav {
+    display: none;
+  }
+  .account-select {
+    display: block;
+    flex-shrink: 0;
+    width: min(44vw, 180px);
+  }
+  .account-select select {
+    padding: 8px 26px 8px 10px;
+    background-position: right 8px center;
+    font-weight: 600;
+  }
+  .account-identity {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1.35;
+  }
+  .account-identity > span {
+    height: 34px;
+    width: 34px;
+    font-size: 12px;
+  }
+  .account-identity small {
+    font-size: 12px;
+  }
+  .consumer-account-content .page-heading,
+  .workspace-shell .page-heading {
+    flex-direction: column;
+    align-items: stretch;
+    margin-bottom: 18px;
+  }
+  .consumer-account-content .page-heading h1 {
+    font-size: 25px;
+  }
+  .account-panel h2,
+  .profile-section .form-section h2 {
+    font-size: 17px;
+  }
+  .account-row {
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .account-panel .account-row > .badge {
+    margin-left: 0;
+  }
+  .account-panel .account-row strong {
+    font-size: 14px;
+  }
+  .device-summary {
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .device-summary > svg {
+    display: none;
+  }
+  .session-list .account-row {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: start;
+  }
+  .session-list .account-row .text-link {
+    font-size: 13px;
+    min-height: 32px;
+  }
+  .account-panel p {
+    font-size: 13px;
+  }
+  .account-panel .account-row .button,
+  .profile-section .button {
+    width: 100%;
+  }
+  .workspace-shell .heading-actions {
+    justify-content: flex-start;
+  }
+  .workspace-shell .heading-actions .button.secondary {
+    display: inline-flex;
+  }
+  .workspace-shell .breadcrumbs > svg {
+    display: none;
+  }
+  .workspace-shell .breadcrumbs strong {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .workspace-shell .page-heading p {
+    max-width: none;
+  }
+  .workspace-shell .form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .form-grid {
+    gap: 18px;
+  }
+  .workspace-main .toolbar-controls > * {
+    min-width: 0;
+    max-width: 100%;
+  }
+  .workspace-shell .sidebar:not(.open) {
+    visibility: hidden;
+  }
+  .workspace-shell .sidebar.open {
+    visibility: visible;
+  }
+  .workspace-shell .workspace-content {
+    width: 100%;
+    margin-left: 0;
+  }
+  .workspace-shell .topbar-actions {
+    gap: 6px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(
+    .button,
+    .icon-button,
+    .text-link,
+    .consumer-account-sidebar a,
+    .account-workspace,
+    .program-filters button,
+    .program-controls button,
+    .city-discovery button,
+    .organizer-highlight,
+    .nav-item,
+    .consumer-subnav a,
+    .consumer-account-menu a,
+    .consumer-account-menu button
+  ) {
+    transition:
+      background-color 160ms var(--ui-ease),
+      color 160ms var(--ui-ease),
+      border-color 160ms var(--ui-ease),
+      box-shadow 160ms var(--ui-ease),
+      transform 140ms var(--ui-ease);
+  }
+  :is(
+      .button,
+      .icon-button,
+      .program-filters button,
+      .save-event,
+      .program-controls button
+    ):active:not(:disabled) {
+    transform: scale(0.97);
+  }
+  :is(
+      .account-workspace,
+      .market-section-heading > a,
+      .city-discovery button,
+      .organizer-highlight,
+      .campaign-discover-link
+    )
+    > svg {
+    transition: transform 170ms var(--ui-ease);
+  }
+  :is(.account-workspace, .city-discovery button, .organizer-highlight):hover > svg {
+    transform: translate(2px, -2px);
+  }
+  :is(.market-section-heading > a, .campaign-discover-link):hover > svg {
+    transform: translateX(3px);
+  }
+  .save-event.is-saved svg {
+    animation: save-pop 260ms var(--ui-ease);
+  }
+  :is(
+    .modal[open],
+    .consumer-account-menu,
+    .search-suggestions,
+    .upcoming-program .event-rail,
+    .toast
+  ) {
+    animation: surface-in 170ms ease-out;
+  }
+  @keyframes surface-in {
+    from {
+      opacity: 0;
+      translate: 0 4px;
+    }
+    to {
+      opacity: 1;
+      translate: 0 0;
+    }
+  }
+  @keyframes save-pop {
+    45% {
+      transform: scale(1.23);
+    }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

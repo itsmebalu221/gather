@@ -1,0 +1,646 @@
+[
+  {
+    "id": "golden",
+    "group": "heroes",
+    "path": "apps/web/public/assets/themes/golden-evening/hero.webp",
+    "source": ".local/artwork-sources/heroes/golden.png",
+    "width": 1100,
+    "height": 733,
+    "bytes": 199286,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium pastel oil and gouache editorial still life: brass lantern, Edison bulb, botanical olive branches, antique gold stars and unprinted cream admission tickets. Right-weighted wide transparent composition. Cream, amber, warm brown, muted terracotta. Delicate brushstrokes, realistic proportions, no typography, logos, watermark, cartoon, plastic 3D or saturated colors.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/golden-evening/hero-mobile.webp",
+        "bytes": 75336,
+        "purpose": "mobile composition"
+      }
+    ]
+  },
+  {
+    "id": "midnight",
+    "group": "heroes",
+    "path": "apps/web/public/assets/themes/midnight-concert/hero.webp",
+    "source": ".local/artwork-sources/heroes/midnight.png",
+    "width": 1100,
+    "height": 563,
+    "bytes": 128700,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium oil and gouache editorial hero: vintage brass microphone, vinyl record, cream headphones, musical motifs, small distant crowd and painted stage beams. Right-weighted transparent composition, midnight blue, dusty violet, muted rose, champagne. Realistic proportions, delicate brushwork, no typography or logos.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/midnight-concert/hero-mobile.webp",
+        "bytes": 43892,
+        "purpose": "mobile composition"
+      }
+    ]
+  },
+  {
+    "id": "botanical",
+    "group": "heroes",
+    "path": "apps/web/public/assets/themes/botanical-garden/hero.webp",
+    "source": ".local/artwork-sources/heroes/botanical.png",
+    "width": 1100,
+    "height": 704,
+    "bytes": 199092,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium oil and gouache editorial hero: flowering branches, peach and ivory blossoms, butterfly, leaves, cream planter and unprinted admission ticket. Right-weighted transparent composition, sage, cream, olive, muted peach. Realistic proportions, delicate brushwork, no typography or logos.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/botanical-garden/hero-mobile.webp",
+        "bytes": 78412,
+        "purpose": "mobile composition"
+      }
+    ]
+  },
+  {
+    "id": "carnival",
+    "group": "heroes",
+    "path": "apps/web/public/assets/themes/celebration-carnival/hero.webp",
+    "source": ".local/artwork-sources/heroes/carnival.png",
+    "width": 1100,
+    "height": 733,
+    "bytes": 174172,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium oil and gouache editorial hero: pastel coral, powder blue and butter-yellow balloons, ribbons, bunting, unprinted tickets and vintage brass trumpet. Right-weighted transparent composition. Delicate brushwork, realistic proportions, no typography or logos.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/celebration-carnival/hero-mobile.webp",
+        "bytes": 69972,
+        "purpose": "mobile composition"
+      }
+    ]
+  },
+  {
+    "id": "winter",
+    "group": "heroes",
+    "path": "apps/web/public/assets/themes/winter-wonderland/hero.webp",
+    "source": ".local/artwork-sources/heroes/winter.png",
+    "width": 1100,
+    "height": 733,
+    "bytes": 274276,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium oil and gouache editorial hero: pine branches, burgundy and champagne glass ornaments on threads, unlabelled ivory gift, painted snowflakes and vintage lantern. Right-weighted transparent composition. Delicate brushwork, realistic proportions, no typography or logos.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/winter-wonderland/hero-mobile.webp",
+        "bytes": 108576,
+        "purpose": "mobile composition"
+      }
+    ]
+  },
+  {
+    "id": "festival",
+    "group": "heroes",
+    "path": "apps/web/public/assets/themes/festival-of-lights/hero.webp",
+    "source": ".local/artwork-sources/heroes/festival.png",
+    "width": 1100,
+    "height": 563,
+    "bytes": 117806,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium culturally accurate oil and gouache editorial hero: unlit terracotta oil diyas with cotton wicks on brass plate, Indian paper lantern, marigold garland, rangoli-inspired ivory textile. Saffron, maroon, antique gold and cream. Right-weighted transparent composition, no typography, logos or deities.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/themes/festival-of-lights/hero-mobile.webp",
+        "bytes": 44698,
+        "purpose": "mobile composition"
+      }
+    ]
+  },
+  {
+    "id": "music",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/music.webp",
+    "source": ".local/artwork-sources/categories/music.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 45006,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium handcrafted editorial illustration, soft pastel oil painting and fine gouache, delicate brushstrokes and subtle canvas grain, muted colors, realistic proportions, softly diffused natural light and refined shadows. One individual centered square still life with breathing room. No text, logos, watermark, UI, collage, cartoon, flat vector or plastic 3D. Vintage brass microphone, vinyl record, cream headphones and delicate music motifs on dusty lavender.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/music-small.webp",
+        "bytes": 9764,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "comedy",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/comedy.webp",
+    "source": ".local/artwork-sources/categories/comedy.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 26054,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium handcrafted editorial illustration, soft pastel oil painting and fine gouache, delicate brushstrokes and subtle canvas grain, muted colors, realistic proportions, softly diffused natural light and refined shadows. One individual centered square still life with breathing room. No text, logos, watermark, UI, collage, cartoon, flat vector or plastic 3D. Classic microphone and burgundy curtain with painted golden spotlight on peach and rose.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/comedy-small.webp",
+        "bytes": 5830,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "tech",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/tech.webp",
+    "source": ".local/artwork-sources/categories/tech.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 43768,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium handcrafted editorial illustration, soft pastel oil painting and fine gouache, delicate brushstrokes and subtle canvas grain, muted colors, realistic proportions, softly diffused natural light and refined shadows. One individual centered square still life with breathing room. No text, logos, watermark, UI, collage, cartoon, flat vector or plastic 3D. Refined open laptop, unlettered screen, electronics and arranged circuits on powder blue.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/tech-small.webp",
+        "bytes": 8700,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "sports",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/sports.webp",
+    "source": ".local/artwork-sources/categories/sports.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 32390,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium handcrafted editorial illustration, soft pastel oil painting and fine gouache, delicate brushstrokes and subtle canvas grain, muted colors, realistic proportions, softly diffused natural light and refined shadows. One individual centered square still life with breathing room. No text, logos, watermark, UI, collage, cartoon, flat vector or plastic 3D. Cricket bat, red cricket ball, football and elegant accessories on sage.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/sports-small.webp",
+        "bytes": 6854,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "gaming",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/gaming.webp",
+    "source": ".local/artwork-sources/categories/gaming.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 30458,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium handcrafted editorial illustration, soft pastel oil painting and fine gouache, delicate brushstrokes and subtle canvas grain, muted colors, realistic proportions, softly diffused natural light and refined shadows. One individual centered square still life with breathing room. No text, logos, watermark, UI, collage, cartoon, flat vector or plastic 3D. Unbranded controller, cream headphones and accessories in dusty violet and midnight blue.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/gaming-small.webp",
+        "bytes": 6602,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "art",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/art.webp",
+    "source": ".local/artwork-sources/categories/art.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 37222,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Premium handcrafted editorial illustration, soft pastel oil painting and fine gouache, delicate brushstrokes and subtle canvas grain, muted colors, realistic proportions, softly diffused natural light and refined shadows. One individual centered square still life with breathing room. No text, logos, watermark, UI, collage, cartoon, flat vector or plastic 3D. Wooden palette, brushes, paint tubes and blank canvas on muted peach.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/art-small.webp",
+        "bytes": 7718,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "college",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/college.webp",
+    "source": ".local/artwork-sources/categories/college.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 31218,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. One individual square category artwork for a premium event marketplace, no collage. Premium handcrafted editorial illustration, soft pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural lighting, artistic depth, delicate shadows, warm nostalgic atmosphere, refined commercial illustration. Center a carefully arranged still life at a three-quarter angle with 12% breathing room. Background is a softly painted solid pastel paper surface with fine grain. No typography, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Books, a canvas backpack, graduation cap, unprinted paper admission tickets and an open unlettered notebook; warm pastel yellow background.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/college-small.webp",
+        "bytes": 7608,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "workshop",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/workshop.webp",
+    "source": ".local/artwork-sources/categories/workshop.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 49420,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. One individual square category artwork for a premium event marketplace, no collage. Premium handcrafted editorial illustration, soft pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural lighting, artistic depth, delicate shadows, warm nostalgic atmosphere, refined commercial illustration. Center a carefully arranged still life at a three-quarter angle with 12% breathing room. Background is a softly painted solid pastel paper surface with fine grain. No typography, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. An open unlettered notebook, pencils, scissors, paintbrush and beautifully arranged craft materials; soft cream and sage palette.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/workshop-small.webp",
+        "bytes": 9684,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/food.webp",
+    "source": ".local/artwork-sources/categories/food.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 56538,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. One individual square category artwork for a premium event marketplace, no collage. Premium handcrafted editorial illustration, soft pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural lighting, artistic depth, delicate shadows, warm nostalgic atmosphere, refined commercial illustration. Center a carefully arranged still life at a three-quarter angle with 12% breathing room. Background is a softly painted solid pastel paper surface with fine grain. No typography, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Ceramic plates, artfully presented food, fresh herbs and vintage cutlery; warm terracotta and pale cream background.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/food-small.webp",
+        "bytes": 12040,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "culture",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/culture.webp",
+    "source": ".local/artwork-sources/categories/culture.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 63840,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. One individual square category artwork for a premium event marketplace, no collage. Premium handcrafted editorial illustration, soft pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural lighting, artistic depth, delicate shadows, warm nostalgic atmosphere, refined commercial illustration. Center a carefully arranged still life at a three-quarter angle with 12% breathing room. Background is a softly painted solid pastel paper surface with fine grain. No typography, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Traditional Indian sitar and tabla, marigold flowers, elegant textile details and a decorative lantern; muted saffron and warm maroon palette. Culturally accurate instruments and proportions.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/culture-small.webp",
+        "bytes": 13390,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/business.webp",
+    "source": ".local/artwork-sources/categories/business.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 36340,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. One individual square category artwork for a premium event marketplace, no collage. Premium handcrafted editorial illustration, soft pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural lighting, artistic depth, delicate shadows, warm nostalgic atmosphere, refined commercial illustration. Center a carefully arranged still life at a three-quarter angle with 12% breathing room. Background is a softly painted solid pastel paper surface with fine grain. No typography, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. An open unlettered notebook, fountain pen, elegant presentation materials and a refined laptop with abstract unlettered screen; soft beige and muted blue palette.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/business-small.webp",
+        "bytes": 8508,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "outdoor",
+    "group": "categories",
+    "path": "apps/web/public/assets/artwork/categories/outdoor.webp",
+    "source": ".local/artwork-sources/categories/outdoor.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 57730,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: stylized-concept. One individual square category artwork for a premium event marketplace, no collage. Premium handcrafted editorial illustration, soft pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural lighting, artistic depth, delicate shadows, warm nostalgic atmosphere, refined commercial illustration. Center a carefully arranged still life at a three-quarter angle with 12% breathing room. Background is a softly painted solid pastel paper surface with fine grain. No typography, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. A beautifully painted small mountain landscape behind a canvas backpack, binoculars and botanical details; sage green and powder blue palette, coherent premium still life.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/categories/outdoor-small.webp",
+        "bytes": 11006,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "bulb",
+    "group": "decorations",
+    "path": "apps/web/public/assets/decorations/bulb.webp",
+    "source": ".local/artwork-sources/decorations/bulb.png",
+    "width": 160,
+    "height": 220,
+    "bytes": 6992,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual isolated decorative object for a premium interactive event website. Premium handcrafted oil painting and fine gouache, delicate brushstrokes and canvas texture within the object, sophisticated muted colors, realistic proportions, softly diffused studio light, delicate internal highlights. Transparent background. Centered upright object, full silhouette and 15% transparent margin, no clipping. No text, logos, watermark, UI, collage, cartoon, flat vector, plastic 3D or neon. No baked-in external glow: lighting will be animated with CSS separately. A single UNLIT vintage Edison bulb hanging vertically from a short fine dark wire and an antique brass socket. Clear faintly amber glass envelope, visible dark tungsten filament, small natural glass highlights. Warm cream/brass.",
+    "derivatives": []
+  },
+  {
+    "id": "lantern",
+    "group": "decorations",
+    "path": "apps/web/public/assets/decorations/lantern.webp",
+    "source": ".local/artwork-sources/decorations/lantern.png",
+    "width": 160,
+    "height": 220,
+    "bytes": 10470,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual isolated decorative object for a premium interactive event website. Premium handcrafted oil painting and fine gouache, delicate brushstrokes and canvas texture within the object, sophisticated muted colors, realistic proportions, softly diffused studio light, delicate internal highlights. Transparent background. Centered upright object, full silhouette and 15% transparent margin, no clipping. No text, logos, watermark, UI, collage, cartoon, flat vector, plastic 3D or neon. No baked-in external glow: lighting will be animated with CSS separately. A single UNLIT traditional Indian hanging paper lantern with maroon and saffron paper panels, antique gold edges, fine hanging cord and delicate tassels. Correct proportions, warm handcrafted elegance.",
+    "derivatives": []
+  },
+  {
+    "id": "diya",
+    "group": "decorations",
+    "path": "apps/web/public/assets/decorations/diya.webp",
+    "source": ".local/artwork-sources/decorations/diya.png",
+    "width": 160,
+    "height": 220,
+    "bytes": 7228,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual isolated decorative object for a premium interactive event website. Premium handcrafted oil painting and fine gouache, delicate brushstrokes and canvas texture within the object, sophisticated muted colors, realistic proportions, softly diffused studio light, delicate internal highlights. Transparent background. Centered upright object, full silhouette and 15% transparent margin, no clipping. No text, logos, watermark, UI, collage, cartoon, flat vector, plastic 3D or neon. No baked-in external glow: lighting will be animated with CSS separately. A single UNLIT terracotta Indian diya viewed at a gentle three-quarter angle, oil reservoir and a pale cotton wick visible at its pointed rim. Muted saffron clay and antique gold painted detail, no flame.",
+    "derivatives": []
+  },
+  {
+    "id": "ornament",
+    "group": "decorations",
+    "path": "apps/web/public/assets/decorations/ornament.webp",
+    "source": ".local/artwork-sources/decorations/ornament.png",
+    "width": 160,
+    "height": 220,
+    "bytes": 10894,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual isolated decorative object for a premium interactive event website. Premium handcrafted oil painting and fine gouache, delicate brushstrokes and canvas texture within the object, sophisticated muted colors, realistic proportions, softly diffused studio light, delicate internal highlights. Transparent background. Centered upright object, full silhouette and 15% transparent margin, no clipping. No text, logos, watermark, UI, collage, cartoon, flat vector, plastic 3D or neon. No baked-in external glow: lighting will be animated with CSS separately. A single beautiful burgundy and antique gold Christmas bauble hanging from a fine ivory thread. Brushed glass, tasteful painted botanical motif, realistic small metal cap.",
+    "derivatives": []
+  },
+  {
+    "id": "balloon",
+    "group": "decorations",
+    "path": "apps/web/public/assets/decorations/balloon.webp",
+    "source": ".local/artwork-sources/decorations/balloon.png",
+    "width": 160,
+    "height": 220,
+    "bytes": 7758,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual isolated decorative object for a premium interactive event website. Premium handcrafted oil painting and fine gouache, delicate brushstrokes and canvas texture within the object, sophisticated muted colors, realistic proportions, softly diffused studio light, delicate internal highlights. Transparent background. Centered upright object, full silhouette and 15% transparent margin, no clipping. No text, logos, watermark, UI, collage, cartoon, flat vector, plastic 3D or neon. No baked-in external glow: lighting will be animated with CSS separately. A single elegant pastel coral balloon with a delicate champagne ribbon hanging below, oil-painted highlights and subtle volume. Muted colors, adult editorial art.",
+    "derivatives": []
+  },
+  {
+    "id": "flower",
+    "group": "decorations",
+    "path": "apps/web/public/assets/decorations/flower.webp",
+    "source": ".local/artwork-sources/decorations/flower.png",
+    "width": 160,
+    "height": 220,
+    "bytes": 15064,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual isolated decorative object for a premium interactive event website. Premium handcrafted oil painting and fine gouache, delicate brushstrokes and canvas texture within the object, sophisticated muted colors, realistic proportions, softly diffused studio light, delicate internal highlights. Transparent background. Centered upright object, full silhouette and 15% transparent margin, no clipping. No text, logos, watermark, UI, collage, cartoon, flat vector, plastic 3D or neon. No baked-in external glow: lighting will be animated with CSS separately. One small botanical branch with an exquisite peach flower and ivory bud, muted olive leaves and softly painted stems. Warm natural sunlight, upright airy arrangement.",
+    "derivatives": []
+  },
+  {
+    "id": "vinyl",
+    "group": "decorations",
+    "path": "apps/web/public/assets/decorations/vinyl.webp",
+    "source": ".local/artwork-sources/decorations/vinyl.png",
+    "width": 160,
+    "height": 220,
+    "bytes": 9096,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual isolated decorative object for a premium interactive event website. Premium handcrafted oil painting and fine gouache, delicate brushstrokes and canvas texture within the object, sophisticated muted colors, realistic proportions, softly diffused studio light, delicate internal highlights. Transparent background. Centered upright object, full silhouette and 15% transparent margin, no clipping. No text, logos, watermark, UI, collage, cartoon, flat vector, plastic 3D or neon. No baked-in external glow: lighting will be animated with CSS separately. A single vintage vinyl record partly in an unprinted cream paper sleeve, a small antique brass musical-note ornament alongside, dusty violet accents. Realistic refined oil-painted texture.",
+    "derivatives": []
+  },
+  {
+    "id": "weekend",
+    "group": "collections",
+    "path": "apps/web/public/assets/artwork/collections/weekend.webp",
+    "source": ".local/artwork-sources/collections/weekend.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 147404,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: illustration-story. One individual wide landscape editorial painting for an event discovery collection, not a collage or poster. Premium handcrafted pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural light, artistic depth, delicate shadows, warm nostalgic atmosphere, professionally art-directed commercial illustration. Compose an atmospheric scene, detailed but uncluttered, with a quiet left third suitable for live HTML copy. People if present are small distant painterly silhouettes, not portraits. No text, logos, watermark, UI, flat vector, cartoon, plastic 3D or neon. Generic editorial atmosphere, not an actual event photograph. A beautiful outdoor evening gathering beneath warm hanging fairy lights, friends in the distance and a small music stage; cream and amber colors.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/collections/weekend-small.webp",
+        "bytes": 34698,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "music",
+    "group": "collections",
+    "path": "apps/web/public/assets/artwork/collections/music.webp",
+    "source": ".local/artwork-sources/collections/music.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 112244,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: illustration-story. One individual wide landscape editorial painting for an event discovery collection, not a collage or poster. Premium handcrafted pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural light, artistic depth, delicate shadows, warm nostalgic atmosphere, professionally art-directed commercial illustration. Compose an atmospheric scene, detailed but uncluttered, with a quiet left third suitable for live HTML copy. People if present are small distant painterly silhouettes, not portraits. No text, logos, watermark, UI, flat vector, cartoon, plastic 3D or neon. Generic editorial atmosphere, not an actual event photograph. A softly painted live-concert atmosphere, vintage microphones, illuminated stage and elegant musical motifs; deep muted violet and warm gold.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/collections/music-small.webp",
+        "bytes": 26768,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "campus",
+    "group": "collections",
+    "path": "apps/web/public/assets/artwork/collections/campus.webp",
+    "source": ".local/artwork-sources/collections/campus.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 161248,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: illustration-story. One individual wide landscape editorial painting for an event discovery collection, not a collage or poster. Premium handcrafted pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural light, artistic depth, delicate shadows, warm nostalgic atmosphere, professionally art-directed commercial illustration. Compose an atmospheric scene, detailed but uncluttered, with a quiet left third suitable for live HTML copy. People if present are small distant painterly silhouettes, not portraits. No text, logos, watermark, UI, flat vector, cartoon, plastic 3D or neon. Generic editorial atmosphere, not an actual event photograph. A lively Indian college courtyard with painted festive decorations, bunting, students in the distance and warm afternoon sunlight; pastel yellow and dusty terracotta.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/collections/campus-small.webp",
+        "bytes": 41278,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "tech",
+    "group": "collections",
+    "path": "apps/web/public/assets/artwork/collections/tech.webp",
+    "source": ".local/artwork-sources/collections/tech.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 91984,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: illustration-story. One individual wide landscape editorial painting for an event discovery collection, not a collage or poster. Premium handcrafted pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural light, artistic depth, delicate shadows, warm nostalgic atmosphere, professionally art-directed commercial illustration. Compose an atmospheric scene, detailed but uncluttered, with a quiet left third suitable for live HTML copy. People if present are small distant painterly silhouettes, not portraits. No text, logos, watermark, UI, flat vector, cartoon, plastic 3D or neon. Generic editorial atmosphere, not an actual event photograph. An artistic technology workspace with laptops, unlettered notebooks, small electronics and soft powder-blue ambient illumination, no characters.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/collections/tech-small.webp",
+        "bytes": 21670,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "comedy",
+    "group": "collections",
+    "path": "apps/web/public/assets/artwork/collections/comedy.webp",
+    "source": ".local/artwork-sources/collections/comedy.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 63554,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: illustration-story. One individual wide landscape editorial painting for an event discovery collection, not a collage or poster. Premium handcrafted pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural light, artistic depth, delicate shadows, warm nostalgic atmosphere, professionally art-directed commercial illustration. Compose an atmospheric scene, detailed but uncluttered, with a quiet left third suitable for live HTML copy. People if present are small distant painterly silhouettes, not portraits. No text, logos, watermark, UI, flat vector, cartoon, plastic 3D or neon. Generic editorial atmosphere, not an actual event photograph. A charming intimate comedy-club stage, rich burgundy velvet curtains, warm golden theatrical lighting and a vintage microphone, empty of performers.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/collections/comedy-small.webp",
+        "bytes": 16634,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "group",
+    "group": "collections",
+    "path": "apps/web/public/assets/artwork/collections/group.webp",
+    "source": ".local/artwork-sources/collections/group.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 141030,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: illustration-story. One individual wide landscape editorial painting for an event discovery collection, not a collage or poster. Premium handcrafted pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural light, artistic depth, delicate shadows, warm nostalgic atmosphere, professionally art-directed commercial illustration. Compose an atmospheric scene, detailed but uncluttered, with a quiet left third suitable for live HTML copy. People if present are small distant painterly silhouettes, not portraits. No text, logos, watermark, UI, flat vector, cartoon, plastic 3D or neon. Generic editorial atmosphere, not an actual event photograph. Friends in the distance enjoying an outdoor evening gathering beneath hanging brass lanterns, beautifully set simple tables, flowering branches; warm nostalgic cream, sage and amber.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/collections/group-small.webp",
+        "bytes": 35260,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "free",
+    "group": "collections",
+    "path": "apps/web/public/assets/artwork/collections/free.webp",
+    "source": ".local/artwork-sources/collections/free.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 149394,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "Use case: illustration-story. One individual wide landscape editorial painting for an event discovery collection, not a collage or poster. Premium handcrafted pastel oil painting combined with fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused natural light, artistic depth, delicate shadows, warm nostalgic atmosphere, professionally art-directed commercial illustration. Compose an atmospheric scene, detailed but uncluttered, with a quiet left third suitable for live HTML copy. People if present are small distant painterly silhouettes, not portraits. No text, logos, watermark, UI, flat vector, cartoon, plastic 3D or neon. Generic editorial atmosphere, not an actual event photograph. A peaceful public garden gathering with handcrafted paper decorations, a few small distant figures and gentle afternoon sunlight; pale peach, ivory and muted sage.",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/collections/free-small.webp",
+        "bytes": 32820,
+        "purpose": "responsive artwork display"
+      }
+    ]
+  },
+  {
+    "id": "empty-calendar",
+    "group": "misc",
+    "path": "apps/web/public/assets/artwork/empty-states/empty-calendar.webp",
+    "source": ".local/artwork-sources/misc/empty-calendar.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 72908,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual original premium editorial illustration in soft pastel oil painting and fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused light, gentle artistic depth, warm nostalgic commercial art. Elegant uncluttered composition. No text, typography, numbers, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Square composition: an unmarked cream paper desk calendar with a simple blank grid, an unprinted ticket and a delicate flower in a small ceramic vase. Ivory and warm amber, a calm invitation to make a new plan. Transparent background.",
+    "derivatives": []
+  },
+  {
+    "id": "saved",
+    "group": "misc",
+    "path": "apps/web/public/assets/artwork/empty-states/saved.webp",
+    "source": ".local/artwork-sources/misc/saved.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 54896,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual original premium editorial illustration in soft pastel oil painting and fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused light, gentle artistic depth, warm nostalgic commercial art. Elegant uncluttered composition. No text, typography, numbers, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Square composition: an elegant open cream envelope containing two unprinted admission tickets, a small pressed flower and a muted rose ribbon. Gentle lavender and cream, refined still life. Transparent background.",
+    "derivatives": []
+  },
+  {
+    "id": "search",
+    "group": "misc",
+    "path": "apps/web/public/assets/artwork/empty-states/search.webp",
+    "source": ".local/artwork-sources/misc/search.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 74456,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual original premium editorial illustration in soft pastel oil painting and fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused light, gentle artistic depth, warm nostalgic commercial art. Elegant uncluttered composition. No text, typography, numbers, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Square composition: a brass magnifying glass over an unlettered folded map, a small unprinted admission ticket and a tiny botanical sprig. Soft powder blue and cream, warm thoughtful editorial still life. Transparent background.",
+    "derivatives": []
+  },
+  {
+    "id": "onboarding",
+    "group": "misc",
+    "path": "apps/web/public/assets/artwork/onboarding/welcome.webp",
+    "source": ".local/artwork-sources/misc/onboarding.png",
+    "width": 640,
+    "height": 960,
+    "bytes": 89886,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual original premium editorial illustration in soft pastel oil painting and fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused light, gentle artistic depth, warm nostalgic commercial art. Elegant uncluttered composition. No text, typography, numbers, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Portrait composition: an inviting sunlit arched doorway opening toward a softly painted garden, a small table with two unprinted admission tickets, flowering branches and delicate hanging lanterns. No people. Warm cream, sage and dusty terracotta. A coherent full painted scene with softly feathered edges.",
+    "derivatives": []
+  },
+  {
+    "id": "confirmation",
+    "group": "misc",
+    "path": "apps/web/public/assets/artwork/empty-states/confirmation.webp",
+    "source": ".local/artwork-sources/misc/confirmation.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 101050,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual original premium editorial illustration in soft pastel oil painting and fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused light, gentle artistic depth, warm nostalgic commercial art. Elegant uncluttered composition. No text, typography, numbers, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. Square composition: two unprinted cream event tickets tied with a champagne ribbon, a small peach flower bouquet and a few hand-painted gold paper stars. Gentle celebratory editorial still life. Transparent background.",
+    "derivatives": []
+  },
+  {
+    "id": "paper",
+    "group": "misc",
+    "path": "apps/web/public/assets/textures/painted-paper.webp",
+    "source": ".local/artwork-sources/misc/paper.png",
+    "width": 360,
+    "height": 360,
+    "bytes": 484,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "prompt": "One individual original premium editorial illustration in soft pastel oil painting and fine gouache, delicate visible brushstrokes, subtle canvas texture, sophisticated muted colors, realistic object proportions, softly diffused light, gentle artistic depth, warm nostalgic commercial art. Elegant uncluttered composition. No text, typography, numbers, logos, watermark, UI, cartoon, flat vector, plastic 3D or excessive saturation. A seamless plain warm ivory cotton-rag paper texture, extremely subtle fine natural grain and delicate dry-brush fibers, even diffuse lighting edge to edge. No objects, no vignette, no border, no writing, no discernible pattern, almost uniform #fff9ef, square tile.",
+    "derivatives": []
+  }
+]

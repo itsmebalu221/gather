@@ -1,0 +1,634 @@
+generator client {
+  provider = "prisma-client-js"
+}
+datasource db {
+  provider = "postgresql"
+  url = env("DATABASE_URL")
+}
+enum UserStatus {
+  ACTIVE
+  SUSPENDED
+}
+enum EventStatus {
+  DRAFT
+  PUBLISHED
+  REGISTRATION_OPEN
+  REGISTRATION_CLOSED
+  ONGOING
+  COMPLETED
+  CANCELLED
+  ARCHIVED
+}
+enum Visibility {
+  PUBLIC
+  PRIVATE
+  UNLISTED
+}
+enum VenueMode {
+  PHYSICAL
+  ONLINE
+  HYBRID
+}
+enum BookingStatus {
+  PENDING
+  CONFIRMED
+  CANCELLED
+  EXPIRED
+  REFUNDED
+}
+enum PaymentStatus {
+  PENDING
+  SUCCESS
+  FAILED
+  REFUNDED
+}
+enum SubscriptionStatus {
+  TRIALING
+  ACTIVE
+  PAST_DUE
+  CANCELLED
+  EXPIRED
+  SUSPENDED
+}
+model User {
+  id String @id @default(cuid())
+  email String @unique
+  name String
+  passwordHash String
+  phone String?
+  emailVerifiedAt DateTime? @db.Timestamptz(3)
+  status UserStatus @default(ACTIVE)
+  isSuperAdmin Boolean @default(false)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  sessions Session[]
+  authTokens AuthToken[]
+  memberships OrganizationMembership[]
+  bookings Booking[]
+  notifications Notification[]
+  attendees Attendee[]
+  waitlist WaitlistEntry[]
+  savedEvents SavedEvent[]
+}
+model Session {
+  id String @id @default(cuid())
+  tokenHash String @unique
+  userId String
+  user User @relation(fields:[userId], references:[id], onDelete:Cascade)
+  expiresAt DateTime @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  userAgent String?
+  @@index([userId, expiresAt])
+}
+model AuthToken {
+  id String @id @default(cuid())
+  tokenHash String @unique
+  kind String
+  userId String
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  expiresAt DateTime @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([userId,kind])
+}
+model Organization {
+  id String @id @default(cuid())
+  name String
+  slug String @unique
+  description String @default("")
+  logo String?
+  industry String @default("")
+  contactEmail String
+  phone String?
+  address String?
+  website String?
+  country String @default("IN")
+  timezone String @default("Asia/Kolkata")
+  status String @default("ACTIVE")
+  isDemo Boolean @default(false)
+  billingProfile Json @default("{}")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  memberships OrganizationMembership[]
+  roles Role[]
+  invitations OrganizationInvitation[]
+  events Event[]
+  attendees Attendee[]
+  subscription Subscription?
+  activity ActivityLog[]
+  files UploadedFile[]
+  campaigns InvitationCampaign[]
+  invoices Invoice[]
+}
+model OrganizationMembership {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id],onDelete:Cascade)
+  userId String
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  roleId String
+  role Role @relation(fields:[roleId,organizationId],references:[id,organizationId])
+  active Boolean @default(true)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@unique([organizationId,userId])
+  @@index([userId,active])
+}
+model Role {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id],onDelete:Cascade)
+  name String
+  isSystem Boolean @default(false)
+  permissions RolePermission[]
+  memberships OrganizationMembership[]
+  invitations OrganizationInvitation[]
+  @@unique([organizationId,name])
+  @@unique([id,organizationId])
+}
+model Permission {
+  key String @id
+  description String
+  roles RolePermission[]
+}
+model RolePermission {
+  roleId String
+  role Role @relation(fields:[roleId],references:[id],onDelete:Cascade)
+  permissionKey String
+  permission Permission @relation(fields:[permissionKey],references:[key])
+  @@id([roleId,permissionKey])
+}
+model OrganizationInvitation {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id],onDelete:Cascade)
+  email String
+  roleId String
+  role Role @relation(fields:[roleId,organizationId],references:[id,organizationId])
+  tokenHash String @unique
+  expiresAt DateTime @db.Timestamptz(3)
+  acceptedAt DateTime? @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([organizationId,email])
+}
+model EventCategory {
+  id String @id @default(cuid())
+  name String @unique
+  slug String @unique
+  events Event[]
+}
+model Event {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id])
+  title String
+  slug String @unique
+  description String
+  summary String @default("")
+  coverImage String?
+  theme String @default("sage")
+  categoryId String?
+  category EventCategory? @relation(fields:[categoryId],references:[id])
+  tags String[]
+  visibility Visibility @default(PUBLIC)
+  status EventStatus @default(DRAFT)
+  startAt DateTime @db.Timestamptz(3)
+  endAt DateTime @db.Timestamptz(3)
+  registrationDeadline DateTime? @db.Timestamptz(3)
+  timezone String @default("Asia/Kolkata")
+  capacity Int
+  requiresApproval Boolean @default(false)
+  contactEmail String?
+  policy String @default("Contact the organizer for cancellation and refund requests.")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  venue EventVenue?
+  schedules EventSchedule[]
+  ticketTypes TicketType[]
+  fields RegistrationField[]
+  views EventView[]
+  bookings Booking[]
+  registrations Registration[]
+  invitations EventInvitation[]
+  waitlist WaitlistEntry[]
+  savedBy SavedEvent[]
+  @@unique([id,organizationId])
+  @@index([organizationId,status,startAt])
+  @@index([visibility,status,startAt])
+}
+model EventVenue {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String @unique
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId],onDelete:Cascade)
+  mode VenueMode @default(PHYSICAL)
+  name String
+  address String?
+  city String
+  meetingUrl String?
+  @@unique([eventId,organizationId])
+  @@index([organizationId])
+}
+model EventSchedule {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId],onDelete:Cascade)
+  title String
+  speaker String?
+  startAt DateTime @db.Timestamptz(3)
+  endAt DateTime @db.Timestamptz(3)
+  @@index([organizationId,eventId])
+}
+model TicketType {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId])
+  name String
+  description String @default("")
+  price Decimal @db.Decimal(14,2)
+  currency String @default("INR")
+  quantity Int
+  reserved Int @default(0)
+  sold Int @default(0)
+  minPurchase Int @default(1)
+  maxPurchase Int @default(10)
+  perAttendeeLimit Int @default(1)
+  perAccountLimit Int @default(20)
+  salesStart DateTime? @db.Timestamptz(3)
+  salesEnd DateTime? @db.Timestamptz(3)
+  visible Boolean @default(true)
+  bookings Booking[]
+  @@unique([id,organizationId])
+  @@index([organizationId,eventId])
+}
+model RegistrationField {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId],onDelete:Cascade)
+  label String
+  type String @default("text")
+  required Boolean @default(false)
+  active Boolean @default(true)
+  options String[]
+  order Int @default(0)
+  answers RegistrationAnswer[]
+  @@unique([id,organizationId])
+}
+model Attendee {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id])
+  userId String?
+  user User? @relation(fields:[userId],references:[id])
+  email String
+  name String
+  phone String?
+  notes String @default("")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  registrations Registration[]
+  @@unique([organizationId,email])
+  @@unique([id,organizationId])
+}
+model Booking {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId])
+  userId String
+  user User @relation(fields:[userId],references:[id])
+  ticketTypeId String
+  ticketType TicketType @relation(fields:[ticketTypeId,organizationId],references:[id,organizationId])
+  reference String @unique
+  idempotencyKey String
+  requestHash String
+  quantity Int
+  total Decimal @db.Decimal(14,2)
+  currency String @default("INR")
+  status BookingStatus @default(PENDING)
+  expiresAt DateTime? @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  registrations Registration[]
+  payments Payment[]
+  refundRequests RefundRequest[]
+  @@unique([userId,idempotencyKey])
+  @@unique([id,organizationId])
+  @@index([organizationId,status,createdAt])
+  @@index([userId,createdAt])
+}
+model Registration {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId])
+  bookingId String
+  booking Booking @relation(fields:[bookingId,organizationId],references:[id,organizationId])
+  attendeeId String
+  attendee Attendee @relation(fields:[attendeeId,organizationId],references:[id,organizationId])
+  status String @default("CONFIRMED")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  answers RegistrationAnswer[]
+  ticket Ticket?
+  @@unique([id,organizationId])
+  @@index([organizationId,eventId,status])
+}
+model RegistrationAnswer {
+  id String @id @default(cuid())
+  organizationId String
+  registrationId String
+  registration Registration @relation(fields:[registrationId,organizationId],references:[id,organizationId],onDelete:Cascade)
+  fieldId String
+  field RegistrationField @relation(fields:[fieldId,organizationId],references:[id,organizationId])
+  value String
+  @@unique([registrationId,fieldId])
+}
+model Ticket {
+  id String @id @default(cuid())
+  organizationId String
+  registrationId String @unique
+  registration Registration @relation(fields:[registrationId,organizationId],references:[id,organizationId])
+  reference String @unique
+  status String @default("VALID")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  checkIn CheckIn?
+  @@unique([registrationId,organizationId])
+  @@unique([id,organizationId])
+  @@index([organizationId,status])
+}
+model CheckIn {
+  id String @id @default(cuid())
+  organizationId String
+  ticketId String @unique
+  ticket Ticket @relation(fields:[ticketId,organizationId],references:[id,organizationId])
+  checkedBy String
+  @@unique([ticketId,organizationId])
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([organizationId,createdAt])
+}
+model Payment {
+  id String @id @default(cuid())
+  organizationId String
+  bookingId String
+  booking Booking @relation(fields:[bookingId,organizationId],references:[id,organizationId])
+  gatewayOrderId String @unique
+  gatewayPaymentId String? @unique
+  paymentSessionId String?
+  amount Decimal @db.Decimal(14,2)
+  currency String
+  status PaymentStatus @default(PENDING)
+  gatewayFee Decimal @default(0) @db.Decimal(14,2)
+  settledAt DateTime? @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  refunds Refund[]
+  attempts PaymentAttempt[]
+  settlements SettlementEntry[]
+  @@unique([id,organizationId])
+  @@index([organizationId,status,createdAt])
+}
+model Refund {
+  id String @id @default(cuid())
+  organizationId String
+  paymentId String
+  payment Payment @relation(fields:[paymentId,organizationId],references:[id,organizationId])
+  amount Decimal @db.Decimal(14,2)
+  reason String
+  gatewayRefundId String @unique
+  status String @default("PENDING")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([organizationId,status])
+}
+model InvitationCampaign {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id])
+  name String
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  invitations EventInvitation[]
+  @@unique([id,organizationId])
+}
+model EventInvitation {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId])
+  campaignId String?
+  campaign InvitationCampaign? @relation(fields:[campaignId,organizationId],references:[id,organizationId])
+  email String
+  name String
+  tokenHash String @unique
+  status String @default("SENT")
+  expiresAt DateTime @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@unique([organizationId,eventId,email])
+  @@index([organizationId,status])
+}
+model SubscriptionPlan {
+  id String @id @default(cuid())
+  name String @unique
+  monthlyPrice Decimal @db.Decimal(14,2)
+  yearlyPrice Decimal @db.Decimal(14,2)
+  entitlements Json
+  active Boolean @default(true)
+  subscriptions Subscription[]
+}
+model Subscription {
+  id String @id @default(cuid())
+  organizationId String @unique
+  organization Organization @relation(fields:[organizationId],references:[id])
+  planId String
+  plan SubscriptionPlan @relation(fields:[planId],references:[id])
+  pendingPlanId String?
+  pendingInterval String?
+  status SubscriptionStatus @default(TRIALING)
+  interval String @default("MONTHLY")
+  trialEndsAt DateTime @db.Timestamptz(3)
+  currentPeriodEnd DateTime @db.Timestamptz(3)
+  graceEndsAt DateTime? @db.Timestamptz(3)
+  cancelAtPeriodEnd Boolean @default(false)
+  gatewaySubscriptionId String? @unique
+  invoices SubscriptionInvoice[]
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@unique([id,organizationId])
+}
+model SubscriptionInvoice {
+  id String @id @default(cuid())
+  organizationId String
+  subscriptionId String
+  subscription Subscription @relation(fields:[subscriptionId,organizationId],references:[id,organizationId])
+  planId String
+  interval String
+  amount Decimal @db.Decimal(14,2)
+  currency String @default("INR")
+  status PaymentStatus @default(PENDING)
+  gatewayOrderId String @unique
+  paymentSessionId String?
+  expiresAt DateTime @default(dbgenerated("(now() + interval '1 day')")) @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  paidAt DateTime? @db.Timestamptz(3)
+  @@index([organizationId,status])
+}
+model Notification {
+  id String @id @default(cuid())
+  userId String
+  user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+  organizationId String?
+  title String
+  body String
+  readAt DateTime? @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([userId,readAt,createdAt])
+}
+model ActivityLog {
+  id String @id @default(cuid())
+  organizationId String?
+  organization Organization? @relation(fields:[organizationId],references:[id])
+  actorId String?
+  action String
+  entity String
+  entityId String
+  metadata Json @default("{}")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([organizationId,createdAt])
+}
+model UploadedFile {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id])
+  storageKey String @unique
+  filename String
+  mimeType String
+  bytes Int
+  uploadedBy String
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([organizationId])
+}
+model WebhookReceipt {
+  id String @id
+  type String
+  processedAt DateTime @default(now()) @db.Timestamptz(3)
+}
+model OutboxMessage {
+  id String @id @default(cuid())
+  dedupeKey String? @unique
+  organizationId String?
+  userId String?
+  kind String @default("EMAIL")
+  recipient String
+  subject String
+  body String
+  payload Json @default("{}")
+  attempts Int @default(0)
+  lastError String?
+  failedAt DateTime? @db.Timestamptz(3)
+  nextAttemptAt DateTime @default(now()) @db.Timestamptz(3)
+  lockedUntil DateTime? @db.Timestamptz(3)
+  sentAt DateTime? @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@index([sentAt,createdAt])
+  @@index([sentAt,failedAt,nextAttemptAt])
+}
+model PlatformSetting {
+  key String @id
+  value Json
+}
+model WaitlistEntry {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId])
+  userId String
+  user User @relation(fields:[userId],references:[id])
+  status String @default("WAITING")
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@unique([eventId,userId])
+  @@index([organizationId,eventId,status])
+}
+model RefundRequest {
+  id String @id @default(cuid())
+  organizationId String
+  bookingId String
+  booking Booking @relation(fields:[bookingId,organizationId],references:[id,organizationId])
+  reason String
+  status String @default("REQUESTED")
+  resolution String?
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  resolvedAt DateTime? @db.Timestamptz(3)
+  @@unique([bookingId])
+  @@index([organizationId,status])
+}
+model PaymentAttempt {
+  id String @id @default(cuid())
+  organizationId String
+  paymentId String
+  payment Payment @relation(fields:[paymentId,organizationId],references:[id,organizationId])
+  gatewayPaymentId String @unique
+  status String
+  amount Decimal @db.Decimal(14,2)
+  currency String
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  updatedAt DateTime @updatedAt @db.Timestamptz(3)
+  @@index([organizationId,status,createdAt])
+}
+model SettlementEntry {
+  id String @id @default(cuid())
+  organizationId String
+  paymentId String
+  payment Payment @relation(fields:[paymentId,organizationId],references:[id,organizationId])
+  gatewaySettlementId String
+  gatewayPaymentId String
+  amount Decimal @db.Decimal(14,2)
+  fee Decimal @db.Decimal(14,2)
+  tax Decimal @db.Decimal(14,2)
+  net Decimal @db.Decimal(14,2)
+  utr String?
+  settledAt DateTime @db.Timestamptz(3)
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@unique([organizationId,gatewaySettlementId,gatewayPaymentId])
+  @@index([organizationId,settledAt])
+}
+model EventView {
+  id String @id @default(cuid())
+  organizationId String
+  eventId String
+  event Event @relation(fields:[eventId,organizationId],references:[id,organizationId])
+  visitorHash String
+  day DateTime @db.Date
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@unique([eventId,visitorHash,day])
+  @@index([organizationId,createdAt])
+}
+model InvoiceCounter {
+  organizationId String @id
+  next Int @default(1)
+}
+model Invoice {
+  id String @id @default(cuid())
+  organizationId String
+  organization Organization @relation(fields:[organizationId],references:[id])
+  sourceId String @unique
+  kind String
+  number String
+  currency String @default("INR")
+  subtotal Decimal @db.Decimal(14,2)
+  tax Decimal @db.Decimal(14,2)
+  total Decimal @db.Decimal(14,2)
+  seller Json
+  buyer Json
+  lines Json
+  createdAt DateTime @default(now()) @db.Timestamptz(3)
+  @@unique([organizationId,number])
+  @@index([organizationId,createdAt])
+}
+
+model SavedEvent {
+ id String @id @default(cuid())
+ userId String
+ user User @relation(fields:[userId],references:[id],onDelete:Cascade)
+ eventId String
+ organizationId String
+ event Event @relation(fields:[eventId,organizationId],references:[id,organizationId],onDelete:Cascade)
+ createdAt DateTime @default(now()) @db.Timestamptz(3)
+ @@unique([userId,eventId])
+ @@index([userId,createdAt])
+}

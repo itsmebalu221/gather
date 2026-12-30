@@ -1,0 +1,717 @@
+[
+  {
+    "id": "art",
+    "group": "categories",
+    "target": "artwork/sunlit/categories/art.webp",
+    "topic": "Arts & Culture",
+    "source": ".local/artwork-sources/sunlit/art.png",
+    "path": "apps/web/public/assets/artwork/sunlit/categories/art.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. The subject is a graceful Indian classical dancer performing outdoors in an intricately carved honey-colored Indian stone pavilion, with a glimpse of brilliant azure blue sky through one large arch. She wears bright vermilion, gold and peacock blue, gold jewelry and white jasmine bun, gaze to the side. Large beautiful single figure from the waist upwards, in a clear sweeping dance pose with one arm extended, other hand in mudra. Show whole head and both hands, sunlit face at 42% height. Keep setting minimal and uncluttered.",
+    "width": 540,
+    "height": 360,
+    "bytes": 58646,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/categories/art-small.webp",
+        "bytes": 18182
+      }
+    ]
+  },
+  {
+    "id": "community",
+    "group": "categories",
+    "target": "artwork/sunlit/categories/community.webp",
+    "topic": "Community",
+    "source": ".local/artwork-sources/sunlit/community.png",
+    "path": "apps/web/public/assets/artwork/sunlit/categories/community.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. Three young adult Indian friends, two women and one man, sitting at one small outdoor terrace café table together in a lakeside Indian city laughing over chai, one woman smiling in profile on right in flowing bright fuchsia with gold earrings, man in white cotton kurta, other woman in a bright golden yellow blouse. Large waist-up people dominate frame with faces at 38% height. A simple view of sunlit turquoise water and a suggestion of cream arches on the distant shore, pink bougainvillea in one corner. No crowd.",
+    "width": 540,
+    "height": 360,
+    "bytes": 65912,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/categories/community-small.webp",
+        "bytes": 20342
+      }
+    ]
+  },
+  {
+    "id": "business",
+    "group": "categories",
+    "target": "artwork/sunlit/categories/business.webp",
+    "topic": "Conferences",
+    "source": ".local/artwork-sources/sunlit/business.png",
+    "path": "apps/web/public/assets/artwork/sunlit/categories/business.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. A single confident young Indian female conference speaker wearing a regal cobalt blue jacket over white, smiling, presenting with a black wireless microphone held in one hand, the other making an open gesture. Waist-up figure with head inside the frame and face at upper middle height. Sunlit convention hall with a bright contemporary glass facade, warm ochre vertical fins, a glimpse of the city and light blue sky. A few shoulders of the seated audience low in the foreground, no presentation screens. Bright and airy.",
+    "width": 540,
+    "height": 360,
+    "bytes": 55006,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/categories/business-small.webp",
+        "bytes": 18866
+      }
+    ]
+  },
+  {
+    "id": "networking",
+    "group": "categories",
+    "target": "artwork/sunlit/categories/networking.webp",
+    "topic": "Networking",
+    "source": ".local/artwork-sources/sunlit/networking.png",
+    "path": "apps/web/public/assets/artwork/sunlit/categories/networking.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. Two Indian creative professionals greeting each other, smiling with eye contact. Man on the left in vivid deep blue sports jacket, lady wearing elegant vibrant coral pink formal sari on the right, both have conference lanyards. Side profiles at an outdoor garden reception of a sunlit hotel. Waist-up, faces in the upper third, shaking hands in centre of frame, a simplified cream colonnade with warm sun and a few green palm leaves at the side, nothing busy.",
+    "width": 540,
+    "height": 360,
+    "bytes": 56616,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/categories/networking-small.webp",
+        "bytes": 18060
+      }
+    ]
+  },
+  {
+    "id": "webinar",
+    "group": "categories",
+    "target": "artwork/sunlit/categories/webinar.webp",
+    "topic": "Webinars",
+    "source": ".local/artwork-sources/sunlit/webinar.png",
+    "path": "apps/web/public/assets/artwork/sunlit/categories/webinar.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. A single big open laptop on a sunlit golden wooden writing desk, front view, screen clearly showing a vivid video call of a smiling Indian woman standing in front of a calm turquoise wall presenting in a crimson blazer with a headset. Make the laptop large and centered, showing screen and keyboard. A cobalt mug and a small notebook beside it. A sunlit window showing a distant ochre city skyline with vivid blue sky in the back. No visible text or buttons anywhere.",
+    "width": 540,
+    "height": 360,
+    "bytes": 48464,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/categories/webinar-small.webp",
+        "bytes": 15728
+      }
+    ]
+  },
+  {
+    "id": "workshop",
+    "group": "categories",
+    "target": "artwork/sunlit/categories/workshop.webp",
+    "topic": "Workshops",
+    "source": ".local/artwork-sources/sunlit/workshop.png",
+    "path": "apps/web/public/assets/artwork/sunlit/categories/workshop.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. In the foreground a young Indian woman with dark hair tied in a bun, a turmeric yellow blouse and deep indigo apron in a sunlit ceramics workshop. She is smiling as she looks down at a graceful round red clay vessel on a pottery wheel, both her hands shaping the vessel. Medium close-up, keep face, both hands and pot in frame. Two clay pots on a wooden shelf in the back, simple richly painted turquoise blue plaster wall with bright sun and cast shadow. Real human expression and tactile wet clay.",
+    "width": 540,
+    "height": 360,
+    "bytes": 49774,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/categories/workshop-small.webp",
+        "bytes": 16178
+      }
+    ]
+  },
+  {
+    "id": "collection-weekend",
+    "group": "collections",
+    "target": "artwork/soft/collections/weekend.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-81741265-305a-479c-8280-a5c4de1cc7f5.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Wide 2:1 editorial crop. Keep details in the middle 60% of the vertical area. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/collections/weekend.webp",
+    "source": ".local/artwork-sources/editorial/collections-weekend.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 179686,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/collections/weekend-small.webp",
+        "bytes": 50828
+      }
+    ]
+  },
+  {
+    "id": "collection-music",
+    "group": "collections",
+    "target": "artwork/soft/collections/music.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-25f9a034-209c-42e6-ad1d-8d2887ab0a9d.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Wide 2:1 editorial crop. Keep details in the middle 60% of the vertical area. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/collections/music.webp",
+    "source": ".local/artwork-sources/editorial/collections-music.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 166738,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/collections/music-small.webp",
+        "bytes": 42564
+      }
+    ]
+  },
+  {
+    "id": "collection-campus",
+    "group": "collections",
+    "target": "artwork/soft/collections/campus.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-8f10833e-f939-40db-a122-243f13644b0b.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Wide 2:1 editorial crop. Keep details in the middle 60% of the vertical area. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/collections/campus.webp",
+    "source": ".local/artwork-sources/editorial/collections-campus.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 184150,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/collections/campus-small.webp",
+        "bytes": 52088
+      }
+    ]
+  },
+  {
+    "id": "collection-tech",
+    "group": "collections",
+    "target": "artwork/soft/collections/tech.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-1c3b52a1-899b-4630-af85-edc1a3ca2e50.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Wide 2:1 editorial crop. Keep details in the middle 60% of the vertical area. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/collections/tech.webp",
+    "source": ".local/artwork-sources/editorial/collections-tech.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 172400,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/collections/tech-small.webp",
+        "bytes": 48046
+      }
+    ]
+  },
+  {
+    "id": "collection-comedy",
+    "group": "collections",
+    "target": "artwork/soft/collections/comedy.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-eb3538f3-dca2-474c-aee2-4851e535ee07.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Wide 2:1 editorial crop. Keep details in the middle 60% of the vertical area. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/collections/comedy.webp",
+    "source": ".local/artwork-sources/editorial/collections-comedy.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 134878,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/collections/comedy-small.webp",
+        "bytes": 33918
+      }
+    ]
+  },
+  {
+    "id": "collection-group",
+    "group": "collections",
+    "target": "artwork/soft/collections/group.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-a3f4d199-52e2-40c4-8384-02701f6a0b7a.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Wide 2:1 editorial crop. Keep details in the middle 60% of the vertical area. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/collections/group.webp",
+    "source": ".local/artwork-sources/editorial/collections-group.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 180672,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/collections/group-small.webp",
+        "bytes": 52018
+      }
+    ]
+  },
+  {
+    "id": "collection-free",
+    "group": "collections",
+    "target": "artwork/soft/collections/free.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-18170501-f393-4891-932a-db4339efc29e.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Wide 2:1 editorial crop. Keep details in the middle 60% of the vertical area. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/collections/free.webp",
+    "source": ".local/artwork-sources/editorial/collections-free.png",
+    "width": 1200,
+    "height": 600,
+    "bytes": 182286,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/collections/free-small.webp",
+        "bytes": 52214
+      }
+    ]
+  },
+  {
+    "id": "new-empty-calendar",
+    "group": "empty-states",
+    "target": "artwork/soft/empty-states/empty-calendar.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-6ac7531d-7166-411e-8c20-0468f5685c31.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. Preserve transparent background outside the subject, with clean painted alpha edges. No colored square behind it. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "transparent": false,
+    "path": "apps/web/public/assets/artwork/soft/empty-states/empty-calendar.webp",
+    "source": ".local/artwork-sources/editorial/empty-states-empty-calendar.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 117300,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "new-saved",
+    "group": "empty-states",
+    "target": "artwork/soft/empty-states/saved.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-244c2bfd-5df2-4004-ab45-4998d9ec8539.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. Preserve transparent background outside the subject, with clean painted alpha edges. No colored square behind it. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "transparent": false,
+    "path": "apps/web/public/assets/artwork/soft/empty-states/saved.webp",
+    "source": ".local/artwork-sources/editorial/empty-states-saved.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 109266,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "new-search",
+    "group": "empty-states",
+    "target": "artwork/soft/empty-states/search.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-512ae827-f4da-4a06-bef1-53e89c6b7aec.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. Preserve transparent background outside the subject, with clean painted alpha edges. No colored square behind it. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "transparent": false,
+    "path": "apps/web/public/assets/artwork/soft/empty-states/search.webp",
+    "source": ".local/artwork-sources/editorial/empty-states-search.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 126512,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "new-confirmation",
+    "group": "empty-states",
+    "target": "artwork/soft/empty-states/confirmation.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-07c3b082-f46e-4813-ae4b-19eff0825db9.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. Preserve transparent background outside the subject, with clean painted alpha edges. No colored square behind it. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "transparent": false,
+    "path": "apps/web/public/assets/artwork/soft/empty-states/confirmation.webp",
+    "source": ".local/artwork-sources/editorial/empty-states-confirmation.png",
+    "width": 640,
+    "height": 640,
+    "bytes": 110118,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "new-onboarding",
+    "group": "onboarding",
+    "target": "artwork/soft/onboarding/welcome.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-587b36db-bf2a-4fc8-a018-da62c2e472f5.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. Preserve transparent background outside the subject, with clean painted alpha edges. No colored square behind it. Vertical 2:3 cutout. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "transparent": false,
+    "path": "apps/web/public/assets/artwork/soft/onboarding/welcome.webp",
+    "source": ".local/artwork-sources/editorial/onboarding-welcome.png",
+    "width": 640,
+    "height": 960,
+    "bytes": 199532,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "weekend-wide",
+    "theme": "weekend",
+    "format": "wide",
+    "target": "campaigns/discovery/weekend/wide.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-9ec50dce-4c3b-4363-a8e7-4961056bcdc7.png",
+    "prompt": "Create a professional expressive contemporary oil painting with thick visible impasto brushstrokes, rich pigment texture, realistic and immediately recognizable subjects, vibrant eye-catching contemporary colors, sophisticated editorial composition, strong directional lighting, deep contrasting shadows, luminous highlights, accurate anatomy and object proportions, organic painted edges, controlled visual detail and handcrafted artistic character. The painting must directly represent the requested topic. Use bright complementary colors with professional color harmony. Avoid pale washed-out colors, generic vector illustration, cartoon styling, plastic 3D rendering, abstract symbolism, distorted anatomy, unrelated objects, excessive visual clutter, embedded text, logos and watermarks. Three real adult friends sharing a joyful moment at an outdoor cultural weekend festival, a small food stall and glimpse of a real performance stage behind them. One friend holds an unprinted event ticket. A SINGLE coral paper lantern is attached to the stall near the lower RIGHT foreground; its paper body is colored but its internal source is unlit. A few purposeful painted bunting triangles support the scene. Dominant sunshine gold, cobalt clothing, rich coral and emerald supporting pigments. No Edison bulbs, no light strings, no random floating decorations. Wide editorial foreground composition for a 600 by 240px consumer app campaign area, usable ratio about 2.5:1. Arrange subjects horizontally in a coherent scene. On a larger transparent canvas the COMPLETE painted scene must occupy a wide central horizontal band; leave unused top and bottom fully transparent so they can be trimmed without cutting any subject. The outside background is genuinely transparent alpha. Organic dry-brush painted boundary, painted ground under the scene, no rectangular backdrop or opaque sky. No text. Do not make a website screenshot. No generic white rectangular border. No loose object floating apart from the scene.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/weekend/wide.webp",
+    "source": ".local/artwork-sources/discovery/weekend-wide.png",
+    "width": 1200,
+    "height": 463,
+    "bytes": 280502,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "weekend-mobile",
+    "theme": "weekend",
+    "format": "mobile",
+    "target": "campaigns/discovery/weekend/mobile.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-525d5344-9bf3-4b80-a62b-936e42f19c8e.png",
+    "prompt": "Create a professional expressive contemporary oil painting with thick visible impasto brushstrokes, rich pigment texture, realistic and immediately recognizable subjects, vibrant eye-catching contemporary colors, sophisticated editorial composition, strong directional lighting, deep contrasting shadows, luminous highlights, accurate anatomy and object proportions, organic painted edges, controlled visual detail and handcrafted artistic character. The painting must directly represent the requested topic. Use bright complementary colors with professional color harmony. Avoid pale washed-out colors, generic vector illustration, cartoon styling, plastic 3D rendering, abstract symbolism, distorted anatomy, unrelated objects, excessive visual clutter, embedded text, logos and watermarks. Three real adult friends sharing a joyful moment at an outdoor cultural weekend festival, a small food stall and glimpse of a real performance stage behind them. One friend holds an unprinted event ticket. A SINGLE coral paper lantern is attached to the stall near the lower RIGHT foreground; its paper body is colored but its internal source is unlit. A few purposeful painted bunting triangles support the scene. Dominant sunshine gold, cobalt clothing, rich coral and emerald supporting pigments. No Edison bulbs, no light strings, no random floating decorations. Independent compact composition for a 200 by 165px mobile consumer app header, usable ratio about 5:4. Closely frame the recognizable people and contextual interaction object together. Keep every face, hair and important instrument fully inside the image with comfortable margins; omit unnecessary background crowd detail. The outside background is genuinely transparent alpha. Organic dry-brush painted boundary, painted ground under the scene, no rectangular backdrop or opaque sky. No text. Do not make a website screenshot. No generic white rectangular border. No loose object floating apart from the scene.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/weekend/mobile.webp",
+    "source": ".local/artwork-sources/discovery/weekend-mobile.png",
+    "width": 640,
+    "height": 528,
+    "bytes": 182848,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "music-wide",
+    "theme": "music",
+    "format": "wide",
+    "target": "campaigns/discovery/music/stage-wide.webp",
+    "generatedPath": "C:/Users/nbala/.codex/generated_images/01a263a8-2568-76a3-b66f-7d1b95de3b40/exec-e8f0719e-7872-4230-aef4-dc00dafc6c1d.png",
+    "prompt": "Use case: stylized-concept. Create an original finished landscape editorial oil painting for the right half of Gather's event marketplace hero. Full-bleed rectangular canvas, 3:2 landscape, completely opaque. Depict the joy of stepping out to see live music in a small contemporary Indian venue: viewed from the front of the standing audience toward the low stage. A charismatic South Asian woman vocalist, early thirties, short dark waves, contemporary deep raspberry tailored stage jacket and black top, is caught mid-song at a vintage microphone in the middle third of the image. Chest/waist-up view, physically plausible gesture and anatomy. A few audience heads and shoulders in silhouette at the bottom foreground convey the shared live experience; a secondary musician in shadow may appear softly at the side. Her face turned slightly toward camera-left, bright and clearly recognizable at a small size. One visible bright circular stage-lamp head in the upper-right of the scene, aimed diagonally down-left toward the vocalist with believable stage haze. Put that fixture close enough to center-right to survive a center square crop. Keep all critical subjects within the inner 58 percent of image width and the middle 66 percent of height to survive a wide desktop crop and near-square smartphone crop. Stage has dark aubergine and inky indigo shadows, warm champagne-gold directional lighting, subtle coral neon bounce, and beautiful rich pigment. Confident tactile oil-on-canvas, impasto and selective sharp realistic detail at the face and microphone, cinematic framing, human warmth, deep contrast. The painting fills every corner with a real venue atmosphere and has a clean natural edge for a rounded rectangular image holder. A single coherent scene, no collage or paint splatter border. No text, signs, logos, graphic interface, or watermark.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/music/stage-wide.webp",
+    "source": ".local/artwork-sources/discovery/music-stage.png",
+    "width": 1440,
+    "height": 634,
+    "bytes": 144354,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "music-mobile",
+    "theme": "music",
+    "format": "mobile",
+    "target": "campaigns/discovery/music/stage-mobile.webp",
+    "generatedPath": "C:/Users/nbala/.codex/generated_images/01a263a8-2568-76a3-b66f-7d1b95de3b40/exec-e8f0719e-7872-4230-aef4-dc00dafc6c1d.png",
+    "prompt": "Use case: stylized-concept. Create an original finished landscape editorial oil painting for the right half of Gather's event marketplace hero. Full-bleed rectangular canvas, 3:2 landscape, completely opaque. Depict the joy of stepping out to see live music in a small contemporary Indian venue: viewed from the front of the standing audience toward the low stage. A charismatic South Asian woman vocalist, early thirties, short dark waves, contemporary deep raspberry tailored stage jacket and black top, is caught mid-song at a vintage microphone in the middle third of the image. Chest/waist-up view, physically plausible gesture and anatomy. A few audience heads and shoulders in silhouette at the bottom foreground convey the shared live experience; a secondary musician in shadow may appear softly at the side. Her face turned slightly toward camera-left, bright and clearly recognizable at a small size. One visible bright circular stage-lamp head in the upper-right of the scene, aimed diagonally down-left toward the vocalist with believable stage haze. Put that fixture close enough to center-right to survive a center square crop. Keep all critical subjects within the inner 58 percent of image width and the middle 66 percent of height to survive a wide desktop crop and near-square smartphone crop. Stage has dark aubergine and inky indigo shadows, warm champagne-gold directional lighting, subtle coral neon bounce, and beautiful rich pigment. Confident tactile oil-on-canvas, impasto and selective sharp realistic detail at the face and microphone, cinematic framing, human warmth, deep contrast. The painting fills every corner with a real venue atmosphere and has a clean natural edge for a rounded rectangular image holder. A single coherent scene, no collage or paint splatter border. No text, signs, logos, graphic interface, or watermark.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/music/stage-mobile.webp",
+    "source": ".local/artwork-sources/discovery/music-stage.png",
+    "width": 640,
+    "height": 487,
+    "bytes": 50156,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "culture-wide",
+    "theme": "culture",
+    "format": "wide",
+    "target": "campaigns/discovery/culture/wide.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-2811aef0-f77e-4edd-93f7-7e28a42f5739.png",
+    "prompt": "Create a professional expressive contemporary oil painting with thick visible impasto brushstrokes, rich pigment texture, realistic and immediately recognizable subjects, vibrant eye-catching contemporary colors, sophisticated editorial composition, strong directional lighting, deep contrasting shadows, luminous highlights, accurate anatomy and object proportions, organic painted edges, controlled visual detail and handcrafted artistic character. The painting must directly represent the requested topic. Use bright complementary colors with professional color harmony. Avoid pale washed-out colors, generic vector illustration, cartoon styling, plastic 3D rendering, abstract symbolism, distorted anatomy, unrelated objects, excessive visual clutter, embedded text, logos and watermarks. An Indian classical dancer in rich vermilion and emerald silk and a tabla musician performing on a small real stage. The dancer has realistic anatomy, a complete unobstructed face and both fully visible expressive hands. Accurately depicted tabla drums. A small marigold arrangement and a SINGLE brass diya with an unlit wick sit at lower RIGHT foreground on the stage. Golden yellow, vermilion, cobalt, emerald pigments. No hanging bulb strings or floating lamps. Wide editorial foreground composition for a 600 by 240px consumer app campaign area, usable ratio about 2.5:1. Arrange subjects horizontally in a coherent scene. On a larger transparent canvas the COMPLETE painted scene must occupy a wide central horizontal band; leave unused top and bottom fully transparent so they can be trimmed without cutting any subject. The outside background is genuinely transparent alpha. Organic dry-brush painted boundary, painted ground under the scene, no rectangular backdrop or opaque sky. No text. Do not make a website screenshot. No generic white rectangular border. No loose object floating apart from the scene.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/culture/wide.webp",
+    "source": ".local/artwork-sources/discovery/culture-wide.png",
+    "width": 1200,
+    "height": 502,
+    "bytes": 267990,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "culture-mobile",
+    "theme": "culture",
+    "format": "mobile",
+    "target": "campaigns/discovery/culture/mobile.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-ca88d7f6-9234-4dc9-b9bd-54a2b19bae8c.png",
+    "prompt": "Create a professional expressive contemporary oil painting with thick visible impasto brushstrokes, rich pigment texture, realistic and immediately recognizable subjects, vibrant eye-catching contemporary colors, sophisticated editorial composition, strong directional lighting, deep contrasting shadows, luminous highlights, accurate anatomy and object proportions, organic painted edges, controlled visual detail and handcrafted artistic character. The painting must directly represent the requested topic. Use bright complementary colors with professional color harmony. Avoid pale washed-out colors, generic vector illustration, cartoon styling, plastic 3D rendering, abstract symbolism, distorted anatomy, unrelated objects, excessive visual clutter, embedded text, logos and watermarks. An Indian classical dancer in rich vermilion and emerald silk and a tabla musician performing on a small real stage. The dancer has realistic anatomy, a complete unobstructed face and both fully visible expressive hands. Accurately depicted tabla drums. A small marigold arrangement and a SINGLE brass diya with an unlit wick sit at lower RIGHT foreground on the stage. Golden yellow, vermilion, cobalt, emerald pigments. No hanging bulb strings or floating lamps. Independent compact composition for a 200 by 165px mobile consumer app header, usable ratio about 5:4. Closely frame the recognizable people and contextual interaction object together. Keep every face, hair and important instrument fully inside the image with comfortable margins; omit unnecessary background crowd detail. The outside background is genuinely transparent alpha. Organic dry-brush painted boundary, painted ground under the scene, no rectangular backdrop or opaque sky. No text. Do not make a website screenshot. No generic white rectangular border. No loose object floating apart from the scene.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/culture/mobile.webp",
+    "source": ".local/artwork-sources/discovery/culture-mobile.png",
+    "width": 640,
+    "height": 515,
+    "bytes": 155598,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "winter-wide",
+    "theme": "winter",
+    "format": "wide",
+    "target": "campaigns/discovery/winter/wide.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-cbff2700-35d3-4ef7-9b67-b982851a8161.png",
+    "prompt": "Create a professional expressive contemporary oil painting with thick visible impasto brushstrokes, rich pigment texture, realistic and immediately recognizable subjects, vibrant eye-catching contemporary colors, sophisticated editorial composition, strong directional lighting, deep contrasting shadows, luminous highlights, accurate anatomy and object proportions, organic painted edges, controlled visual detail and handcrafted artistic character. The painting must directly represent the requested topic. Use bright complementary colors with professional color harmony. Avoid pale washed-out colors, generic vector illustration, cartoon styling, plastic 3D rendering, abstract symbolism, distorted anatomy, unrelated objects, excessive visual clutter, embedded text, logos and watermarks. Two adult friends in crimson and cobalt winter coats sharing a warm drink at a festive winter market. All faces and hair fully inside the painted bounds. A real pine branch curves naturally from the RIGHT edge and supports one crimson ornament and one small unlit gold star near the lower RIGHT. A small wood stall suggests the setting. Deep pine, crimson, luminous warm gold and cobalt pigments. No repeated lights, no Edison bulbs, no snowmen or cartoon characters. Wide editorial foreground composition for a 600 by 240px consumer app campaign area, usable ratio about 2.5:1. Arrange subjects horizontally in a coherent scene. On a larger transparent canvas the COMPLETE painted scene must occupy a wide central horizontal band; leave unused top and bottom fully transparent so they can be trimmed without cutting any subject. The outside background is genuinely transparent alpha. Organic dry-brush painted boundary, painted ground under the scene, no rectangular backdrop or opaque sky. No text. Do not make a website screenshot. No generic white rectangular border. No loose object floating apart from the scene.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/winter/wide.webp",
+    "source": ".local/artwork-sources/discovery/winter-wide.png",
+    "width": 1200,
+    "height": 459,
+    "bytes": 263642,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "winter-mobile",
+    "theme": "winter",
+    "format": "mobile",
+    "target": "campaigns/discovery/winter/mobile.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-bf8d13ae-2bd1-4b18-8f3a-246df0787d50.png",
+    "prompt": "Create a professional expressive contemporary oil painting with thick visible impasto brushstrokes, rich pigment texture, realistic and immediately recognizable subjects, vibrant eye-catching contemporary colors, sophisticated editorial composition, strong directional lighting, deep contrasting shadows, luminous highlights, accurate anatomy and object proportions, organic painted edges, controlled visual detail and handcrafted artistic character. The painting must directly represent the requested topic. Use bright complementary colors with professional color harmony. Avoid pale washed-out colors, generic vector illustration, cartoon styling, plastic 3D rendering, abstract symbolism, distorted anatomy, unrelated objects, excessive visual clutter, embedded text, logos and watermarks. Two adult friends in crimson and cobalt winter coats sharing a warm drink at a festive winter market. All faces and hair fully inside the painted bounds. A real pine branch curves naturally from the RIGHT edge and supports one crimson ornament and one small unlit gold star near the lower RIGHT. A small wood stall suggests the setting. Deep pine, crimson, luminous warm gold and cobalt pigments. No repeated lights, no Edison bulbs, no snowmen or cartoon characters. Independent compact composition for a 200 by 165px mobile consumer app header, usable ratio about 5:4. Closely frame the recognizable people and contextual interaction object together. Keep every face, hair and important instrument fully inside the image with comfortable margins; omit unnecessary background crowd detail. The outside background is genuinely transparent alpha. Organic dry-brush painted boundary, painted ground under the scene, no rectangular backdrop or opaque sky. No text. Do not make a website screenshot. No generic white rectangular border. No loose object floating apart from the scene.",
+    "group": "campaigns",
+    "path": "apps/web/public/assets/campaigns/discovery/winter/mobile.webp",
+    "source": ".local/artwork-sources/discovery/winter-mobile.png",
+    "width": 640,
+    "height": 512,
+    "bytes": 149922,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  },
+  {
+    "id": "sports",
+    "group": "categories",
+    "target": "artwork/soft/categories/sports.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-8d726c57-dbc3-48e8-8359-de14a50b1f49.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/categories/sports.webp",
+    "source": ".local/artwork-sources/editorial/categories-sports.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 57568,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/categories/sports-small.webp",
+        "bytes": 15164
+      }
+    ]
+  },
+  {
+    "id": "gaming",
+    "group": "categories",
+    "target": "artwork/soft/categories/gaming.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-0258ad78-a080-4f30-a4e4-b4777bf1619e.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/categories/gaming.webp",
+    "source": ".local/artwork-sources/editorial/categories-gaming.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 45228,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/categories/gaming-small.webp",
+        "bytes": 11600
+      }
+    ]
+  },
+  {
+    "id": "food",
+    "group": "categories",
+    "target": "artwork/soft/categories/food.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-4c89ced6-451a-4fd6-9b36-a57bd1bd7131.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/categories/food.webp",
+    "source": ".local/artwork-sources/editorial/categories-food.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 67052,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/categories/food-small.webp",
+        "bytes": 16400
+      }
+    ]
+  },
+  {
+    "id": "outdoor",
+    "group": "categories",
+    "target": "artwork/soft/categories/outdoor.webp",
+    "generatedPath": "C:\\Users\\nbala\\.codex\\generated_images\\01a263a8-2568-76a3-b66f-7d1b95de3b40\\exec-76dfeab5-1867-444e-be44-461ebcc8ae05.png",
+    "prompt": "Repaint the first image in the original expressive contemporary oil-on-canvas style of the second image. Use image one for the same simple subject, object count, approximate placement and framing. Use image two solely to guide the thick visible pigment texture and the rich color contrast. Develop clearer light and shaded planes, some rich dark tones and one confident saturated accent color. Keep the setting simple and the subjects readily identifiable at thumbnail scale. Use broad tactile mid-size palette-knife strokes rather than tiny noise or fine details. A broad softly painted mid-light background, only a few built-in complementary colors, no additions to the scenery. Square artwork. No readable lettering, logos, watermark, clutter or imitation website interface.",
+    "path": "apps/web/public/assets/artwork/soft/categories/outdoor.webp",
+    "source": ".local/artwork-sources/editorial/categories-outdoor.png",
+    "width": 512,
+    "height": 512,
+    "bytes": 74852,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/soft/categories/outdoor-small.webp",
+        "bytes": 17938
+      }
+    ]
+  },
+  {
+    "id": "poster-business",
+    "group": "posters",
+    "target": "artwork/sunlit/posters/business.webp",
+    "topic": "poster-business",
+    "source": ".local/artwork-sources/sunlit/poster-business.png",
+    "path": "apps/web/public/assets/artwork/sunlit/posters/business.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. Wide architectural view of a designer conference, a contemporary sandstone cultural centre with beautiful repeating arches in Bengaluru, bright cobalt sky above. The central sunlit open air courtyard is full of rows of people in bright clothing viewed from behind, listening to a small single standing speaker on a low stage with a large stunning geometric cobalt, cream and vermilion textile backdrop. No screens or signs. Vivid pink bougainvillea hangs just into the upper left of the picture. The architecture, colors and light are the main subject.",
+    "width": 1440,
+    "height": 960,
+    "bytes": 431140,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/business-small.webp",
+        "bytes": 63928
+      },
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/business-medium.webp",
+        "bytes": 153538
+      }
+    ]
+  },
+  {
+    "id": "poster-networking",
+    "group": "posters",
+    "target": "artwork/sunlit/posters/networking.webp",
+    "topic": "poster-networking",
+    "source": ".local/artwork-sources/sunlit/poster-networking.png",
+    "path": "apps/web/public/assets/artwork/sunlit/posters/networking.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. A tranquil gathering for a conversation evening in a beautiful old Bengaluru courtyard café at sundown. Dominant focus on an amber arched verandah with blue shutter doors, vivid magenta bougainvillea cascading from a terracotta roof and festive warm lights. In the foreground lower middle, a small group of four young Indian professionals talking around a table seen from a distance, not a portrait. Keep wide architectural view, warm sunshine, calm airy sky, soft cool shadows.",
+    "width": 1440,
+    "height": 960,
+    "bytes": 431494,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/networking-small.webp",
+        "bytes": 66580
+      },
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/networking-medium.webp",
+        "bytes": 158200
+      }
+    ]
+  },
+  {
+    "id": "poster-workshop",
+    "group": "posters",
+    "target": "artwork/sunlit/posters/workshop.webp",
+    "topic": "poster-workshop",
+    "source": ".local/artwork-sources/sunlit/poster-workshop.png",
+    "path": "apps/web/public/assets/artwork/sunlit/posters/workshop.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. A beautiful colorful still life of a hands-on branding and design workshop in Mumbai. A vivid turquoise ceramic pot filled with paintbrushes at center in warm sunshine on a golden wooden desk, a sketchbook open to a beautiful colorful hand painted abstract composition, a fanned-out deck of vivid paint color chips in the foreground and a small scarlet jar of paint. Behind this a large bright open window with a glimpse of the deep blue Arabian Sea and a distant sunlit Mumbai skyline. Keep the scene simple and generously lit with color and natural shadows. No people.",
+    "width": 1440,
+    "height": 960,
+    "bytes": 389982,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/workshop-small.webp",
+        "bytes": 58928
+      },
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/workshop-medium.webp",
+        "bytes": 139036
+      }
+    ]
+  },
+  {
+    "id": "poster-community",
+    "group": "posters",
+    "target": "artwork/sunlit/posters/community.webp",
+    "topic": "poster-community",
+    "source": ".local/artwork-sources/sunlit/poster-community.png",
+    "path": "apps/web/public/assets/artwork/sunlit/posters/community.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. A radiant Indian seaside rooftop terrace at sunset, a small gathering of young adult Indian friends seen at medium distance sitting together at an outdoor table sharing ideas and laughing. The horizon of the sea with glowing sunset reflections and a distant Chennai lighthouse in the background. Coconut palms framing one edge, one strand of glowing golden café lights across a coral pink and orange evening sky with hints of turquoise and soft violet. Scenic wide view with a central group and lively colors.",
+    "width": 1440,
+    "height": 960,
+    "bytes": 383712,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/community-small.webp",
+        "bytes": 56252
+      },
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/community-medium.webp",
+        "bytes": 135166
+      }
+    ]
+  },
+  {
+    "id": "poster-summit",
+    "group": "posters",
+    "target": "artwork/sunlit/posters/summit.webp",
+    "topic": "poster-summit",
+    "source": ".local/artwork-sources/sunlit/poster-summit.png",
+    "path": "apps/web/public/assets/artwork/sunlit/posters/summit.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. Architecture is the main subject. A spectacular modern glass and sandstone convention centre on the banks of a shimmering blue urban lake in India. Confident sweeping curved roof, golden afternoon sun glinting across the glass. A few tiny adult visitors in colorful clothes on the pedestrian promenade headed to a design and technology conference. A clear ultramarine sky with sunlit white clouds and a few jacaranda blossoms framing one corner. Focus on the building, no signage, crisp daylight.",
+    "width": 1440,
+    "height": 960,
+    "bytes": 422806,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/summit-small.webp",
+        "bytes": 61012
+      },
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/summit-medium.webp",
+        "bytes": 146452
+      }
+    ]
+  },
+  {
+    "id": "poster-art",
+    "group": "posters",
+    "target": "artwork/sunlit/posters/art.webp",
+    "topic": "poster-art",
+    "source": ".local/artwork-sources/sunlit/poster-art.png",
+    "path": "apps/web/public/assets/artwork/sunlit/posters/art.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. In a beautiful old Pune wada courtyard art fair, a single young artist in a brilliant saffron yellow kurta seen from behind painting a gorgeous vivid turquoise peacock and red flowers on an easel in the middle. A few finished colorful paintings and a couple of visitors in the distance. Ornately carved timber columns, a marigold garland, sunlit ochre facade with teal shutters and a glimpse of blue sky. Wide architectural scene full of vibrant color, the artist is part of the scene rather than a close-up.",
+    "width": 1440,
+    "height": 960,
+    "bytes": 476132,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": [
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/art-small.webp",
+        "bytes": 67910
+      },
+      {
+        "path": "apps/web/public/assets/artwork/sunlit/posters/art-medium.webp",
+        "bytes": 166944
+      }
+    ]
+  },
+  {
+    "id": "local-street",
+    "group": "places",
+    "target": "artwork/sunlit/places/local-street.webp",
+    "topic": "local-street",
+    "source": ".local/artwork-sources/sunlit/local-street.png",
+    "path": "apps/web/public/assets/artwork/sunlit/places/local-street.webp",
+    "prompt": "The attached Charminar, Hyderabad and Gateway of India, Mumbai paintings are STYLE REFERENCES ONLY. Make a fresh original fine-art oil painting in the same series, matching their actual daylight, rich golden highlights and cobalt or turquoise blues, tactile directional brushwork and luminous saturated pigments on canvas. A real place with depth, lively and sunlit, beautiful like a travel painting of India. Use the exact level of realistic detail and natural perspective as those paintings, with broad confident knife marks in quiet areas, finer painterly strokes on the subject. Clean and simple strong composition that reads immediately in a small landscape tile, clear bright local colors. No outlines, comic graphics, print dots, poster graphics, artificial grain, filters or typography, no borders. No copied monuments from the references. Horizontal 3:2 full bleed. A picturesque small Indian town street seen on a bright day, with a single yellow auto-rickshaw driving away along the sunlit road, beneath a huge bright green shade tree on the left, vivid magenta bougainvillea spilling over a turquoise blue courtyard gate on the right, low warm ochre buildings with terracotta roofs, a glimpse of clear blue sky and soft hills in the distance. The auto is bright and prominent near center in the foreground. Simple centered travel painting, no signs, no text, no specific landmark.",
+    "width": 480,
+    "height": 320,
+    "bytes": 59670,
+    "generated": true,
+    "generator": "built-in image_gen",
+    "derivatives": []
+  }
+]

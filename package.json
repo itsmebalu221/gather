@@ -1,0 +1,57 @@
+{
+  "name": "gather",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "workspaces": [
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -n api,web -c cyan,green \"npm run dev -w @gather/api\" \"npm run dev -w @gather/web\"",
+    "build": "npm run build --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test -w @gather/api",
+    "test:integration": "npm run test:integration -w @gather/api",
+    "test:e2e": "playwright test",
+    "db:generate": "prisma generate",
+    "db:migrate": "prisma migrate deploy",
+    "db:dev": "prisma migrate dev",
+    "db:seed": "tsx prisma/seed.ts",
+    "db:local": "node scripts/local-postgres.mjs",
+    "worker": "npm run worker -w @gather/api",
+    "admin:bootstrap": "tsx scripts/bootstrap-admin.ts",
+    "mail:local": "tsx scripts/local-mail.ts",
+    "format": "prettier --write apps scripts prisma/seed.ts docs tests *.json",
+    "doctor": "node scripts/doctor.mjs",
+    "db:backup": "node scripts/database-backup.mjs backup",
+    "db:restore": "node scripts/database-backup.mjs restore",
+    "test:load": "node scripts/load-smoke.mjs",
+    "test:production": "node scripts/production-smoke.mjs"
+  },
+  "prisma": {
+    "seed": "tsx prisma/seed.ts"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^22.19.0",
+    "concurrently": "^9.2.1",
+    "dotenv": "^17.2.3",
+    "embedded-postgres": "19.0.0-beta.20",
+    "lighthouse": "^13.8.0",
+    "prettier": "^3.10.2",
+    "prisma": "6.19.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@prisma/client": "6.19.3"
+  },
+  "overrides": {
+    "effect": "^3.22.1",
+    "deepmerge-ts": "^8.0.0"
+  }
+}

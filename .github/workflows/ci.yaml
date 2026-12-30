@@ -1,0 +1,51 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env: { POSTGRES_USER: gather, POSTGRES_PASSWORD: gather_test, POSTGRES_DB: gather }
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U gather" --health-interval 5s --health-timeout 3s --health-retries 15
+      redis:
+        image: redis:7-alpine
+        ports: ["6379:6379"]
+        options: --health-cmd "redis-cli ping" --health-interval 5s --health-timeout 3s --health-retries 15
+    env:
+      RUN_REDIS_TESTS: "true"
+      REDIS_URL: redis://localhost:6379
+      DATABASE_URL: postgresql://gather:gather_test@localhost:5432/gather?schema=public
+      SESSION_SECRET: ci-only-secret-at-least-32-characters-long
+      WEB_ORIGIN: http://localhost:3000
+      SEED_DEMO: "false"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run db:generate
+      - run: npm run db:migrate
+      - run: npm run db:seed
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run test:integration
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run db:seed
+        env:
+          SEED_DEMO: "true"
+          SEED_OWNER_PASSWORD: "GatherCI!2026"
+      - run: npm run dev > .local-ci.log 2>&1 &
+      - run: node --input-type=module -e "for(let i=0;i<60;i++){try{if((await fetch('http://localhost:3000/api/v1/ready')).ok)process.exit(0)}catch{}await new Promise(r=>setTimeout(r,1000))}process.exit(1)"
+      - run: npm run test:e2e
+        env:
+          E2E_OWNER_PASSWORD: "GatherCI!2026"
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: browser-failures
+          path: |
+            test-results
+            .local-ci.log

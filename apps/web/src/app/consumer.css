@@ -1,0 +1,4366 @@
+/* Gather foundations: shared type and semantic tokens; marketplace layout stays scoped. */
+:root {
+  --font-sans: 'Metropolis', 'Segoe UI', Arial, sans-serif;
+  --brand: #ba193b;
+  --brand-hover: #96132f;
+  --brand-soft: #fff0f2;
+  --text-primary: #27211f;
+  --text-secondary: #62605c;
+  --text-muted: #746c74;
+  --surface: #fff;
+  --surface-warm: #fffcf7;
+  --surface-subtle: #f8f6f2;
+  --border: #eae6e1;
+  --success: #167d52;
+  --warning: #885d12;
+  --error: #c6283d;
+  --editorial-canvas: #f4e5ce;
+  --celebration-yellow: #ffd76a;
+  --royal-cobalt: #284bb8;
+  --emerald: #198a69;
+  --terracotta: #c65c3d;
+  --deep-plum: #382363;
+  --free-heading: #49300e;
+  --free-copy: #624519;
+  --business-canvas: #ddd0f5;
+  --business-copy: #51416a;
+  --information: #265b9b;
+  --ink: var(--text-primary);
+  --muted: var(--text-secondary);
+  --line: var(--border);
+  --forest: var(--brand);
+  --soft: var(--surface-subtle);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --radius-control: 8px;
+  --radius-poster: 12px;
+  --radius-banner: 16px;
+  --radius-sheet: 22px;
+  --motion-fast: 140ms;
+  --motion-normal: 220ms;
+  --content-width: 1280px;
+  --font-display: 44px;
+  --font-heading: 32px;
+  --font-section: 24px;
+  --font-body: 15px;
+  --shadow-overlay: 0 12px 36px #2037271a;
+}
+body {
+  font-family: var(--font-sans);
+  font-weight: 400;
+  color: var(--text-primary);
+}
+h1,
+h2,
+h3 {
+  font-family: var(--font-sans);
+}
+h1 {
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+h2 {
+  font-weight: 700;
+}
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+}
+button,
+a,
+input,
+textarea,
+select {
+  touch-action: manipulation;
+}
+button:not(:disabled):active,
+.button:not(:disabled):active {
+  transform: translateY(1px);
+}
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+  outline: 3px solid var(--brand);
+  outline-offset: 4px;
+}
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+  box-shadow: none;
+}
+input::placeholder,
+textarea::placeholder {
+  color: #747c76;
+  opacity: 1;
+}
+.button {
+  font-weight: 600;
+  min-height: 44px;
+  border-radius: var(--radius-control);
+  font-size: 14px;
+  box-shadow: none;
+}
+.button.primary {
+  background: var(--brand);
+  box-shadow: none;
+}
+.button.primary:hover {
+  background: var(--brand-hover);
+}
+.button.secondary {
+  box-shadow: none;
+}
+.button:disabled {
+  cursor: not-allowed;
+}
+.icon-button {
+  min-width: 40px;
+  min-height: 40px;
+}
+.sr-only {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.skip-link {
+  position: fixed;
+  z-index: 150;
+  top: 8px;
+  left: 16px;
+  padding: 12px 18px;
+  background: var(--brand);
+  color: #fff;
+  border-radius: 8px;
+  clip-path: inset(50%);
+}
+.skip-link:focus-visible {
+  clip-path: none;
+}
+#content-start:focus {
+  outline: none;
+}
+.consumer-shell {
+  background: var(--surface);
+  min-height: 100vh;
+  font-size: var(--font-body);
+  line-height: 1.6;
+}
+.consumer-shell p {
+  color: var(--text-secondary);
+}
+.consumer-shell h1 {
+  font-size: var(--font-heading);
+  line-height: 1.2;
+}
+.consumer-shell h2 {
+  font-size: var(--font-section);
+  line-height: 1.3;
+  letter-spacing: -0.65px;
+}
+.consumer-shell h3 {
+  font-weight: 700;
+}
+.consumer-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--campaign-header, #fff);
+  border-bottom: 1px solid var(--border);
+}
+.consumer-header-inner {
+  max-width: calc(var(--content-width) + 48px);
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  padding: 17px 24px;
+  position: relative;
+}
+.consumer-brand {
+  flex-shrink: 0;
+}
+.consumer-brand .logo {
+  font-size: 29px;
+  font-weight: 800;
+  letter-spacing: -1.3px;
+}
+.consumer-brand .logo-mark {
+  width: 24px;
+  height: 26px;
+}
+.consumer-header .location-picker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-align: left;
+  min-height: 44px;
+  flex-shrink: 0;
+  padding: 0 0 0 22px;
+  border-left: 1px solid var(--border);
+  color: var(--brand);
+}
+.location-picker small {
+  font-size: 10px;
+  color: var(--text-secondary);
+  display: block;
+  line-height: 1.5;
+}
+.location-picker strong {
+  font-size: 14px;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  line-height: 1.6;
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.global-search-wrap {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+.global-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid transparent;
+  background: #f4f5f2;
+  border-radius: 12px;
+  padding: 0 15px;
+  min-height: 48px;
+  color: #70786f;
+}
+.global-search.search-focused {
+  background: #fff;
+  border-color: var(--brand);
+}
+.global-search input {
+  padding: 0;
+  background: none;
+  border: 0;
+  outline: none;
+  box-shadow: none;
+  min-height: 46px;
+  border-radius: 0;
+  font-size: 13px;
+  color: var(--text-primary);
+  min-width: 0;
+}
+.global-search input:focus-visible {
+  outline: none;
+}
+.global-search button {
+  padding: 8px;
+  min-width: 36px;
+  min-height: 40px;
+  display: grid;
+  place-items: center;
+}
+.global-search kbd {
+  border: 1px solid #dce0d8;
+  border-radius: 4px;
+  padding: 0 6px;
+  font-size: 11px;
+  color: #747b73;
+}
+.consumer-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  flex-shrink: 0;
+}
+.consumer-header-actions > a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  min-height: 44px;
+}
+.consumer-header-actions > a.active {
+  color: var(--brand);
+}
+.consumer-avatar {
+  width: 40px;
+  min-height: 40px;
+  background: var(--brand-soft);
+  border: 1px solid #d9e2d5;
+  border-radius: 50%;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: var(--brand);
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+}
+.consumer-subnav {
+  border-bottom: 1px solid var(--border);
+  background: #fff;
+}
+.consumer-subnav > div {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  max-width: calc(var(--content-width) + 48px);
+  padding: 0 24px;
+  margin: auto;
+  white-space: nowrap;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.consumer-subnav a {
+  font-size: 12px;
+  font-weight: 600;
+  min-height: 49px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  border-bottom: 2px solid transparent;
+  padding: 4px 0 0;
+  color: var(--text-secondary);
+}
+.consumer-subnav a[aria-current='page'] {
+  color: var(--brand);
+  border-bottom-color: var(--brand);
+}
+.consumer-subnav .organizer-link {
+  margin-left: auto;
+  font-size: 11px;
+}
+.market-main {
+  max-width: calc(var(--content-width) + 48px);
+  margin: auto;
+  padding: 24px 24px 48px;
+  min-width: 0;
+}
+.campaign-hero {
+  min-height: 284px;
+  background: var(--campaign-background);
+  color: var(--campaign-text);
+  border-radius: var(--radius-banner);
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  overflow: hidden;
+}
+.campaign-copy {
+  padding: 30px 40px;
+  position: relative;
+  z-index: 2;
+  align-self: center;
+}
+.campaign-eyebrow {
+  font-size: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  letter-spacing: 0.4px;
+  margin-bottom: 15px;
+}
+.campaign-eyebrow > span {
+  width: 7px;
+  height: 7px;
+  background: currentColor;
+  border-radius: 50%;
+}
+.consumer-shell .campaign-copy h1 {
+  font-size: var(--font-display);
+  line-height: 1.09;
+  letter-spacing: -1.8px;
+  white-space: pre-line;
+  max-width: 440px;
+  font-weight: 800;
+}
+.consumer-shell .campaign-copy p {
+  color: var(--campaign-text);
+  opacity: 0.86;
+  max-width: 350px;
+  font-size: 12px;
+  line-height: 1.75;
+  margin-top: 13px;
+}
+.campaign-button {
+  background: var(--campaign-accent);
+  color: #fff;
+  margin-top: 20px;
+  padding: 10px 15px;
+  font-size: 12px;
+  min-height: 42px;
+}
+.campaign-dark .campaign-button {
+  color: var(--campaign-background);
+}
+.campaign-button:hover {
+  filter: brightness(0.95);
+}
+.campaign-artwork {
+  position: relative;
+  min-height: 284px;
+  isolation: isolate;
+}
+.campaign-decoration {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  pointer-events: none;
+  color: var(--campaign-accent);
+  opacity: 0.45;
+}
+.campaign-dark .campaign-decoration {
+  color: var(--campaign-secondary);
+}
+.hero-pass {
+  width: 191px;
+  height: 236px;
+  position: absolute;
+  left: 21%;
+  top: 21px;
+  background: #fdf9ed;
+  color: #b81e38;
+  transform: rotate(9deg);
+  border-radius: 5px;
+  box-shadow: 4px 7px 0 #203b3020;
+  padding: 15px;
+  overflow: hidden;
+}
+.hero-pass > span {
+  font-size: 7px;
+  letter-spacing: 1.5px;
+  font-weight: 700;
+  display: block;
+}
+.hero-pass > .original-illustration {
+  height: 130px;
+  width: 156px;
+  position: relative;
+  left: 3px;
+  top: -5px;
+}
+.hero-pass > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 13px;
+  line-height: 1.4;
+  border-top: 1px dashed #91a18d;
+  padding-top: 11px;
+  margin-top: -5px;
+}
+.hero-pass i:before,
+.hero-pass i:after {
+  content: '';
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--campaign-background);
+  position: absolute;
+  top: 167px;
+  left: -9px;
+}
+.hero-pass i:after {
+  left: auto;
+  right: -9px;
+}
+.hero-pass-back {
+  left: 42%;
+  top: 38px;
+  transform: rotate(-9deg);
+  background: var(--brand);
+  color: #e0e7c4;
+  z-index: -1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.hero-pass-back > span {
+  font-size: 21px;
+  letter-spacing: -1px;
+  line-height: 1.2;
+  margin-top: 12px;
+  max-width: 110px;
+}
+.hero-pass-back > strong {
+  font-size: 52px;
+  letter-spacing: -4px;
+  align-self: flex-end;
+}
+.hero-pass-back i:before,
+.hero-pass-back i:after {
+  top: 166px;
+}
+.campaign-art-caption {
+  position: absolute;
+  right: 32px;
+  bottom: 15px;
+  font-size: 8px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  text-align: right;
+  color: var(--campaign-text);
+}
+.campaign-art-caption span {
+  display: block;
+}
+.mini-eyebrow {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: var(--text-secondary);
+}
+.market-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 21px;
+}
+.market-section-heading > div {
+  min-width: 0;
+}
+.market-section-heading h2 {
+  font-size: 23px;
+  letter-spacing: -0.8px;
+  font-weight: 800;
+}
+.market-section-heading p {
+  font-size: 12px;
+  margin-top: 6px;
+}
+.market-section-heading > a,
+.market-section-heading > button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand);
+  font-size: 11px;
+  font-weight: 700;
+  flex-shrink: 0;
+  min-height: 44px;
+}
+.interest-section {
+  padding: 32px 0 0;
+}
+.interest-section .market-section-heading {
+  margin-bottom: 16px;
+}
+.illustrated-categories {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 20px;
+}
+.illustrated-category {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 10px;
+  min-width: 0;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 0 0 4px;
+}
+.category-tile-art {
+  width: 100%;
+  height: 108px;
+  display: grid;
+  place-items: center;
+  background: #eff2e8;
+  border-radius: 12px;
+  position: relative;
+  transition: transform var(--motion-fast);
+}
+.illustrated-category:hover .category-tile-art {
+  transform: translateY(-3px);
+}
+.illustrated-category.selected .category-tile-art {
+  outline: 2px solid var(--brand);
+  outline-offset: 3px;
+}
+.category-tile-art > .original-illustration {
+  width: 132px;
+  height: 114px;
+  margin-top: 0;
+  transition: transform var(--motion-normal);
+}
+.illustrated-category:hover .original-illustration {
+  transform: rotate(-4deg);
+}
+.category-business {
+  background: #edf0df;
+}
+.category-workshop {
+  background: #fae9db;
+}
+.category-community {
+  background: #e5eee5;
+}
+.category-art {
+  background: #f5e5eb;
+}
+.category-tech {
+  background: #e4edf7;
+}
+.category-music {
+  background: #eee4f5;
+}
+.category-college {
+  background: #e5f1f3;
+}
+.category-comedy {
+  background: #fff1d6;
+}
+.category-sports {
+  background: #e6f2e4;
+}
+.category-gaming {
+  background: #eae7f4;
+}
+.category-food {
+  background: #f7e9db;
+}
+.category-family {
+  background: #f5e8e0;
+}
+.category-skeleton {
+  height: 138px;
+  background: #f0f2ed;
+  border-radius: 12px;
+  animation: skeleton-pulse 1.4s ease-in-out infinite;
+}
+.market-collection {
+  margin-top: 40px;
+}
+.market-event-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.event-rail {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - 72px) / 4);
+  gap: 24px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: #c5d2c3 transparent;
+  padding: 0 0 8px;
+}
+.market-event-card {
+  min-width: 0;
+  scroll-snap-align: start;
+  position: relative;
+}
+.market-poster-wrap {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: var(--radius-poster);
+  background: var(--surface-subtle);
+}
+.consumer-poster.event-art {
+  aspect-ratio: 1/1.04;
+  height: auto;
+  min-height: 0;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+  display: block;
+  padding: 21px;
+  background: #e5ebdd;
+  color: #284e40;
+  border-radius: var(--radius-poster);
+  transition: transform var(--motion-normal);
+}
+.consumer-poster.event-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  aspect-ratio: 1/1.04;
+}
+.consumer-poster.event-art:has(img) {
+  padding: 0;
+}
+.consumer-poster.poster-violet {
+  background: #e8dcff;
+  color: #492681;
+}
+.consumer-poster.poster-peach {
+  background: #ffd8af;
+  color: #823714;
+}
+.consumer-poster.poster-blue {
+  background: #cdeaff;
+  color: #164d7c;
+}
+.consumer-poster.poster-ink {
+  background: #30254f;
+  color: #ffe796;
+}
+.poster-topline {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+  font-size: 7px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+  max-width: calc(100% - 25px);
+}
+.poster-topline > span:last-child {
+  font-size: 19px;
+  letter-spacing: -1px;
+  text-transform: none;
+  position: absolute;
+  bottom: 17px;
+  right: 22px;
+}
+.consumer-poster.event-art .poster-title {
+  font-size: 31px;
+  letter-spacing: -1.6px;
+  line-height: 1.05;
+  font-weight: 800;
+  position: relative;
+  z-index: 2;
+  margin-top: 24px;
+  max-width: 90%;
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: inherit;
+}
+.consumer-poster > .original-illustration {
+  width: 65%;
+  height: auto;
+  position: absolute;
+  bottom: 25px;
+  right: -1px;
+  max-height: 51%;
+}
+.poster-community > .original-illustration {
+  right: 0;
+  width: 70%;
+}
+.poster-footnote {
+  position: absolute;
+  left: 21px;
+  bottom: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  width: calc(100% - 75px);
+  font-size: 6px;
+  letter-spacing: 0.6px;
+  line-height: 1.4;
+}
+.poster-footnote > svg {
+  display: none;
+}
+.market-event-card:hover .consumer-poster {
+  transform: scale(1.025);
+}
+.save-event {
+  position: absolute;
+  z-index: 3;
+  top: 11px;
+  right: 11px;
+  width: 36px;
+  min-height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #fff;
+  color: #4e5e51;
+  transition:
+    transform var(--motion-fast),
+    color var(--motion-fast);
+  box-shadow: 0 1px 5px #1d302017;
+}
+.save-event:hover {
+  transform: scale(1.08);
+}
+.save-event.is-saved {
+  color: var(--brand);
+}
+.market-card-info {
+  padding: 13px 1px 0;
+}
+.event-date-line {
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #4f6558 !important;
+  white-space: nowrap;
+}
+.event-date-line > span {
+  margin-left: auto;
+  font-size: 8px;
+  color: var(--text-secondary);
+  max-width: 90px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.market-card-info h3 {
+  font-size: 17px;
+  letter-spacing: -0.5px;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-top: 7px;
+}
+.market-card-info h3 a {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.event-location {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  font-size: 11px;
+  line-height: 1.6;
+  margin-top: 6px;
+  color: var(--text-secondary);
+  min-height: 18px;
+}
+.event-location svg {
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+.market-price {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  margin-top: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.market-price strong {
+  font-size: 16px;
+  letter-spacing: -0.3px;
+  color: var(--text-primary);
+  font-weight: 700;
+}
+.market-price span {
+  font-size: 9px;
+  color: var(--text-secondary);
+}
+.market-price > svg {
+  margin-left: auto;
+  color: var(--brand);
+  align-self: center;
+}
+.poster-status {
+  position: absolute;
+  bottom: 9px;
+  left: 10px;
+  border-radius: 4px;
+  background: #fff5e6;
+  color: #735224;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 4px 7px;
+}
+.event-rank {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 38px;
+  font-weight: 800;
+  color: #fff;
+  text-shadow: 1px 1px 2px #27332b;
+}
+.event-rank > span {
+  font-size: 16px;
+}
+.market-compact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 32px;
+}
+.card-compact {
+  display: grid;
+  grid-template-columns: 114px minmax(0, 1fr);
+  gap: 17px;
+  align-items: center;
+}
+.card-compact .market-card-info {
+  padding: 0;
+}
+.card-compact .consumer-poster.event-art {
+  aspect-ratio: 1/1.15;
+  padding: 10px;
+}
+.card-compact .poster-topline {
+  font-size: 4px;
+  max-width: 90%;
+}
+.card-compact .consumer-poster.event-art .poster-title {
+  font-size: 15px;
+  letter-spacing: -0.5px;
+  margin-top: 11px;
+  max-width: 100%;
+  -webkit-line-clamp: 3;
+}
+.card-compact .poster-footnote {
+  font-size: 4px;
+  left: 10px;
+  bottom: 7px;
+  width: 70%;
+}
+.card-compact .poster-topline > span:last-child {
+  font-size: 12px;
+  right: 10px;
+  bottom: 5px;
+}
+.card-compact .save-event {
+  width: 29px;
+  min-height: 29px;
+  top: 5px;
+  right: 5px;
+}
+.card-compact .save-event svg {
+  width: 15px;
+}
+.card-compact .event-date-line > span {
+  display: none;
+}
+.card-compact .market-card-info h3 {
+  font-size: 16px;
+}
+.card-compact .event-location {
+  font-size: 11px;
+}
+.card-compact .market-price {
+  margin-top: 7px;
+}
+.discovery-promos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 36px;
+}
+.discovery-promo {
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  min-height: 190px;
+  border-radius: var(--radius-banner);
+  padding: 25px 26px;
+  background: #e9eddf;
+}
+.discovery-promo.promo-minds {
+  background: #f6e8db;
+}
+.discovery-promo > div {
+  position: relative;
+  z-index: 1;
+  max-width: 72%;
+}
+.discovery-promo .mini-eyebrow {
+  font-size: 7px;
+  letter-spacing: 0.8px;
+}
+.discovery-promo h2 {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-top: 10px;
+  letter-spacing: -0.9px;
+}
+.discovery-promo > div > span:last-child {
+  font-size: 10px;
+  font-weight: 600;
+  margin-top: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.discovery-promo > .original-illustration {
+  position: absolute;
+  width: 174px;
+  height: 160px;
+  right: 4px;
+  bottom: 4px;
+}
+.organizer-rail {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.organizer-highlight {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  border: 1px solid var(--border);
+  padding: 20px;
+  border-radius: 10px;
+}
+.organizer-monogram {
+  width: 53px;
+  height: 53px;
+  background: #ffe9b2;
+  border-radius: 50%;
+  color: var(--brand);
+  font-size: 14px;
+  font-weight: 800;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.organizer-monogram img {
+  width: 53px;
+  height: 53px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.organizer-highlight strong {
+  font-size: 13px;
+  display: block;
+}
+.organizer-highlight small {
+  font-size: 9px;
+  display: block;
+  margin-top: 3px;
+  color: var(--text-secondary);
+}
+.organizer-highlight > svg {
+  margin-left: auto;
+  color: var(--brand);
+}
+.city-discovery {
+  margin-top: 40px;
+}
+.city-discovery > div:last-child {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+.city-discovery button {
+  min-width: 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 10px;
+  min-height: 74px;
+}
+.city-discovery button > span {
+  min-width: 0;
+}
+.city-discovery button strong {
+  font-size: 12px;
+  display: block;
+}
+.city-discovery button small {
+  font-size: 9px;
+  color: var(--text-secondary);
+  display: block;
+  margin-top: 3px;
+}
+.city-discovery button > svg:last-child {
+  margin-left: auto;
+  color: var(--brand);
+  width: 15px;
+}
+.host-invitation {
+  margin-top: 48px;
+  border-top: 1px solid var(--border);
+  padding-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  justify-content: space-between;
+}
+.host-invitation h2 {
+  margin: 7px 0;
+  font-size: 24px;
+}
+.host-invitation p {
+  font-size: 12px;
+}
+.host-invitation .mini-eyebrow {
+  font-size: 8px;
+}
+.host-invitation > .button {
+  font-size: 12px;
+}
+.consumer-footer {
+  border-top: 1px solid var(--border);
+  padding: 30px max(24px, calc((100vw - var(--content-width)) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #f8f9f6;
+}
+.consumer-footer .logo {
+  font-size: 25px;
+  font-weight: 800;
+}
+.consumer-footer p {
+  font-size: 10px;
+  margin-top: 5px;
+}
+.consumer-footer nav {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+.consumer-footer > span {
+  font-size: 9px;
+  color: var(--text-secondary);
+}
+.consumer-mobile-nav {
+  display: none;
+}
+.consumer-empty {
+  display: flex;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding: 48px 20px;
+}
+.consumer-empty > .original-illustration {
+  width: 170px;
+  height: 145px;
+  margin-bottom: 8px;
+}
+.consumer-empty h2 {
+  font-size: 25px;
+  font-weight: 800;
+}
+.consumer-empty p {
+  max-width: 400px;
+  margin: 12px 0 22px;
+  font-size: 13px;
+}
+.consumer-empty > .button {
+  font-size: 12px;
+}
+.event-skeleton > div {
+  aspect-ratio: 1/1.04;
+  background: #ecf0e9;
+  border-radius: 12px;
+}
+.event-skeleton > span {
+  height: 12px;
+  background: #edf0eb;
+  display: block;
+  width: 70%;
+  margin-top: 14px;
+  border-radius: 3px;
+  animation: skeleton-pulse 1.4s ease-in-out infinite;
+}
+.event-skeleton > span:last-child {
+  width: 40%;
+}
+.event-skeleton > span:nth-child(3) {
+  width: 95%;
+}
+@keyframes skeleton-pulse {
+  50% {
+    opacity: 0.45;
+  }
+}
+.search-suggestions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 9px);
+  z-index: 65;
+  background: #fff;
+  box-shadow: var(--shadow-overlay);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  overflow: hidden;
+}
+.suggestion-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 15px 16px 9px;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+.suggestion-heading > button {
+  font-size: 10px;
+  color: var(--brand);
+  font-weight: 600;
+}
+.search-suggestions [role='option'] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  min-height: 68px;
+  padding: 12px 16px;
+  width: 100%;
+  border-radius: 0;
+}
+.search-suggestions [role='option']:hover,
+.search-suggestions [role='option'].active {
+  background: var(--brand-soft);
+}
+.search-suggestions [role='option'] > svg {
+  color: var(--brand);
+}
+.search-suggestions [role='option'] > svg:last-child {
+  margin-left: auto;
+}
+.search-suggestions strong {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+}
+.search-suggestions small {
+  display: block;
+  font-size: 9px;
+  color: var(--text-secondary);
+  margin-top: 3px;
+}
+.all-search-results {
+  border-top: 1px solid var(--border);
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 13px 16px;
+  min-height: 44px;
+}
+.search-feedback {
+  padding: 15px 16px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.search-feedback button {
+  color: var(--brand);
+  text-decoration: underline;
+}
+.suggestions-loading {
+  padding: 15px 16px;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+.suggestions-loading span {
+  height: 9px;
+  background: #edf0e8;
+  display: block;
+  margin: 15px 0;
+  width: 85%;
+  animation: skeleton-pulse 1.4s ease-in-out infinite;
+}
+.consumer-account-menu {
+  position: absolute;
+  top: 75px;
+  right: 24px;
+  z-index: 70;
+  min-width: 245px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 18px;
+  box-shadow: var(--shadow-overlay);
+}
+.account-menu-dismiss {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  cursor: default;
+}
+.consumer-account-menu > strong {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 4px;
+}
+.consumer-account-menu > small {
+  font-size: 11px;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 15px;
+}
+.consumer-account-menu > a,
+.consumer-account-menu > button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 12px;
+  padding: 10px 0;
+  min-height: 44px;
+  width: 100%;
+}
+.consumer-account-menu > a.button {
+  color: #fff;
+  padding: 8px 12px;
+  justify-content: center;
+  margin-top: 10px;
+}
+.location-search {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  background: var(--surface-subtle);
+  border-radius: 10px;
+  padding: 0 12px;
+  margin-bottom: 18px;
+}
+.location-search input {
+  border: 0;
+  background: transparent;
+  font-size: 14px;
+  box-shadow: none;
+}
+.city-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.city-options > button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  min-height: 55px;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 8px;
+  padding: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  flex-wrap: wrap;
+}
+.city-options > button[aria-pressed='true'] {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+.city-options > button > span {
+  font-size: 8px;
+  color: var(--text-secondary);
+  flex-basis: 100%;
+  margin-left: 27px;
+  font-weight: 400;
+}
+.city-options > button > svg:last-child:not(:first-child) {
+  margin-left: auto;
+}
+.discovery-main,
+.saved-main {
+  padding-top: 33px;
+}
+.discovery-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+.discovery-intro h1 {
+  font-size: 32px;
+  letter-spacing: -1.2px;
+  margin: 7px 0 9px;
+}
+.discovery-intro p {
+  font-size: 12px;
+}
+.discovery-category-tabs {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 26px;
+  scrollbar-width: none;
+}
+.discovery-category-tabs > button {
+  min-height: 49px;
+  flex-shrink: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-bottom: 2px solid transparent;
+  padding: 0 1px 10px;
+}
+.discovery-category-tabs > button[aria-pressed='true'] {
+  border-bottom-color: var(--brand);
+  color: var(--brand);
+}
+.discovery-layout {
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr);
+  gap: 32px;
+}
+.discovery-filter-sidebar {
+  border-right: 1px solid var(--border);
+  padding-right: 24px;
+}
+.discovery-filter-sidebar > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.discovery-filter-sidebar h2 {
+  font-size: 14px;
+  letter-spacing: -0.2px;
+}
+.discovery-filter-sidebar > div:first-child > button {
+  font-size: 10px;
+  color: var(--brand);
+  min-height: 40px;
+}
+.discovery-filter-sidebar .field {
+  margin-bottom: 20px;
+}
+.discovery-filter-sidebar .field > span {
+  font-size: 11px;
+  font-weight: 600;
+}
+.discovery-filter-sidebar input,
+.discovery-filter-sidebar select {
+  font-size: 11px;
+  min-height: 42px;
+  padding: 10px;
+}
+.discovery-results {
+  min-width: 0;
+}
+.discovery-result-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+.results-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1;
+  background: #f5f6f2;
+  padding: 0 13px;
+  border-radius: 8px;
+  min-width: 0;
+}
+.results-search input {
+  border: 0;
+  background: none;
+  box-shadow: none;
+  padding: 11px 0;
+  min-width: 0;
+  font-size: 12px;
+}
+.results-search input:focus-visible {
+  outline: none;
+}
+.results-search:focus-within {
+  outline: 2px solid var(--brand);
+}
+.results-search button {
+  min-width: 30px;
+  min-height: 40px;
+  display: grid;
+  place-items: center;
+}
+.discovery-result-toolbar > select {
+  width: 145px;
+  font-size: 11px;
+  background-color: #fff;
+  min-height: 42px;
+}
+.active-filter-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+.active-filter-chips > button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: var(--brand-soft);
+  color: var(--brand);
+  border-radius: 6px;
+  font-size: 10px;
+  padding: 7px 9px;
+  min-height: 32px;
+}
+.results-count {
+  font-size: 11px;
+  margin: 16px 0 20px;
+}
+.discovery-event-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px 20px;
+}
+.discovery-event-grid .consumer-poster.event-art .poster-title {
+  font-size: 29px;
+}
+.filter-trigger {
+  display: none;
+}
+.consumer-pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-top: 35px;
+}
+.consumer-pagination button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 10px;
+  font-size: 11px;
+  color: var(--brand);
+}
+.consumer-pagination span {
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+.saved-main {
+  min-height: 65vh;
+}
+.saved-main .discovery-intro > svg {
+  color: var(--brand);
+  margin-right: 15px;
+}
+.consumer-shell .public-main {
+  max-width: calc(var(--content-width) + 48px);
+  padding-left: 24px;
+  padding-right: 24px;
+}
+.consumer-shell .events-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.consumer-shell .public-title h1 {
+  font-size: 36px;
+  font-weight: 800;
+}
+.consumer-shell .public-title p {
+  font-size: 14px;
+}
+.consumer-shell .event-detail-main {
+  padding-top: 25px;
+}
+.consumer-shell .event-detail-grid {
+  grid-template-columns: minmax(0, 1fr) 350px;
+  gap: 48px;
+}
+.consumer-shell .event-detail-grid > article {
+  min-width: 0;
+}
+.consumer-shell .event-detail-grid h1 {
+  font-size: 33px;
+  font-weight: 800;
+  letter-spacing: -1.2px;
+}
+.consumer-shell .event-detail-grid h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+.consumer-shell .event-detail-grid p {
+  font-size: 13px !important;
+  line-height: 1.8 !important;
+}
+.consumer-shell .detail-hero {
+  height: auto;
+  aspect-ratio: 2.35;
+  overflow: hidden;
+  max-height: 430px;
+  border-radius: 14px;
+  margin-bottom: 24px;
+}
+.consumer-shell .detail-hero .consumer-poster {
+  aspect-ratio: 2.35;
+  min-height: 0;
+}
+.consumer-shell .detail-hero .poster-title {
+  font-size: 50px !important;
+  max-width: 55%;
+  margin-top: 25px !important;
+}
+.consumer-shell .detail-hero .original-illustration {
+  width: 38%;
+  height: 90%;
+  max-height: none;
+  bottom: 5%;
+  right: 4%;
+}
+.consumer-shell .detail-hero .poster-topline {
+  font-size: 9px;
+}
+.consumer-shell .detail-hero .poster-footnote {
+  font-size: 8px;
+}
+.consumer-shell .detail-meta {
+  margin-top: 20px;
+}
+.consumer-shell .detail-meta strong {
+  font-size: 13px;
+}
+.consumer-shell .detail-meta p {
+  font-size: 11px !important;
+}
+.consumer-shell .event-detail-grid .sticky-ticket {
+  top: 100px;
+  border-color: #dce3d9;
+  border-radius: 12px;
+  box-shadow: none;
+  position: sticky;
+}
+.consumer-shell .sticky-ticket .panel-header {
+  padding: 20px 21px 13px;
+  border-bottom: 0;
+}
+.consumer-shell .sticky-ticket .panel-header h2 {
+  font-size: 18px;
+  margin: 0;
+}
+.consumer-shell .sticky-ticket .panel-content {
+  padding: 9px 20px 20px;
+}
+.consumer-shell .ticket-option {
+  border-radius: 8px;
+  padding: 13px 11px;
+  min-height: 68px;
+  gap: 10px;
+  margin-bottom: 10px;
+  background: #fff;
+  border-color: var(--border);
+  align-items: center;
+}
+.consumer-shell .ticket-option.selected {
+  background: var(--brand-soft);
+  border-color: var(--brand);
+}
+.consumer-shell .ticket-option strong {
+  font-size: 12px;
+}
+.consumer-shell .ticket-option p {
+  font-size: 10px !important;
+  line-height: 1.5 !important;
+  margin-top: 3px;
+}
+.ticket-sales-note {
+  display: block;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+.mobile-booking-bar {
+  display: none;
+}
+.booking-review {
+  padding: 4px 0;
+}
+.booking-progress {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  margin-bottom: 24px;
+  color: var(--text-secondary);
+}
+.booking-progress span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.booking-progress b {
+  width: 24px;
+  height: 24px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--surface-subtle);
+  font-size: 10px;
+}
+.booking-progress .active {
+  color: var(--brand);
+  font-weight: 600;
+}
+.booking-progress .active b {
+  background: var(--brand);
+  color: #fff;
+}
+.review-event {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+.review-event .consumer-poster.art-small {
+  width: 65px;
+  height: 76px;
+  flex-shrink: 0;
+}
+.review-event h3 {
+  font-size: 15px;
+  font-weight: 700;
+}
+.review-event p {
+  font-size: 11px;
+  margin-top: 4px;
+}
+.review-people {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+.review-people h3 {
+  font-size: 12px;
+  margin-bottom: 9px;
+}
+.review-people p {
+  font-size: 12px;
+  margin: 4px 0;
+}
+.review-costs {
+  padding: 18px 0;
+}
+.review-costs > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+.review-costs .review-total {
+  font-size: 17px;
+  border-top: 1px solid var(--border);
+  padding-top: 15px;
+  font-weight: 700;
+}
+.review-policy {
+  background: var(--surface-subtle);
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 11px;
+  line-height: 1.7;
+}
+.review-policy strong {
+  display: block;
+  font-size: 11px;
+  margin-bottom: 4px;
+}
+.booking-details[hidden] {
+  display: none;
+}
+.consumer-account-layout {
+  display: grid;
+  grid-template-columns: 190px minmax(0, 1fr);
+  gap: 40px;
+  max-width: calc(var(--content-width) + 48px);
+  padding: 36px 24px 50px;
+  margin: auto;
+  min-height: 70vh;
+}
+.consumer-account-sidebar {
+  padding-right: 18px;
+  border-right: 1px solid var(--border);
+}
+.consumer-account-sidebar > h2 {
+  font-size: 18px;
+  margin-bottom: 19px;
+}
+.consumer-account-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.consumer-account-sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 9px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+.consumer-account-sidebar a[aria-current='page'] {
+  background: var(--brand-soft);
+  color: var(--brand);
+  font-weight: 700;
+}
+.consumer-account-content {
+  min-width: 0;
+}
+.consumer-account-content .page-heading h1 {
+  font-size: 28px;
+  font-weight: 800;
+}
+.consumer-account-content .page-heading p {
+  font-size: 12px;
+}
+.consumer-account-content .stats-grid {
+  gap: 16px;
+  margin-bottom: 28px;
+}
+.consumer-account-content .stat-card {
+  padding: 18px 16px;
+}
+.consumer-account-content .stat-card .stat-value {
+  font-size: 25px;
+}
+.consumer-account-content .panel {
+  border-color: var(--border);
+  border-radius: 10px;
+  box-shadow: none;
+}
+.consumer-account-content .empty-state {
+  padding: 35px 20px;
+}
+.consumer-account-content .booking-row {
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 18px;
+}
+.consumer-account-content .consumer-poster.art-small,
+.event-cell .consumer-poster.art-small {
+  width: 44px;
+  height: 52px;
+  aspect-ratio: auto;
+  min-height: 0;
+  padding: 3px;
+  border-radius: 5px;
+  flex-shrink: 0;
+}
+.art-small .poster-topline,
+.art-small .poster-title,
+.art-small .poster-footnote {
+  display: none !important;
+}
+.art-small.consumer-poster > .original-illustration {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  bottom: 0;
+  right: 0;
+}
+.digital-ticket {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  border: 1px solid #dce2d8;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 25px;
+  position: relative;
+  background: #fff;
+}
+.digital-ticket-main {
+  padding: 24px;
+  background: linear-gradient(180deg, #f5f7ef 0, #fff 145px);
+  position: relative;
+}
+.digital-ticket-heading {
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+}
+.digital-ticket-heading .consumer-poster.art-small {
+  width: 75px;
+  height: 91px;
+}
+.digital-ticket-heading h2 {
+  font-size: 22px;
+  margin: 10px 0 0;
+  letter-spacing: -0.8px;
+}
+.digital-ticket-type {
+  font-size: 10px;
+  letter-spacing: 0.4px;
+  font-weight: 600;
+  color: var(--brand);
+  display: block;
+}
+.digital-ticket .ticket-metadata {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin: 21px 0 0;
+}
+.ticket-metadata > div {
+  font-size: 11px;
+  min-width: 120px;
+}
+.ticket-metadata small {
+  display: block;
+  font-size: 9px;
+  margin-bottom: 4px;
+  color: var(--text-secondary);
+}
+.ticket-metadata strong {
+  font-weight: 600;
+}
+.digital-ticket-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+.digital-ticket-actions .button {
+  font-size: 10px;
+  padding: 8px 10px;
+  min-height: 38px;
+}
+.digital-ticket-qr {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  padding: 25px 20px;
+  border-left: 2px dashed #dce2d8;
+  background: #fafbf7;
+}
+.digital-ticket-qr:before,
+.digital-ticket-qr:after {
+  content: '';
+  position: absolute;
+  left: -10px;
+  top: -10px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #dce2d8;
+}
+.digital-ticket-qr:after {
+  top: auto;
+  bottom: -10px;
+}
+.digital-ticket-qr img {
+  width: 142px;
+  height: 142px;
+  object-fit: contain;
+  max-width: 100%;
+  background: #fff;
+}
+.digital-ticket-qr strong {
+  font-size: 10px;
+  font-weight: 600;
+  margin-top: 12px;
+}
+.digital-ticket-qr small {
+  font-size: 9px;
+  text-align: center;
+  color: var(--text-secondary);
+  margin-top: 4px;
+}
+.ticket-reference {
+  display: block;
+  font-size: 9px;
+  color: var(--text-secondary);
+  margin-top: 16px;
+  font-variant-numeric: tabular-nums;
+  word-break: break-all;
+}
+.booking-celebration {
+  background: #edf4e7;
+  border: 1px solid #d5e0c7;
+  border-radius: 12px;
+  padding: 20px 24px;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+.booking-celebration .original-illustration {
+  width: 70px;
+  height: 65px;
+  animation: celebrate-ticket 0.7s ease-out 1;
+}
+.booking-celebration h2 {
+  font-size: 22px;
+}
+.booking-celebration p {
+  font-size: 12px;
+  margin-top: 4px;
+}
+@keyframes celebrate-ticket {
+  0% {
+    transform: scale(0.7) rotate(-12deg);
+    opacity: 0.2;
+  }
+  70% {
+    transform: scale(1.1) rotate(5deg);
+  }
+  100% {
+    transform: none;
+    opacity: 1;
+  }
+}
+.campaign-manager {
+  margin-top: 30px;
+}
+.campaign-manager > p {
+  font-size: 12px;
+  max-width: 640px;
+  margin: 8px 0 20px;
+}
+.campaign-schedule-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 0;
+  border-top: 1px solid var(--border);
+}
+.campaign-schedule-row strong {
+  font-size: 13px;
+}
+.campaign-schedule-row p {
+  font-size: 11px;
+  margin-top: 5px;
+}
+.campaign-schedule-row > div:last-child {
+  display: flex;
+  gap: 10px;
+}
+.campaign-preview {
+  background: var(--campaign-background);
+  color: var(--campaign-text);
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.campaign-preview h3 {
+  font-size: 20px;
+}
+.campaign-preview p {
+  font-size: 12px;
+  color: inherit;
+  margin-top: 8px;
+}
+.workspace-shell {
+  --muted: #626e64;
+  background: #f7f8f5;
+}
+.workspace-shell h1 {
+  font-weight: 750;
+  letter-spacing: -1px;
+}
+.workspace-shell h2 {
+  font-weight: 700;
+}
+.workspace-shell .sidebar-brand .logo {
+  font-weight: 800;
+}
+.workspace-shell .stat-card,
+.workspace-shell .panel {
+  box-shadow: none;
+}
+.workspace-shell .sidebar-nav a.active {
+  background: #e8f0e5;
+}
+.workspace-shell .stat-label,
+.workspace-shell .page-note {
+  color: #616e61;
+}
+.workspace-shell table th {
+  font-weight: 600;
+  color: #5d6a5f;
+}
+.workspace-shell table td {
+  font-size: 12px;
+}
+.workspace-shell .chart-title {
+  font-weight: 700;
+}
+.modal {
+  background: var(--surface);
+  border-radius: 16px;
+  border-color: var(--border);
+  box-shadow: var(--shadow-overlay);
+  max-height: calc(100dvh - 48px);
+  overflow: auto;
+  padding: 26px;
+}
+.modal h2 {
+  font-size: 22px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+.modal-header p {
+  font-size: 12px;
+  line-height: 1.75;
+}
+.modal .field > span {
+  font-size: 12px;
+  font-weight: 600;
+}
+.modal input,
+.modal select,
+.modal textarea {
+  min-height: 44px;
+  font-size: 14px;
+}
+.modal input[type='checkbox'],
+.modal input[type='radio'] {
+  min-height: 20px;
+  width: 20px;
+}
+.modal::backdrop {
+  background: #18251e65;
+  backdrop-filter: none;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+.consumer-shell:has(dialog[open]) .consumer-mobile-nav {
+  display: none;
+}
+@media (min-width: 1600px) {
+  .campaign-hero {
+    min-height: 302px;
+  }
+  .campaign-artwork {
+    min-height: 302px;
+  }
+  .hero-pass {
+    top: 30px;
+  }
+  .hero-pass-back {
+    top: 42px;
+  }
+  .consumer-poster.event-art .poster-title {
+    font-size: 34px;
+  }
+}
+@media (max-width: 1150px) {
+  .consumer-header-inner {
+    gap: 18px;
+  }
+  .consumer-header-actions {
+    gap: 15px;
+  }
+  .consumer-header-actions > a span {
+    display: none;
+  }
+  .consumer-header .location-picker {
+    padding-left: 15px;
+  }
+  .consumer-header .location-picker strong {
+    font-size: 13px;
+    max-width: 120px;
+  }
+  .consumer-subnav > div {
+    gap: 23px;
+  }
+  .consumer-subnav .organizer-link {
+    display: none;
+  }
+  .campaign-copy {
+    padding: 28px;
+  }
+  .campaign-copy h1 {
+    --font-display: 40px;
+  }
+  .hero-pass {
+    left: 14%;
+  }
+  .hero-pass-back {
+    left: 39%;
+  }
+  .campaign-art-caption {
+    right: 20px;
+  }
+  .consumer-poster.event-art .poster-title {
+    font-size: 27px;
+  }
+  .discovery-event-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .discovery-event-grid .consumer-poster.event-art .poster-title {
+    font-size: 31px;
+  }
+  .illustrated-categories {
+    gap: 16px;
+  }
+  .category-tile-art {
+    height: 100px;
+  }
+  .market-section-heading h2 {
+    font-size: 22px;
+  }
+  .discovery-promo h2 {
+    font-size: 21px;
+  }
+  .discovery-promo > .original-illustration {
+    width: 145px;
+    right: 0;
+  }
+  .discovery-promo .mini-eyebrow {
+    font-size: 6px;
+  }
+  .city-discovery > div:last-child {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .consumer-shell .events-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .consumer-shell .event-detail-grid {
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 28px;
+  }
+  .consumer-account-layout {
+    grid-template-columns: 170px minmax(0, 1fr);
+    gap: 26px;
+  }
+  .consumer-account-content .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .digital-ticket {
+    grid-template-columns: minmax(0, 1fr) 175px;
+  }
+  .digital-ticket-qr {
+    padding: 20px 12px;
+  }
+  .digital-ticket-heading h2 {
+    font-size: 20px;
+  }
+  .consumer-account-content .page-heading {
+    align-items: flex-start;
+  }
+  .consumer-account-content .page-heading .button {
+    font-size: 11px;
+  }
+}
+@media (max-width: 900px) {
+  .market-event-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px 18px;
+  }
+  .event-rail {
+    grid-auto-columns: calc((100% - 40px) / 3);
+    gap: 20px;
+  }
+  .market-card-info h3 {
+    font-size: 16px;
+  }
+  .event-date-line > span {
+    display: none;
+  }
+  .illustrated-categories {
+    display: grid;
+    grid-template-columns: repeat(6, 120px);
+    overflow-x: auto;
+    padding: 2px 0 7px;
+    scrollbar-width: none;
+  }
+  .category-tile-art {
+    height: 95px;
+  }
+  .category-tile-art > .original-illustration {
+    width: 115px;
+    height: 100px;
+  }
+  .campaign-art-caption {
+    display: none;
+  }
+  .hero-pass {
+    left: 9%;
+    width: 170px;
+  }
+  .hero-pass-back {
+    left: 41%;
+  }
+  .hero-pass > .original-illustration {
+    width: 140px;
+  }
+  .consumer-poster.event-art .poster-title {
+    font-size: 26px;
+  }
+  .market-compact-grid {
+    gap: 20px;
+  }
+  .card-compact {
+    grid-template-columns: 95px minmax(0, 1fr);
+    gap: 12px;
+  }
+  .card-compact .market-card-info h3 {
+    font-size: 14px;
+  }
+  .discovery-layout {
+    grid-template-columns: 180px minmax(0, 1fr);
+    gap: 24px;
+  }
+  .discovery-event-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .organizer-rail {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .consumer-shell .event-detail-grid {
+    grid-template-columns: minmax(0, 1fr) 290px;
+    gap: 24px;
+  }
+  .consumer-shell .event-detail-grid h1 {
+    font-size: 29px;
+  }
+  .consumer-shell .sticky-ticket .panel-content {
+    padding: 8px 14px 17px;
+  }
+  .consumer-shell .ticket-option {
+    padding: 11px 8px;
+  }
+  .consumer-account-layout {
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 22px;
+  }
+  .consumer-account-content .page-heading {
+    flex-wrap: wrap;
+  }
+  .digital-ticket {
+    grid-template-columns: 1fr;
+  }
+  .digital-ticket-qr {
+    border-left: 0;
+    border-top: 2px dashed #dce2d8;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 15px;
+    padding: 20px;
+  }
+  .digital-ticket-qr:before {
+    left: -10px;
+    top: -10px;
+  }
+  .digital-ticket-qr:after {
+    right: -10px;
+    left: auto;
+    bottom: auto;
+    top: -10px;
+  }
+  .digital-ticket-qr img {
+    width: 100px;
+    height: 100px;
+  }
+  .digital-ticket-qr strong {
+    margin: 0;
+  }
+  .digital-ticket-qr small {
+    max-width: 170px;
+    text-align: left;
+  }
+}
+@media (max-width: 700px) {
+  .consumer-header-inner {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    gap: 12px 14px;
+    padding: 13px 16px 12px;
+  }
+  .consumer-brand .logo {
+    font-size: 24px;
+  }
+  .consumer-brand .logo-mark {
+    width: 20px;
+    height: 22px;
+  }
+  .consumer-header .location-picker {
+    padding-left: 0;
+    border: 0;
+    justify-content: flex-start;
+    min-width: 0;
+    gap: 5px;
+  }
+  .consumer-header .location-picker > svg {
+    display: none;
+  }
+  .location-picker small {
+    font-size: 8px;
+  }
+  .location-picker strong {
+    font-size: 12px !important;
+    max-width: 158px !important;
+  }
+  .global-search-wrap {
+    grid-row: 2;
+    grid-column: 1/-1;
+    width: 100%;
+  }
+  .global-search {
+    min-height: 43px;
+    border-radius: 10px;
+    padding: 0 12px;
+    gap: 9px;
+  }
+  .global-search input {
+    font-size: 12px;
+    min-height: 42px;
+  }
+  .global-search kbd {
+    display: none;
+  }
+  .consumer-header-actions {
+    gap: 0;
+  }
+  .consumer-header-actions > a {
+    display: none;
+  }
+  .consumer-avatar {
+    width: 35px;
+    min-height: 35px;
+    font-size: 10px;
+  }
+  .consumer-subnav > div {
+    padding: 0 16px;
+    gap: 24px;
+  }
+  .consumer-subnav a {
+    font-size: 10px;
+    min-height: 44px;
+    padding-top: 3px;
+  }
+  .consumer-subnav a > svg {
+    width: 14px;
+  }
+  .consumer-subnav a:first-child {
+    gap: 5px;
+  }
+  .consumer-account-menu {
+    top: 61px;
+    right: 16px;
+    min-width: 245px;
+  }
+  .search-suggestions {
+    top: calc(100% + 7px);
+    max-height: 65dvh;
+    overflow-y: auto;
+  }
+  .suggestion-heading {
+    font-size: 10px;
+  }
+  .search-suggestions strong {
+    font-size: 12px;
+  }
+  .search-suggestions small {
+    font-size: 10px;
+  }
+  .search-suggestions [role='option'] {
+    min-height: 68px;
+  }
+  .market-main {
+    padding: 16px 16px 32px;
+  }
+  .campaign-hero {
+    grid-template-columns: 1.1fr 0.9fr;
+    min-height: 221px;
+    border-radius: 12px;
+  }
+  .campaign-copy {
+    padding: 22px 18px;
+    min-width: 0;
+  }
+  .campaign-eyebrow {
+    font-size: 7px;
+    gap: 5px;
+    line-height: 1.4;
+    margin-bottom: 11px;
+    max-width: 145px;
+  }
+  .campaign-eyebrow > span {
+    width: 5px;
+    height: 5px;
+    flex-shrink: 0;
+  }
+  .consumer-shell .campaign-copy h1 {
+    font-size: 31px;
+    letter-spacing: -1.2px;
+    line-height: 1.08;
+    max-width: 220px;
+    white-space: pre-line;
+  }
+  .consumer-shell .campaign-copy p {
+    font-size: 10px;
+    line-height: 1.65;
+    margin-top: 9px;
+    max-width: 190px;
+  }
+  .campaign-button {
+    font-size: 9px;
+    min-height: 36px;
+    padding: 8px 9px;
+    gap: 5px;
+    margin-top: 16px;
+    white-space: normal;
+    text-align: left;
+    line-height: 1.4;
+  }
+  .campaign-button > svg {
+    width: 14px;
+  }
+  .campaign-artwork {
+    min-height: 221px;
+  }
+  .hero-pass {
+    width: 125px;
+    height: 168px;
+    padding: 11px;
+    top: 25px;
+    left: 0;
+    border-radius: 3px;
+  }
+  .hero-pass > span {
+    font-size: 5px;
+    letter-spacing: 1px;
+  }
+  .hero-pass > .original-illustration {
+    width: 105px;
+    height: 91px;
+    left: -2px;
+    top: -3px;
+  }
+  .hero-pass > div {
+    font-size: 9px;
+    padding-top: 8px;
+    margin-top: -3px;
+    gap: 3px;
+  }
+  .hero-pass > div > svg {
+    width: 21px;
+  }
+  .hero-pass i:before,
+  .hero-pass i:after {
+    width: 12px;
+    height: 12px;
+    left: -6px;
+    top: 117px;
+  }
+  .hero-pass i:after {
+    left: auto;
+    right: -6px;
+  }
+  .hero-pass-back {
+    left: 28%;
+    top: 37px;
+  }
+  .hero-pass-back > span {
+    font-size: 14px;
+    margin-top: 7px;
+    max-width: 90px;
+    letter-spacing: -0.6px;
+  }
+  .hero-pass-back > strong {
+    font-size: 36px;
+  }
+  .hero-pass-back i:before,
+  .hero-pass-back i:after {
+    top: 117px;
+  }
+  .campaign-decoration {
+    width: 170%;
+    left: -45%;
+  }
+  .interest-section {
+    padding-top: 27px;
+  }
+  .market-section-heading {
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 16px;
+  }
+  .market-section-heading h2 {
+    font-size: 21px;
+    letter-spacing: -0.8px;
+    line-height: 1.25;
+  }
+  .market-section-heading p {
+    font-size: 11px;
+    margin-top: 6px;
+    max-width: 270px;
+  }
+  .market-section-heading > a {
+    font-size: 9px;
+    gap: 4px;
+    min-height: 30px;
+    white-space: nowrap;
+  }
+  .market-section-heading > a > svg {
+    width: 14px;
+  }
+  .interest-section .market-section-heading p {
+    display: none;
+  }
+  .illustrated-categories {
+    grid-template-columns: repeat(6, 88px);
+    gap: 12px;
+    padding: 2px 0 7px;
+  }
+  .illustrated-category {
+    font-size: 10px;
+    gap: 7px;
+  }
+  .category-tile-art {
+    height: 81px;
+    border-radius: 10px;
+  }
+  .category-tile-art > .original-illustration {
+    width: 96px;
+    height: 89px;
+  }
+  .market-collection {
+    margin-top: 28px;
+  }
+  .market-event-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 13px;
+  }
+  .event-rail {
+    grid-auto-columns: calc((100% - 13px) / 2.05);
+    gap: 13px;
+    scrollbar-width: none;
+  }
+  .consumer-poster.event-art {
+    padding: 13px;
+    border-radius: 10px;
+  }
+  .market-poster-wrap {
+    border-radius: 10px;
+  }
+  .poster-topline {
+    font-size: 4.5px;
+    letter-spacing: 0.7px;
+    max-width: 80%;
+  }
+  .poster-topline > span:last-child {
+    font-size: 14px;
+    right: 13px;
+    bottom: 9px;
+  }
+  .consumer-poster.event-art .poster-title {
+    font-size: 21px;
+    letter-spacing: -1px;
+    margin-top: 16px;
+    line-height: 1.08;
+    max-width: 100%;
+    -webkit-line-clamp: 3;
+  }
+  .consumer-poster > .original-illustration {
+    width: 71%;
+    max-height: 49%;
+    bottom: 17px;
+    right: -4px;
+  }
+  .poster-footnote {
+    font-size: 4px;
+    left: 13px;
+    bottom: 11px;
+    width: calc(100% - 50px);
+    letter-spacing: 0.3px;
+  }
+  .save-event {
+    width: 32px;
+    min-height: 32px;
+    top: 7px;
+    right: 7px;
+  }
+  .save-event > svg {
+    width: 17px;
+  }
+  .market-card-info {
+    padding-top: 11px;
+  }
+  .event-date-line {
+    font-size: 8px;
+    gap: 4px;
+  }
+  .event-date-line > svg {
+    width: 12px;
+    height: 12px;
+  }
+  .event-date-line > span {
+    display: none;
+  }
+  .market-card-info h3 {
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.35;
+    margin-top: 7px;
+    letter-spacing: -0.4px;
+  }
+  .event-location {
+    font-size: 9px;
+    gap: 3px;
+    margin-top: 5px;
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    min-height: 28px;
+  }
+  .event-location svg {
+    display: none;
+  }
+  .market-price {
+    margin-top: 8px;
+    gap: 4px;
+  }
+  .market-price strong {
+    font-size: 14px;
+  }
+  .market-price span {
+    font-size: 8px;
+    line-height: 1.3;
+  }
+  .market-price > svg {
+    width: 14px;
+    flex-shrink: 0;
+  }
+  .market-compact-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .card-compact {
+    grid-template-columns: 92px minmax(0, 1fr);
+    gap: 15px;
+  }
+  .card-compact .market-card-info h3 {
+    font-size: 16px;
+  }
+  .card-compact .event-date-line {
+    font-size: 9px;
+  }
+  .card-compact .event-location {
+    font-size: 10px;
+    min-height: 0;
+  }
+  .card-compact .market-price {
+    margin-top: 9px;
+  }
+  .card-compact .consumer-poster.event-art {
+    padding: 10px;
+    border-radius: 8px;
+    aspect-ratio: 1/1.15;
+  }
+  .card-compact .consumer-poster.event-art .poster-title {
+    font-size: 14px;
+    margin-top: 10px;
+    letter-spacing: -0.4px;
+  }
+  .card-compact .poster-topline {
+    font-size: 3px;
+  }
+  .card-compact .poster-footnote {
+    font-size: 3px;
+    bottom: 8px;
+    left: 10px;
+  }
+  .card-compact .poster-topline > span:last-child {
+    font-size: 10px;
+    right: 8px;
+    bottom: 7px;
+  }
+  .card-compact .save-event {
+    width: 25px;
+    min-height: 25px;
+    top: 4px;
+    right: 4px;
+  }
+  .card-compact .save-event > svg {
+    width: 13px;
+  }
+  .discovery-promos {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    margin: 25px -16px 0;
+    padding: 0 16px;
+  }
+  .discovery-promo {
+    min-height: 158px;
+    min-width: calc(100vw - 60px);
+    padding: 20px;
+    border-radius: 12px;
+    scroll-snap-align: center;
+  }
+  .discovery-promo h2 {
+    font-size: 22px;
+  }
+  .discovery-promo .mini-eyebrow {
+    font-size: 6px;
+  }
+  .discovery-promo > div > span:last-child {
+    font-size: 10px;
+    margin-top: 14px;
+  }
+  .discovery-promo > .original-illustration {
+    width: 130px;
+    height: 130px;
+    right: -1px;
+    bottom: 0;
+  }
+  .organizer-rail {
+    grid-template-columns: 1fr;
+  }
+  .organizer-highlight {
+    padding: 16px;
+    gap: 12px;
+  }
+  .organizer-highlight strong {
+    font-size: 13px;
+  }
+  .organizer-highlight small {
+    font-size: 9px;
+  }
+  .city-discovery {
+    margin-top: 30px;
+  }
+  .city-discovery > div:last-child {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .city-discovery button {
+    padding: 12px;
+    gap: 7px;
+    min-height: 69px;
+  }
+  .city-discovery button > svg:first-child {
+    width: 16px;
+  }
+  .city-discovery button > svg:last-child {
+    width: 13px;
+  }
+  .city-discovery button strong {
+    font-size: 11px;
+  }
+  .city-discovery button small {
+    font-size: 8px;
+  }
+  .host-invitation {
+    margin-top: 32px;
+    padding-top: 24px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+  .host-invitation h2 {
+    font-size: 23px;
+  }
+  .host-invitation p {
+    font-size: 11px;
+  }
+  .host-invitation .mini-eyebrow {
+    font-size: 7px;
+  }
+  .host-invitation > .button {
+    font-size: 12px;
+  }
+  .consumer-footer {
+    padding: 27px 16px calc(95px + env(safe-area-inset-bottom));
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 22px 10px;
+  }
+  .consumer-footer > div {
+    grid-column: 1/-1;
+  }
+  .consumer-footer nav {
+    gap: 12px 20px;
+    font-size: 10px;
+    grid-column: 1/-1;
+  }
+  .consumer-footer > span {
+    font-size: 9px;
+    grid-column: 1/-1;
+  }
+  .consumer-mobile-nav {
+    display: flex;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 45;
+    background: #fff;
+    border-top: 1px solid var(--border);
+    justify-content: space-around;
+    min-height: 66px;
+    padding: 7px 6px calc(7px + env(safe-area-inset-bottom));
+  }
+  .consumer-mobile-nav > a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+    min-height: 48px;
+    min-width: 52px;
+    color: #657065;
+    position: relative;
+  }
+  .consumer-mobile-nav > a > span {
+    font-size: 9px;
+    font-weight: 500;
+  }
+  .consumer-mobile-nav > a[aria-current='page'] {
+    color: var(--brand);
+  }
+  .consumer-mobile-nav > a[aria-current='page']:before {
+    content: '';
+    width: 28px;
+    height: 3px;
+    background: var(--brand);
+    position: absolute;
+    top: -7px;
+    border-radius: 0 0 3px 3px;
+  }
+  .consumer-mobile-nav > a[aria-current='page'] > span {
+    font-weight: 700;
+  }
+  .consumer-empty {
+    padding: 40px 18px;
+  }
+  .consumer-empty h2 {
+    font-size: 24px;
+  }
+  .consumer-empty p {
+    font-size: 12px;
+  }
+  .consumer-empty > .original-illustration {
+    width: 140px;
+    height: 125px;
+  }
+  .discovery-main,
+  .saved-main {
+    padding-top: 25px;
+  }
+  .discovery-intro {
+    align-items: flex-start;
+    margin-bottom: 20px;
+    gap: 12px;
+  }
+  .discovery-intro .mini-eyebrow {
+    font-size: 8px;
+  }
+  .discovery-intro h1 {
+    font-size: 28px;
+    letter-spacing: -1px;
+    margin-top: 8px;
+  }
+  .discovery-intro p {
+    font-size: 11px;
+    max-width: 290px;
+  }
+  .discovery-intro > .filter-trigger {
+    display: flex;
+    font-size: 10px;
+    padding: 6px 9px;
+    min-height: 40px;
+    margin-top: 25px;
+    gap: 5px;
+  }
+  .filter-trigger > span {
+    background: var(--brand);
+    color: #fff;
+    font-size: 8px;
+    padding: 1px 4px;
+    border-radius: 3px;
+  }
+  .filter-trigger svg {
+    width: 14px;
+  }
+  .discovery-category-tabs {
+    gap: 21px;
+    margin: 0 -16px 20px;
+    padding: 0 16px;
+  }
+  .discovery-category-tabs > button {
+    font-size: 11px;
+    min-height: 43px;
+    padding-bottom: 8px;
+  }
+  .discovery-layout {
+    display: block;
+  }
+  .discovery-filter-sidebar {
+    display: none;
+  }
+  .discovery-result-toolbar {
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  .results-search {
+    padding: 0 10px;
+    gap: 6px;
+  }
+  .results-search input {
+    font-size: 11px;
+    padding: 11px 0;
+  }
+  .results-search > svg {
+    width: 16px;
+  }
+  .discovery-result-toolbar > select {
+    width: 113px;
+    min-height: 41px;
+    font-size: 10px;
+    padding-left: 9px;
+    background-position: right 9px center;
+  }
+  .discovery-event-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 13px;
+  }
+  .discovery-event-grid .consumer-poster.event-art .poster-title {
+    font-size: 21px;
+  }
+  .results-count {
+    font-size: 10px;
+    margin: 14px 0 18px;
+  }
+  .active-filter-chips {
+    gap: 6px;
+  }
+  .active-filter-chips > button {
+    font-size: 9px;
+    min-height: 30px;
+  }
+  .saved-main .discovery-intro > svg {
+    width: 24px;
+    margin-top: 28px;
+    margin-right: 4px;
+  }
+  .consumer-shell .public-main {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .consumer-shell .events-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 13px;
+  }
+  .consumer-shell .public-title h1 {
+    font-size: 29px;
+    letter-spacing: -1px;
+  }
+  .consumer-shell .public-title p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .consumer-shell .event-detail-main {
+    padding-top: 20px;
+  }
+  .consumer-shell .detail-hero {
+    aspect-ratio: 1.25;
+    max-height: none;
+    border-radius: 12px;
+    margin-bottom: 21px;
+  }
+  .consumer-shell .detail-hero .consumer-poster {
+    aspect-ratio: 1.25;
+    height: 100%;
+    padding: 21px;
+  }
+  .consumer-shell .detail-hero .poster-title {
+    font-size: 35px !important;
+    max-width: 75%;
+    margin-top: 26px !important;
+  }
+  .consumer-shell .detail-hero .original-illustration {
+    width: 55%;
+    height: auto;
+    max-height: 57%;
+    bottom: 10%;
+    right: 2%;
+  }
+  .consumer-shell .detail-hero .poster-topline {
+    font-size: 7px;
+    max-width: 80%;
+  }
+  .consumer-shell .detail-hero .poster-footnote {
+    font-size: 6px;
+  }
+  .consumer-shell .event-detail-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  .consumer-shell .event-detail-grid > article {
+    width: 100%;
+  }
+  .consumer-shell .event-detail-grid h1 {
+    font-size: 29px;
+    letter-spacing: -1px;
+  }
+  .consumer-shell .event-detail-grid h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+  }
+  .consumer-shell .event-detail-grid p {
+    font-size: 13px !important;
+    line-height: 1.9 !important;
+  }
+  .consumer-shell .event-detail-grid > aside {
+    width: 100%;
+  }
+  .consumer-shell .event-detail-grid .sticky-ticket {
+    position: static;
+  }
+  .consumer-shell .sticky-ticket .panel-header {
+    padding: 20px 20px 13px;
+  }
+  .consumer-shell .sticky-ticket .panel-content {
+    padding: 9px 20px 20px;
+  }
+  .consumer-shell .ticket-option {
+    padding: 15px 12px;
+  }
+  .consumer-shell .ticket-option strong {
+    font-size: 13px;
+  }
+  .consumer-shell .ticket-option p {
+    font-size: 11px !important;
+  }
+  .consumer-shell:has(.event-detail-main) .consumer-mobile-nav {
+    display: none;
+  }
+  .consumer-shell:has(.event-detail-main) .consumer-footer {
+    padding-bottom: calc(110px + env(safe-area-inset-bottom));
+  }
+  .mobile-booking-bar {
+    position: fixed;
+    z-index: 48;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    gap: 20px;
+    background: #fff;
+    border-top: 1px solid var(--border);
+  }
+  .mobile-booking-bar > div {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .mobile-booking-bar strong {
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+  }
+  .mobile-booking-bar small {
+    font-size: 9px;
+    color: var(--text-secondary);
+  }
+  .mobile-booking-bar > .button {
+    font-size: 12px;
+    padding: 12px 18px;
+    min-height: 45px;
+    min-width: 153px;
+  }
+  .consumer-shell:has(dialog[open]) .mobile-booking-bar {
+    display: none;
+  }
+  .consumer-account-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    padding: 25px 16px 35px;
+  }
+  .consumer-account-sidebar {
+    border-right: 0;
+    padding: 0;
+  }
+  .consumer-account-sidebar > h2 {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+  .consumer-account-sidebar nav {
+    flex-direction: row;
+    gap: 8px;
+    overflow-x: auto;
+    margin: 0 -16px;
+    padding: 0 16px;
+    scrollbar-width: none;
+    white-space: nowrap;
+  }
+  .consumer-account-sidebar a {
+    font-size: 10px;
+    min-height: 39px;
+    padding: 9px 11px;
+    border: 1px solid var(--border);
+    flex-shrink: 0;
+    border-radius: 6px;
+    gap: 7px;
+  }
+  .consumer-account-sidebar a > svg {
+    width: 14px;
+  }
+  .consumer-account-sidebar a[aria-current='page'] {
+    border-color: #d2e0ca;
+  }
+  .consumer-account-content .page-heading {
+    margin-bottom: 23px;
+    gap: 15px;
+    align-items: flex-start;
+  }
+  .consumer-account-content .page-heading h1 {
+    font-size: 26px;
+  }
+  .consumer-account-content .page-heading p {
+    font-size: 11px;
+    line-height: 1.8;
+  }
+  .consumer-account-content .stats-grid {
+    gap: 12px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .consumer-account-content .stat-card {
+    padding: 15px 13px;
+    min-width: 0;
+  }
+  .consumer-account-content .stat-label {
+    font-size: 10px;
+  }
+  .consumer-account-content .stat-foot {
+    font-size: 9px;
+  }
+  .consumer-account-content .panel-header {
+    padding: 18px 16px;
+    gap: 12px;
+  }
+  .consumer-account-content .panel-header h2 {
+    font-size: 16px;
+  }
+  .consumer-account-content .panel-header .text-link {
+    font-size: 10px;
+    white-space: nowrap;
+  }
+  .consumer-account-content .booking-row {
+    padding: 17px;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .consumer-account-content .form-page {
+    max-width: 100%;
+  }
+  .consumer-account-content .form-section {
+    padding: 22px 18px;
+  }
+  .consumer-account-content .form-section h2 {
+    font-size: 18px;
+  }
+  .consumer-account-content input,
+  .consumer-account-content select,
+  .consumer-account-content textarea {
+    font-size: 14px;
+    min-height: 44px;
+  }
+  .digital-ticket {
+    margin-bottom: 22px;
+  }
+  .digital-ticket-main {
+    padding: 20px;
+  }
+  .digital-ticket-heading {
+    gap: 12px;
+  }
+  .digital-ticket-heading .consumer-poster.art-small {
+    width: 62px;
+    height: 78px;
+  }
+  .digital-ticket-heading h2 {
+    font-size: 21px;
+    letter-spacing: -0.8px;
+    margin-top: 8px;
+  }
+  .digital-ticket-type {
+    font-size: 9px;
+  }
+  .digital-ticket .ticket-metadata {
+    margin-top: 20px;
+    gap: 16px;
+  }
+  .ticket-metadata > div {
+    min-width: 110px;
+    font-size: 11px;
+    flex: 1;
+  }
+  .ticket-metadata small {
+    font-size: 9px;
+  }
+  .digital-ticket-actions {
+    gap: 9px;
+    margin-top: 21px;
+  }
+  .digital-ticket-actions .button {
+    font-size: 10px;
+    min-height: 42px;
+  }
+  .digital-ticket-qr {
+    padding: 20px;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .digital-ticket-qr img {
+    width: 108px;
+    height: 108px;
+  }
+  .digital-ticket-qr strong {
+    font-size: 11px;
+    max-width: 150px;
+  }
+  .digital-ticket-qr small {
+    max-width: 130px;
+    font-size: 10px;
+  }
+  .booking-celebration {
+    padding: 18px 16px;
+    gap: 12px;
+  }
+  .booking-celebration h2 {
+    font-size: 22px;
+  }
+  .booking-celebration p {
+    font-size: 11px;
+  }
+  .booking-celebration .original-illustration {
+    width: 58px;
+    height: 56px;
+    flex-shrink: 0;
+  }
+  .consumer-pagination {
+    gap: 18px;
+  }
+  .consumer-pagination button {
+    font-size: 11px;
+  }
+  .consumer-pagination span {
+    font-size: 9px;
+  }
+  .modal {
+    margin: auto 0 0;
+    width: 100%;
+    max-width: none !important;
+    max-height: calc(100dvh - 30px);
+    padding: 23px 20px calc(25px + env(safe-area-inset-bottom));
+    border-radius: var(--radius-sheet) var(--radius-sheet) 0 0;
+    border-bottom: 0;
+    animation: sheet-enter 240ms ease-out;
+  }
+  .modal h2 {
+    font-size: 23px;
+    letter-spacing: -0.8px;
+  }
+  .modal-header {
+    margin-bottom: 20px;
+  }
+  .modal-header p {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+  .modal-header .icon-button {
+    min-width: 40px;
+    min-height: 40px;
+  }
+  .modal .field {
+    margin-bottom: 19px;
+  }
+  .modal .form-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+  }
+  .modal .form-actions > .button {
+    flex: 1;
+    font-size: 12px;
+  }
+  .modal input,
+  .modal select,
+  .modal textarea {
+    font-size: 16px;
+  }
+  .city-options > button {
+    font-size: 12px;
+    min-height: 55px;
+  }
+  .city-options > button > span {
+    font-size: 9px;
+  }
+  .campaign-schedule-row {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+  .campaign-schedule-row strong {
+    font-size: 12px;
+  }
+  @keyframes sheet-enter {
+    from {
+      transform: translateY(50px);
+      opacity: 0.5;
+    }
+    to {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+}
+@media (max-width: 360px) {
+  .consumer-header-inner {
+    grid-template-columns: 88px minmax(0, 1fr) 34px;
+    gap: 9px;
+  }
+  .consumer-brand .logo {
+    font-size: 22px;
+  }
+  .consumer-brand .logo-mark {
+    display: none;
+  }
+  .location-picker strong {
+    font-size: 11px !important;
+    max-width: 140px !important;
+  }
+  .campaign-copy {
+    padding: 20px 15px;
+  }
+  .consumer-shell .campaign-copy h1 {
+    font-size: 28px;
+    letter-spacing: -1px;
+  }
+  .campaign-artwork {
+    transform: translateX(10px);
+  }
+  .hero-pass {
+    left: -4px;
+    width: 111px;
+    height: 161px;
+  }
+  .hero-pass > .original-illustration {
+    width: 91px;
+    height: 88px;
+  }
+  .hero-pass-back {
+    left: 28%;
+  }
+  .hero-pass > div {
+    font-size: 8px;
+  }
+  .campaign-hero {
+    grid-template-columns: 1.12fr 0.88fr;
+    min-height: 219px;
+  }
+  .campaign-eyebrow {
+    font-size: 6px;
+  }
+  .consumer-shell .campaign-copy p {
+    font-size: 9px;
+  }
+  .campaign-button {
+    font-size: 8px;
+    padding: 8px;
+    gap: 3px;
+  }
+  .market-section-heading h2 {
+    font-size: 20px;
+  }
+  .market-section-heading > a {
+    font-size: 8px;
+    gap: 3px;
+  }
+  .market-section-heading > a > svg {
+    width: 12px;
+  }
+  .consumer-poster.event-art .poster-title,
+  .discovery-event-grid .consumer-poster.event-art .poster-title {
+    font-size: 18px;
+    letter-spacing: -0.7px;
+    margin-top: 15px;
+  }
+  .consumer-poster.event-art {
+    padding: 11px;
+  }
+  .poster-topline {
+    font-size: 3.5px;
+  }
+  .poster-footnote {
+    font-size: 3.5px;
+    left: 11px;
+    bottom: 10px;
+  }
+  .save-event {
+    width: 29px;
+    min-height: 29px;
+    top: 5px;
+    right: 5px;
+  }
+  .save-event svg {
+    width: 16px;
+  }
+  .market-card-info h3 {
+    font-size: 14px;
+  }
+  .market-price {
+    gap: 3px;
+  }
+  .market-price strong {
+    font-size: 13px;
+  }
+  .market-price span {
+    font-size: 7px;
+  }
+  .event-date-line {
+    font-size: 7.5px;
+    gap: 3px;
+  }
+  .discovery-promo h2 {
+    font-size: 20px;
+  }
+  .discovery-promo > .original-illustration {
+    width: 115px;
+  }
+  .discovery-promo > div > span:last-child {
+    font-size: 9px;
+  }
+  .discovery-intro h1 {
+    font-size: 25px;
+  }
+  .discovery-intro .mini-eyebrow {
+    font-size: 7px;
+  }
+  .filter-trigger {
+    font-size: 9px !important;
+  }
+  .city-discovery button {
+    padding: 10px;
+    gap: 5px;
+  }
+  .city-discovery button strong {
+    font-size: 10px;
+  }
+  .city-discovery button small {
+    font-size: 7px;
+  }
+  .consumer-shell .event-detail-grid h1 {
+    font-size: 26px;
+  }
+  .mobile-booking-bar {
+    gap: 12px;
+  }
+  .mobile-booking-bar > .button {
+    min-width: 140px;
+    font-size: 11px;
+  }
+  .digital-ticket-heading h2 {
+    font-size: 19px;
+  }
+  .digital-ticket-actions .button {
+    font-size: 9px;
+    padding: 7px 8px;
+  }
+  .consumer-account-layout {
+    gap: 20px;
+  }
+  .consumer-mobile-nav > a {
+    min-width: 49px;
+  }
+  .consumer-mobile-nav > a > span {
+    font-size: 8px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+  .market-event-card:hover .consumer-poster,
+  .illustrated-category:hover .category-tile-art,
+  .illustrated-category:hover .original-illustration {
+    transform: none;
+  }
+}
+
+/* Editorial collections and attendee home use the shared marketplace hierarchy. */
+.market-featured-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+.card-featured {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 22px;
+  background: var(--surface-subtle);
+  padding: 18px;
+  border-radius: var(--radius-banner);
+}
+.card-featured .consumer-poster {
+  aspect-ratio: 4/5;
+}
+.card-featured .market-card-info {
+  padding: 0;
+}
+.card-featured .event-date-line {
+  flex-wrap: wrap;
+}
+.card-featured .event-date-line > span {
+  display: none;
+}
+.card-featured .market-card-info h3 {
+  font-size: 23px;
+}
+.card-featured .event-location {
+  white-space: normal;
+}
+.card-featured .market-price {
+  flex-wrap: wrap;
+}
+.card-featured .market-price span {
+  flex-basis: 100%;
+  order: 3;
+}
+.account-quick-links {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin: 24px 0 32px;
+}
+.account-quick-links > a {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  background: var(--brand-soft);
+  padding: 23px;
+  border-radius: 12px;
+  color: var(--brand);
+}
+.account-quick-links strong,
+.account-quick-links small {
+  display: block;
+}
+.account-quick-links strong {
+  font-size: 17px;
+}
+.account-quick-links small {
+  font-size: 12px;
+  margin-top: 4px;
+  color: var(--text-secondary);
+}
+.account-upcoming {
+  margin: 32px 0;
+}
+.account-booking-preview {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid var(--border);
+}
+.account-booking-preview > .event-art {
+  width: 90px;
+  flex-shrink: 0;
+  aspect-ratio: 4/5;
+}
+.account-booking-preview > div {
+  flex: 1;
+  min-width: 0;
+}
+.account-booking-preview h3 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+}
+.account-booking-preview p {
+  font-size: 13px;
+}
+.account-event-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+.event-faq {
+  margin: 32px 0;
+}
+.event-faq details {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+.event-faq summary {
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 28px;
+}
+.event-faq details p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin: 10px 0 0;
+}
+.event-faq a {
+  text-decoration: underline;
+  color: var(--brand);
+}
+@media (max-width: 1100px) {
+  .market-featured-grid {
+    gap: 18px;
+  }
+  .card-featured {
+    gap: 16px;
+    padding: 14px;
+  }
+  .card-featured .market-card-info h3 {
+    font-size: 19px;
+  }
+}
+@media (max-width: 700px) {
+  .market-featured-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .card-featured {
+    grid-template-columns: 42% minmax(0, 1fr);
+    padding: 14px;
+  }
+  .card-featured .market-card-info h3 {
+    font-size: 20px;
+  }
+  .card-featured .event-location {
+    min-height: 0;
+  }
+  .account-quick-links {
+    gap: 10px;
+  }
+  .account-quick-links > a {
+    padding: 16px 12px;
+    gap: 10px;
+  }
+  .account-quick-links strong {
+    font-size: 14px;
+  }
+  .account-quick-links small {
+    font-size: 11px;
+  }
+  .account-quick-links svg {
+    width: 19px;
+    flex-shrink: 0;
+  }
+  .account-event-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+  .account-booking-preview {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .account-booking-preview > .event-art {
+    width: 70px;
+  }
+  .account-booking-preview h3 {
+    font-size: 16px;
+  }
+  .account-booking-preview p {
+    font-size: 12px;
+  }
+  .account-booking-preview > .button {
+    margin-left: 84px;
+  }
+  .event-faq details p {
+    font-size: 13px;
+  }
+}
+/* Readable merchandising metadata and a compact mobile campaign composition. */
+.consumer-header-actions > a {
+  font-size: 13px;
+}
+.global-search input {
+  font-size: 14px;
+}
+.consumer-subnav a {
+  font-size: 13px;
+}
+.campaign-eyebrow {
+  font-size: 11px;
+}
+.consumer-shell .campaign-copy p {
+  font-size: 14px;
+}
+.campaign-button {
+  font-size: 13px;
+}
+.market-section-heading p {
+  font-size: 13px;
+}
+.illustrated-category {
+  font-size: 13px;
+}
+.event-date-line {
+  font-size: 12px;
+}
+.event-date-line > span {
+  font-size: 10px;
+}
+.market-card-info h3 {
+  font-size: 18px;
+}
+.event-location {
+  font-size: 12px;
+}
+.market-price strong {
+  font-size: 20px;
+}
+.market-price span {
+  font-size: 11px;
+}
+.market-section-heading > a {
+  font-size: 12px;
+}
+.discovery-intro p {
+  font-size: 14px;
+}
+.results-count {
+  font-size: 12px;
+}
+.consumer-pagination span {
+  font-size: 12px;
+}
+.consumer-pagination button {
+  font-size: 12px;
+}
+.consumer-account-content .page-heading p {
+  font-size: 14px;
+}
+.consumer-account-content .stat-label {
+  font-size: 12px;
+}
+.consumer-account-content .stat-foot {
+  font-size: 11px;
+}
+.ticket-metadata > div {
+  font-size: 13px;
+}
+.ticket-metadata small {
+  font-size: 11px;
+}
+.digital-ticket-actions .button {
+  font-size: 12px;
+}
+.digital-ticket-type {
+  font-size: 11px;
+}
+.digital-ticket-qr strong {
+  font-size: 12px;
+}
+.digital-ticket-qr small {
+  font-size: 11px;
+}
+.review-event p,
+.review-people p,
+.review-costs > div {
+  font-size: 13px;
+}
+.review-policy,
+.booking-progress {
+  font-size: 12px;
+}
+.consumer-footer nav {
+  font-size: 12px;
+}
+.campaign-schedule-row p {
+  font-size: 12px;
+}
+.consumer-account-sidebar a {
+  font-size: 13px;
+}
+.discovery-filter-sidebar .field > span {
+  font-size: 12px;
+}
+.discovery-filter-sidebar input,
+.discovery-filter-sidebar select {
+  font-size: 12px;
+}
+.discovery-category-tabs > button {
+  font-size: 13px;
+}
+.results-search input {
+  font-size: 13px;
+}
+.discovery-result-toolbar > select {
+  font-size: 12px;
+}
+@media (max-width: 700px) {
+  .global-search input {
+    font-size: 13px;
+  }
+  .consumer-subnav a {
+    font-size: 11px;
+  }
+  .location-picker small {
+    font-size: 9px;
+  }
+  .consumer-header .location-picker strong {
+    font-size: 13px !important;
+  }
+  .campaign-hero {
+    display: block;
+    min-height: 224px;
+  }
+  .campaign-copy {
+    width: 68%;
+    padding: 21px 18px;
+    min-height: 224px;
+  }
+  .campaign-artwork {
+    position: absolute;
+    right: -18px;
+    top: 0;
+    width: 43%;
+    height: 100%;
+    min-height: 0;
+    pointer-events: none;
+  }
+  .consumer-shell .campaign-copy h1 {
+    font-size: 29px;
+    max-width: 100%;
+    letter-spacing: -1.1px;
+  }
+  .campaign-eyebrow {
+    font-size: 8px;
+    max-width: 160px;
+  }
+  .consumer-shell .campaign-copy p {
+    font-size: 11px;
+    max-width: 195px;
+    line-height: 1.65;
+  }
+  .campaign-button {
+    font-size: 10px;
+    min-height: 38px;
+    margin-top: 15px;
+  }
+  .hero-pass {
+    top: 31px;
+  }
+  .hero-pass-back {
+    top: 45px;
+    left: 29%;
+  }
+  .market-section-heading p {
+    font-size: 12px;
+  }
+  .market-section-heading > a {
+    font-size: 10px;
+  }
+  .illustrated-category {
+    font-size: 12px;
+  }
+  .market-card-info h3 {
+    font-size: 16px;
+  }
+  .event-date-line {
+    font-size: 11px;
+  }
+  .event-location {
+    font-size: 11px;
+    line-height: 1.6;
+    min-height: 34px;
+  }
+  .market-price {
+    flex-wrap: wrap;
+    gap: 2px 4px;
+  }
+  .market-price strong {
+    font-size: 18px;
+  }
+  .market-price span {
+    order: 3;
+    flex-basis: 100%;
+    font-size: 10px;
+  }
+  .market-price > svg {
+    order: 2;
+  }
+  .card-compact .market-price span {
+    flex-basis: auto;
+    order: initial;
+  }
+  .card-compact .market-price strong {
+    font-size: 17px;
+  }
+  .card-compact .market-card-info h3 {
+    font-size: 16px;
+  }
+  .discovery-intro p {
+    font-size: 12px;
+  }
+  .consumer-account-content .page-heading p {
+    font-size: 12px;
+  }
+  .consumer-account-sidebar a {
+    font-size: 11px;
+  }
+  .ticket-metadata > div {
+    font-size: 12px;
+  }
+  .digital-ticket-actions .button {
+    font-size: 11px;
+  }
+  .digital-ticket-type {
+    font-size: 9px;
+  }
+  .results-search input {
+    font-size: 12px;
+  }
+  .discovery-category-tabs > button {
+    font-size: 12px;
+  }
+  .discovery-result-toolbar > select {
+    font-size: 11px;
+  }
+  .consumer-mobile-nav > a > span {
+    font-size: 10px;
+  }
+}
+@media (max-width: 360px) {
+  .campaign-copy {
+    width: 68%;
+    padding: 20px 15px;
+  }
+  .campaign-artwork {
+    right: -19px;
+    transform: none;
+  }
+  .consumer-shell .campaign-copy h1 {
+    font-size: 27px;
+  }
+  .consumer-shell .campaign-copy p {
+    font-size: 10px;
+  }
+  .campaign-eyebrow {
+    font-size: 7px;
+  }
+  .market-card-info h3 {
+    font-size: 15px;
+  }
+  .event-date-line {
+    font-size: 10px;
+  }
+  .market-price strong {
+    font-size: 16px;
+  }
+  .market-price span {
+    font-size: 10px;
+  }
+  .market-section-heading > a {
+    font-size: 9px;
+  }
+  .consumer-mobile-nav > a > span {
+    font-size: 9px;
+  }
+}
+[data-campaign-motion='enabled'] .campaign-decoration {
+  animation: campaign-breathe 7s ease-in-out infinite;
+}
+@keyframes campaign-breathe {
+  50% {
+    opacity: 0.25;
+    transform: translateY(-3px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-campaign-motion='enabled'] .campaign-decoration {
+    animation: none;
+  }
+}
+@media print {
+  .consumer-header,
+  .consumer-subnav,
+  .consumer-mobile-nav,
+  .consumer-footer,
+  .consumer-account-sidebar,
+  .digital-ticket-actions,
+  .page-heading,
+  .booking-celebration {
+    display: none !important;
+  }
+  .consumer-account-layout {
+    display: block;
+    padding: 0;
+  }
+  .digital-ticket {
+    break-inside: avoid;
+    grid-template-columns: minmax(0, 1fr) 180px;
+    box-shadow: none;
+  }
+  .digital-ticket-main {
+    background: #fff;
+  }
+  .digital-ticket-qr {
+    border-left: 2px dashed #ccc;
+    border-top: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  .digital-ticket-qr img {
+    width: 130px;
+    height: 130px;
+  }
+  .digital-ticket-qr small {
+    text-align: center;
+  }
+}
+
+/* Colorful marketplace palette: sunny navigation, berry actions, distinct category worlds. */
+:root {
+  --sunshine: #ffe15a;
+  --berry: #bc1b32;
+  --lilac: #e8dcff;
+  --sky: #cdeaff;
+  --peach: #ffd8af;
+  --rose: #ffd8e4;
+  --mint: #c9f1df;
+}
+.consumer-header {
+  border-bottom-color: #e6c850;
+}
+.consumer-header .location-picker {
+  color: var(--text-primary);
+  border-left-color: #d8bd53;
+}
+.consumer-header .global-search {
+  background: #fff;
+  border-color: #f0d04c;
+}
+.consumer-header .consumer-avatar {
+  background: #fff3c1;
+  color: #7e2834;
+  border-color: #d4b951;
+}
+.consumer-subnav {
+  background: #fffdf4;
+}
+.consumer-brand .logo {
+  color: var(--berry);
+}
+.consumer-brand .logo-mark i {
+  background: var(--berry);
+}
+.hero-pass {
+  background: #fff9e8;
+  color: #a21d37;
+}
+.hero-pass-back {
+  background: #5340b1;
+  color: #ffe15a;
+}
+.consumer-poster.poster-sage {
+  background: #ffe88b;
+  color: #744018;
+}
+.category-business {
+  background: #dcd6ff;
+}
+.category-workshop {
+  background: #ffd6ac;
+}
+.category-community {
+  background: #c9f1df;
+}
+.category-art {
+  background: #ffd6e4;
+}
+.category-tech {
+  background: #cce6ff;
+}
+.category-music {
+  background: #e6d2ff;
+}
+.category-college {
+  background: #c7edf6;
+}
+.category-comedy {
+  background: #ffe58a;
+}
+.category-sports {
+  background: #d5efb2;
+}
+.category-gaming {
+  background: #dfd6ff;
+}
+.category-food {
+  background: #ffdcaa;
+}
+.category-family {
+  background: #ffd9d9;
+}
+.discovery-promo.promo-free {
+  background: #ffe895;
+}
+.discovery-promo.promo-business {
+  background: #e8dcff;
+}
+.account-quick-links > a:first-child {
+  background: #ffeeb1;
+  color: #74421b;
+}
+.account-quick-links > a:nth-child(2) {
+  background: #e8dcff;
+  color: #553287;
+}
+.consumer-mobile-nav > a[aria-current='page'] {
+  color: var(--berry);
+}
+.consumer-mobile-nav > a[aria-current='page']::before {
+  background: var(--berry);
+}
+
+.consumer-shell .eyebrow,
+.consumer-shell .metric-info,
+.consumer-shell .schedule-item time {
+  color: var(--text-secondary);
+}
+.organizer-monogram {
+  color: #b51830;
+}
+.consumer-shell .promo-minds {
+  background: var(--lilac);
+}
+.event-rail {
+  scrollbar-color: #c8bdd0 transparent;
+}
+
+.admin-shell .sidebar .workspace-switcher small,
+.admin-shell .sidebar .profile-button small {
+  color: #c4cbd0;
+}
+.admin-shell .sidebar .nav-group-label {
+  color: #b7c1c9;
+}
+.sidebar .avatar,
+.topbar-actions .avatar {
+  color: #5e4779;
+}
+.workspace-topbar .topbar-search,
+.workspace-topbar kbd {
+  color: #625b63;
+}
+.dashboard-bottom {
+  color: #625b63;
+}
+.dashboard-bottom span {
+  color: #625b63;
+}
+
+.logo {
+  color: var(--brand);
+}
+.logo > span:last-child {
+  color: #ed9631;
+}
+.consumer-footer .logo-mark {
+  color: var(--brand);
+}
+.consumer-shell .detail-hero {
+  width: 100%;
+}
+.consumer-shell .detail-hero .consumer-poster {
+  width: 100%;
+  height: 100%;
+}
+.consumer-shell .detail-hero .consumer-poster img {
+  height: 100%;
+  object-fit: cover;
+}
+.consumer-shell .detail-hero .consumer-poster:has(> img) {
+  padding: 0;
+}
+/* Keep faces in view when a landscape photo fills the wide event banner. */
+.consumer-shell .detail-hero .consumer-poster img[src^="/assets/demo-events/"]:not(
+    [src$="/food.webp"], [src$="/photo.webp"], [src$="/craft.webp"]
+  ) {
+  object-position: 50% 7%;
+}
+.consumer-shell .event-detail-grid > article > p {
+  font-size: 14px !important;
+}
+.consumer-shell .detail-meta p {
+  font-size: 12px !important;
+}
+
+.detail-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.detail-actions .save-event {
+  position: static;
+  width: 44px;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.save-event {
+  width: 44px;
+  min-height: 44px;
+}
+.consumer-shell a,
+.consumer-shell button,
+.consumer-shell input {
+  scroll-margin-top: 150px;
+}
+
+.seasonal-promos {
+  margin-top: 32px;
+}
+.seasonal-promos .discovery-promo {
+  background: var(--campaign-background);
+  color: var(--campaign-text);
+}
+.seasonal-promos .discovery-promo p {
+  color: inherit;
+  font-size: 14px;
+  margin-top: 12px;
+  max-width: 420px;
+}
+.seasonal-promos .discovery-promo > div {
+  max-width: 70%;
+}

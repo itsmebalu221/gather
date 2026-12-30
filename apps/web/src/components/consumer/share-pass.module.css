@@ -1,0 +1,228 @@
+:global(dialog.modal):has(.picker) {
+  width: min(676px, calc(100% - 24px));
+  padding: 24px;
+  border-radius: 24px;
+  max-height: calc(100dvh - 24px);
+  overscroll-behavior: contain;
+}
+:global(dialog.modal):has(.picker) :global(.modal-header) {
+  margin-bottom: 16px;
+}
+.picker {
+  display: grid;
+  grid-template-columns: 1.12fr 1fr;
+  gap: 26px;
+  align-items: center;
+  --ruby: #b41640;
+  color: #211b28;
+}
+.stage {
+  display: grid;
+  place-items: center;
+  background: #f2eef2;
+  border-radius: 17px;
+  overflow: hidden;
+  width: min(100%, clamp(216px, (100dvh - 180px) * 0.5625, 308px));
+  margin: auto;
+  aspect-ratio: 9/16;
+  box-shadow: 0 5px 18px #27103717;
+  touch-action: pan-y pinch-zoom;
+  text-align: center;
+  font-size: 13px;
+}
+.stage img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.stage button {
+  display: block;
+  margin: 10px auto;
+  color: var(--ruby);
+  font-weight: 700;
+}
+.panel {
+  display: grid;
+  gap: 18px;
+}
+.heading,
+.privacy,
+.actions,
+.actions > * {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.heading {
+  justify-content: space-between;
+}
+.heading strong {
+  font-size: 18px;
+  letter-spacing: -0.55px;
+}
+.heading span {
+  font-size: 12px;
+  font-weight: 700;
+  color: #635866;
+  font-variant-numeric: tabular-nums;
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 12px;
+}
+.choices button {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 650;
+  color: #534957;
+  padding: 0;
+  border-radius: 10px;
+}
+.thumb {
+  display: grid;
+  place-items: center;
+  position: relative;
+  border-radius: 12px;
+  background: #f6f3f5;
+  border: 2px solid transparent;
+  width: 100%;
+  padding: 8px;
+}
+.thumb canvas {
+  width: auto;
+  height: clamp(86px, 15dvh, 135px);
+  border-radius: 6px;
+  box-shadow: 0 2px 6px #21142822;
+}
+.choices button:hover .thumb {
+  border-color: #d7bbc6;
+}
+.choices button[aria-checked='true'] {
+  color: var(--ruby);
+  font-weight: 750;
+}
+.choices button[aria-checked='true'] .thumb {
+  border-color: var(--ruby);
+  background: #fff1f4;
+}
+.check {
+  position: absolute;
+  right: 5px;
+  top: 5px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--ruby);
+  border-radius: 50%;
+  width: 21px;
+  height: 21px;
+  box-shadow: 0 0 0 2px #fff;
+}
+.privacy,
+.panel p {
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 550;
+  color: #615663;
+}
+.actions > * {
+  flex: 1;
+  justify-content: center;
+  border-radius: 12px;
+  padding: 12px 5px;
+  min-height: 46px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.primary {
+  background: var(--ruby);
+  color: white;
+}
+.primary:disabled {
+  opacity: 0.6;
+}
+.primary:hover {
+  background: #930d32;
+  color: white;
+}
+.secondary {
+  background: white;
+  border: 1px solid #c5bbc7;
+  color: #291f30;
+}
+.secondary:hover {
+  color: var(--ruby);
+  border-color: var(--ruby);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .thumb {
+    transition:
+      background 0.16s,
+      border-color 0.16s;
+  }
+  .thumb canvas {
+    transition: transform 0.18s;
+  }
+  .choices button:hover canvas {
+    transform: translateY(-2px);
+  }
+  .stage img {
+    animation: reveal 0.22s ease-out;
+  }
+  @keyframes reveal {
+    from {
+      opacity: 0.65;
+      transform: scale(1.025);
+    }
+  }
+}
+@media (max-width: 650px) {
+  :global(dialog.modal):has(.picker) {
+    padding: 16px;
+    width: min(430px, calc(100% - 16px));
+    max-height: calc(100dvh - 16px);
+  }
+  :global(dialog.modal):has(.picker) :global(.modal-header) {
+    margin-bottom: 10px;
+  }
+  .picker {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .panel {
+    width: 100%;
+    gap: 11px;
+  }
+  .stage {
+    width: min(100%, clamp(106px, (100dvh - 328px - clamp(60px, 10dvh, 92px)) * 0.5625, 285px));
+  }
+  .heading strong {
+    font-size: 15px;
+  }
+  .choices {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .choices button {
+    font-size: clamp(10px, 2.9vw, 12px);
+    gap: 5px;
+  }
+  .thumb {
+    padding: 4px 0;
+    border-radius: 9px;
+  }
+  .thumb canvas {
+    height: clamp(60px, 10dvh, 92px);
+    border-radius: 4px;
+  }
+  .check {
+    right: 2px;
+    top: 2px;
+    width: 17px;
+    height: 17px;
+  }
+}

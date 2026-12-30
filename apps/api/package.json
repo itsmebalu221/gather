@@ -1,0 +1,45 @@
+{
+  "name": "@gather/api",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/server.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run tests/unit.test.ts",
+    "test:integration": "vitest run tests/integration.test.ts tests/production.test.ts --maxWorkers=1 tests/queue.test.ts",
+    "worker": "tsx --env-file-if-exists=../../.env src/worker.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1189.0",
+    "argon2": "^0.44.0",
+    "bullmq": "^5.66.5",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "express-rate-limit": "^8.2.1",
+    "helmet": "^8.1.0",
+    "ioredis": "^5.8.2",
+    "nodemailer": "^10.6.6",
+    "pdfkit": "^0.17.2",
+    "pino": "^10.3.0",
+    "pino-http": "^11.0.0",
+    "qrcode": "^1.5.4",
+    "rate-limit-redis": "^6.0.2",
+    "sharp": "^0.35.6",
+    "zod": "^4.3.5"
+  },
+  "devDependencies": {
+    "@types/cookie-parser": "^1.4.10",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/nodemailer": "^7.0.4",
+    "@types/pdfkit": "^0.17.4",
+    "@types/qrcode": "^1.5.6",
+    "@types/supertest": "^6.0.3",
+    "smtp-server": "^3.21.11",
+    "supertest": "^7.2.2",
+    "vitest": "^4.0.18"
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "id": "free",
+    "purpose": "Homepage promotion",
+    "prompt": "Image one sets the simple subject and framing. Repaint only the texture and tonal design, using image two as an example of original Gather oil-paint brushwork and pigment load. The three people at the simple acoustic park session, richer terracotta, deep moss and honey gold. Keep the single little grass stroke underneath. Show pronounced mid-size impasto marks, warm highlights and clear localized darks. Preserve the simpler composition from image one and avoid details from image two that would make it busy. Preserve true transparent alpha outside the people and objects, with clean natural vignette edges, no paper rectangle or backdrop. Square frame. No text, watermark or branding.",
+    "original": ".local/artwork-sources/editorial/homepage-free.png",
+    "path": "apps/web/public/assets/artwork/soft/homepage/free.webp",
+    "width": 560,
+    "height": 562,
+    "hasAlpha": true,
+    "bytes": 102884
+  },
+  {
+    "id": "business",
+    "purpose": "Homepage promotion",
+    "prompt": "Image one sets the simple subject and framing. Repaint only the texture and tonal design, using image two as an example of original Gather oil-paint brushwork and pigment load. Exactly two professionals talking at the small table, darker plum-violet, dusty violet and red clay with golden skin highlights. Show pronounced mid-size impasto marks, warm highlights and clear localized darks. Preserve the simpler composition from image one and avoid details from image two that would make it busy. Preserve true transparent alpha outside the people and objects, with clean natural vignette edges, no paper rectangle or backdrop. Square frame. No text, watermark or branding.",
+    "original": ".local/artwork-sources/editorial/homepage-business.png",
+    "path": "apps/web/public/assets/artwork/soft/homepage/business.webp",
+    "width": 560,
+    "height": 560,
+    "hasAlpha": true,
+    "bytes": 103902
+  },
+  {
+    "id": "bengaluru",
+    "purpose": "City landmark",
+    "prompt": "Image one sets the simple subject and framing. Repaint only the texture and tonal design, using image two as an example of original Gather oil-paint brushwork and pigment load. Vidhana Soudha in crisp sunlit honey-granite contrast against a sweep of dusty cobalt and olive lawns. Show pronounced mid-size impasto marks, warm highlights and clear localized darks. Preserve the simpler composition from image one and avoid details from image two that would make it busy. Keep a broad quiet daylight sky and clean foreground with no extra decoration. Horizontal 3:2 postcard. Keep the recognizable architecture from the first image. No text, watermark or branding.",
+    "original": ".local/artwork-sources/editorial/homepage-bengaluru.png",
+    "path": "apps/web/public/assets/artwork/soft/homepage/bengaluru.webp",
+    "width": 480,
+    "height": 320,
+    "hasAlpha": false,
+    "bytes": 46684
+  },
+  {
+    "id": "chennai",
+    "purpose": "City landmark",
+    "prompt": "Image one sets the simple subject and framing. Repaint only the texture and tonal design, using image two as an example of original Gather oil-paint brushwork and pigment load. Chennai Central, warm vermilion brick and ivory clock tower trim against lightly brushed cerulean sky. No added foreground. Show pronounced mid-size impasto marks, warm highlights and clear localized darks. Preserve the simpler composition from image one and avoid details from image two that would make it busy. Keep a broad quiet daylight sky and clean foreground with no extra decoration. Horizontal 3:2 postcard. Keep the recognizable architecture from the first image. No text, watermark or branding.",
+    "original": ".local/artwork-sources/editorial/homepage-chennai.png",
+    "path": "apps/web/public/assets/artwork/soft/homepage/chennai.webp",
+    "width": 480,
+    "height": 320,
+    "hasAlpha": false,
+    "bytes": 43390
+  },
+  {
+    "id": "hyderabad",
+    "purpose": "City landmark",
+    "prompt": "Image one sets the simple subject and framing. Repaint only the texture and tonal design, using image two as an example of original Gather oil-paint brushwork and pigment load. Charminar rendered with warm ochre and sunlit sandstone against a simple quieter teal sky, shaded arch and minarets clearly outlined. Show pronounced mid-size impasto marks, warm highlights and clear localized darks. Preserve the simpler composition from image one and avoid details from image two that would make it busy. Keep a broad quiet daylight sky and clean foreground with no extra decoration. Horizontal 3:2 postcard. Keep the recognizable architecture from the first image. No text, watermark or branding.",
+    "original": ".local/artwork-sources/editorial/homepage-hyderabad.png",
+    "path": "apps/web/public/assets/artwork/soft/homepage/hyderabad.webp",
+    "width": 480,
+    "height": 320,
+    "hasAlpha": false,
+    "bytes": 38274
+  },
+  {
+    "id": "mumbai",
+    "purpose": "City landmark",
+    "prompt": "Image one sets the simple subject and framing. Repaint only the texture and tonal design, using image two as an example of original Gather oil-paint brushwork and pigment load. Gateway of India with strong ochre stone, luminous cream edges and short slate-blue strokes for the sea. No pedestrians or crowds. Show pronounced mid-size impasto marks, warm highlights and clear localized darks. Preserve the simpler composition from image one and avoid details from image two that would make it busy. Keep a broad quiet daylight sky and clean foreground with no extra decoration. Horizontal 3:2 postcard. Keep the recognizable architecture from the first image. No text, watermark or branding.",
+    "original": ".local/artwork-sources/editorial/homepage-mumbai.png",
+    "path": "apps/web/public/assets/artwork/soft/homepage/mumbai.webp",
+    "width": 480,
+    "height": 320,
+    "hasAlpha": false,
+    "bytes": 46302
+  },
+  {
+    "id": "pune",
+    "purpose": "City landmark",
+    "prompt": "Image one sets the simple subject and framing. Repaint only the texture and tonal design, using image two as an example of original Gather oil-paint brushwork and pigment load. Shaniwar Wada with turmeric-ochre, vermilion sandstone accents and a single unobtrusive blue sky sweep, gate in deeper burnt umber. Show pronounced mid-size impasto marks, warm highlights and clear localized darks. Preserve the simpler composition from image one and avoid details from image two that would make it busy. Keep a broad quiet daylight sky and clean foreground with no extra decoration. Horizontal 3:2 postcard. Keep the recognizable architecture from the first image. No text, watermark or branding.",
+    "original": ".local/artwork-sources/editorial/homepage-pune.png",
+    "path": "apps/web/public/assets/artwork/soft/homepage/pune.webp",
+    "width": 480,
+    "height": 320,
+    "hasAlpha": false,
+    "bytes": 41464
+  }
+]

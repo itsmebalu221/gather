@@ -1,0 +1,1556 @@
+.painted-artwork {
+  display: block;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  border-radius: inherit;
+}
+.category-tile-art {
+  aspect-ratio: 1.4;
+  height: auto;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--surface-subtle);
+}
+.category-tile-art > .painted-artwork {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+  transition: transform 300ms;
+}
+.illustrated-category:hover .painted-artwork {
+  transform: scale(1.05);
+}
+.discovery-promo {
+  min-height: 240px;
+  background: #17233e;
+  color: #fff8eb;
+}
+.discovery-promo > div {
+  position: relative;
+  z-index: 2;
+  max-width: 57%;
+}
+.discovery-promo > .painted-artwork {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+.discovery-promo:has(> .painted-artwork):after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #101a35f2 0, #101a35b8 38%, transparent 72%);
+  z-index: 1;
+  pointer-events: none;
+}
+.discovery-promo h2,
+.discovery-promo p,
+.discovery-promo > div > span,
+.discovery-promo .mini-eyebrow {
+  color: #fff8eb;
+}
+.consumer-poster.event-art {
+  padding: 0;
+  background: var(--surface-subtle);
+  isolation: isolate;
+}
+.consumer-poster .poster-topline {
+  position: absolute;
+  left: 18px;
+  right: 18px;
+  top: 15px;
+  z-index: 2;
+  font-size: 9px;
+  max-width: none;
+  text-transform: none;
+  letter-spacing: 0.5px;
+  color: #493c32;
+}
+.consumer-poster .poster-topline > span:last-child {
+  display: none;
+}
+.consumer-poster .poster-topline > span:first-child {
+  background: #fff8eb;
+  padding: 5px 8px;
+  border-radius: 4px;
+}
+.consumer-poster.event-art .poster-title {
+  position: absolute;
+  top: 44px;
+  left: 18px;
+  right: 17px;
+  z-index: 2;
+  margin: 0;
+  max-width: 88%;
+  font-size: 28px !important;
+  line-height: 1.13;
+  letter-spacing: -1px;
+  width: fit-content;
+  padding: 0.12em 0.24em;
+  border-radius: 5px;
+  background: var(--surface-warm);
+  color: var(--text-primary);
+  text-shadow: none;
+}
+.consumer-poster .poster-footnote {
+  z-index: 2;
+  width: fit-content;
+  padding: 3px 6px;
+  border-radius: 5px;
+  background: var(--surface-warm);
+  color: var(--text-secondary);
+  left: 18px;
+  right: 18px;
+  bottom: 16px;
+  font-size: 8px;
+}
+.consumer-poster > .painted-artwork {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  margin: 0;
+  border-radius: inherit;
+}
+.consumer-poster.event-art img {
+  aspect-ratio: auto;
+}
+.card-compact .consumer-poster.event-art .poster-title {
+  font-size: 13px !important;
+  top: 24px;
+  left: 9px;
+  right: 8px;
+  letter-spacing: -0.4px;
+  max-width: 90%;
+}
+.card-compact .poster-topline {
+  top: 6px;
+  left: 6px;
+  right: 6px;
+  font-size: 4px;
+}
+.card-compact .poster-topline > span:first-child {
+  padding: 2px 3px;
+}
+.card-compact .poster-footnote {
+  font-size: 4px;
+  left: 9px;
+  bottom: 7px;
+}
+.consumer-shell .detail-hero .consumer-poster .poster-title {
+  font-size: 46px !important;
+  top: 65px;
+  left: 30px;
+  max-width: 58%;
+  margin: 0 !important;
+}
+.consumer-shell .detail-hero .poster-topline {
+  top: 23px;
+  left: 30px;
+}
+.consumer-shell .detail-hero .poster-footnote {
+  left: 30px;
+  font-size: 10px;
+  bottom: 25px;
+}
+.review-event .art-small .poster-topline,
+.digital-ticket-heading .art-small .poster-topline {
+  display: none;
+}
+.consumer-empty > .painted-artwork {
+  width: 170px;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 12px;
+  margin: 0 auto 20px;
+}
+.booking-celebration > .painted-artwork {
+  width: 75px;
+  height: 75px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+.empty .empty-icon:has(.painted-artwork) {
+  width: 140px;
+  height: 120px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+.empty-icon > .painted-artwork {
+  width: 140px;
+  height: 120px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.search-feedback > .painted-artwork {
+  width: 90px;
+  height: 70px;
+  object-fit: contain;
+  margin: 0 auto 10px;
+}
+.auth-visual {
+  background: #fff8eb !important;
+  color: #29232a !important;
+  overflow: hidden;
+  position: relative;
+}
+.auth-visual h2 {
+  font-family: var(--font-sans);
+  font-weight: 800;
+  letter-spacing: -1.4px;
+  color: #29232a;
+  position: relative;
+  z-index: 2;
+}
+.auth-visual h2 em {
+  font-family: inherit;
+  color: #b6233a;
+}
+.auth-visual > p,
+.auth-visual-footer {
+  color: #62524a !important;
+  position: relative;
+  z-index: 2;
+}
+.auth-painted-art {
+  width: 100%;
+  height: 370px;
+  margin-top: 26px;
+  object-fit: contain;
+  border-radius: 10px;
+}
+.onboarding-artwork {
+  width: 150px;
+  height: 130px;
+  object-fit: contain;
+  float: right;
+  margin: 0 0 20px 24px;
+  border-radius: 10px;
+}
+.auth-shell .eyebrow,
+.auth-shell .auth-subtext,
+.auth-shell .demo-hint,
+.onboarding-steps > span {
+  color: var(--text-secondary);
+}
+.auth-shell a[href$='forgot-password'] {
+  color: var(--brand);
+}
+.campaign-preview {
+  position: relative;
+  overflow: hidden;
+  min-height: 160px;
+}
+.campaign-preview > span,
+.campaign-preview > h3,
+.campaign-preview > p {
+  position: relative;
+  z-index: 2;
+  max-width: 60%;
+}
+.campaign-preview .campaign-preview-art {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 60%;
+  height: 100%;
+  object-fit: cover;
+  mask-image: linear-gradient(90deg, transparent, #000 25%);
+}
+
+.auth-visual .logo {
+  color: var(--brand);
+}
+.discovery-promo:has(> .painted-artwork):after {
+  display: none;
+}
+.discovery-promo > .painted-artwork {
+  left: 36%;
+  width: 64%;
+  object-position: 50% 22%;
+}
+.discovery-promo > div {
+  max-width: 53%;
+}
+.discovery-promo {
+  background: #182b52;
+}
+
+/* Consumer discovery: compact campaign artwork, stable search, real events first. */
+.living-canvas {
+  background: #fff;
+  color: var(--text-primary);
+  isolation: isolate;
+}
+.living-canvas .consumer-shell {
+  background: white;
+  position: relative;
+}
+.living-canvas .consumer-header {
+  background: var(--canvas-bg);
+  padding-top: 0;
+  border: 0;
+  position: relative;
+  transition: background-color 500ms;
+}
+.living-canvas .consumer-header-inner {
+  padding-top: 14px;
+  padding-bottom: 12px;
+}
+.living-canvas .consumer-brand .logo {
+  color: var(--brand);
+}
+.living-canvas .consumer-header .location-picker,
+.living-canvas .consumer-header .location-picker strong,
+.living-canvas .consumer-header-actions > a {
+  color: var(--canvas-ink);
+}
+.living-canvas .consumer-header .location-picker {
+  border-color: #29232a25;
+}
+.living-canvas .consumer-header .location-picker small {
+  color: var(--canvas-muted);
+}
+.living-canvas .consumer-header .consumer-avatar {
+  background: #fffdf8;
+  color: var(--brand);
+  border-color: #29232a25;
+}
+.living-canvas .consumer-header .global-search {
+  background: #fffdfb;
+  border: 1px solid #29232a22;
+  position: relative;
+  box-shadow: none;
+}
+.living-canvas .consumer-header .global-search input {
+  color: #29232a;
+  background: transparent;
+  position: relative;
+  z-index: 1;
+}
+.living-canvas .global-search > svg,
+.living-canvas .global-search kbd {
+  color: #6d6267;
+}
+.living-canvas .global-search kbd {
+  border-color: #d9cfc5;
+}
+.living-canvas .consumer-subnav {
+  background: var(--canvas-bg);
+  border-top: 1px solid #29232a0e;
+  border-bottom: 0;
+  transition: background-color 500ms;
+}
+.living-canvas .consumer-subnav a {
+  color: var(--canvas-muted);
+  min-height: 42px;
+  font-size: 12px;
+}
+.living-canvas .consumer-subnav a[aria-current='page'] {
+  color: var(--brand);
+  border-color: var(--brand);
+}
+.living-canvas .market-main {
+  padding-top: 0;
+}
+.living-canvas .consumer-account-menu,
+.living-canvas .search-suggestions {
+  color: var(--text-primary);
+}
+.animated-search-placeholder {
+  position: absolute;
+  left: 48px;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #6d6267;
+  pointer-events: none;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  z-index: 0;
+}
+.animated-search-placeholder[hidden] {
+  display: none;
+}
+.animated-search-placeholder > span {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.living-hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 235px;
+  padding: 18px 16px 46px;
+  overflow: visible;
+  color: var(--canvas-ink);
+}
+.living-hero:before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--canvas-bg);
+  box-shadow: 0 0 0 100vmax var(--canvas-bg);
+  clip-path: inset(0 -100vmax);
+  z-index: -1;
+  transition: background-color 500ms;
+}
+.living-hero-copy {
+  position: relative;
+  z-index: 2;
+  max-width: 45%;
+}
+.canvas-eyebrow {
+  font-size: 9px;
+  line-height: 1.5;
+  letter-spacing: 0.65px;
+  font-weight: 700;
+  color: var(--canvas-muted);
+  display: block;
+  margin-bottom: 10px;
+}
+.consumer-shell .living-hero h1 {
+  font-size: 39px;
+  line-height: 1.1;
+  letter-spacing: -1.25px;
+  font-weight: 800;
+  white-space: pre-line;
+  color: var(--canvas-ink);
+  max-width: 510px;
+}
+.consumer-shell .living-hero p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--canvas-muted);
+  margin-top: 10px;
+  max-width: 390px;
+}
+.campaign-discover-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand);
+  font-size: 12px;
+  font-weight: 700;
+  min-height: 40px;
+  margin-top: 6px;
+}
+.campaign-discover-link:hover {
+  text-decoration: underline;
+}
+.living-hero-art {
+  position: absolute;
+  right: 0;
+  bottom: 38px;
+  width: min(59%, calc(202px * var(--scene-aspect)));
+  z-index: 1;
+}
+.scene-painting {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--scene-aspect);
+  isolation: isolate;
+}
+.scene-painting picture,
+.scene-painting img {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.scene-painting img {
+  object-fit: contain;
+  object-position: center;
+  max-width: 100%;
+}
+.canvas-discovery-content {
+  position: relative;
+  color: var(--text-primary);
+}
+.living-canvas .interest-section {
+  padding-top: 12px;
+}
+.living-canvas .market-section-heading h2 {
+  font-size: 24px;
+  line-height: 1.25;
+}
+.living-canvas .canvas-discovery-content .market-section-heading h2,
+.living-canvas .canvas-discovery-content .illustrated-category {
+  color: var(--text-primary);
+}
+.living-canvas .canvas-discovery-content .market-section-heading p {
+  color: var(--text-secondary);
+}
+.living-canvas .canvas-discovery-content .market-section-heading > a {
+  color: var(--brand);
+}
+.living-canvas :focus-visible {
+  outline-color: var(--brand);
+}
+.living-canvas .consumer-header .global-search:focus-within {
+  outline: 2px solid var(--brand);
+  outline-offset: 2px;
+}
+[data-still='true'],
+[data-still='true'] * {
+  transition: none !important;
+}
+@media (min-width: 1600px) {
+  .living-hero {
+    min-height: 248px;
+  }
+  .living-hero-art {
+    width: min(60%, calc(218px * var(--scene-aspect)));
+  }
+}
+@media (max-width: 1100px) {
+  .consumer-shell .living-hero h1 {
+    font-size: 35px;
+  }
+  .living-hero-copy {
+    max-width: 46%;
+  }
+  .living-hero-art {
+    width: 55%;
+  }
+}
+@media (max-width: 700px) {
+  .living-canvas .consumer-header-inner {
+    padding: 10px 16px;
+    row-gap: 10px;
+  }
+  .living-canvas .consumer-subnav a {
+    min-height: 38px;
+    font-size: 12px;
+  }
+  .living-canvas .consumer-header .global-search {
+    min-height: 44px;
+  }
+  .animated-search-placeholder {
+    left: 44px;
+    right: 32px;
+    font-size: 12px;
+  }
+  .living-hero {
+    min-height: 184px;
+    padding: 17px 0 42px;
+  }
+  .living-hero-copy {
+    max-width: 53%;
+  }
+  .canvas-eyebrow {
+    font-size: 7px;
+    line-height: 1.4;
+    letter-spacing: 0.4px;
+    margin-bottom: 8px;
+    max-width: 180px;
+  }
+  .consumer-shell .living-hero h1 {
+    font-size: 26px;
+    line-height: 1.12;
+    letter-spacing: -0.85px;
+  }
+  .consumer-shell .living-hero p {
+    display: none;
+  }
+  .campaign-discover-link {
+    font-size: 11px;
+    min-height: 40px;
+    margin-top: 6px;
+    gap: 6px;
+  }
+  .living-hero-art {
+    width: min(48.5%, calc(140px * var(--scene-mobile-aspect)));
+    bottom: 44px;
+    right: 0;
+  }
+  .scene-painting {
+    aspect-ratio: var(--scene-mobile-aspect);
+  }
+  .living-canvas .canvas-discovery-content {
+    padding-top: 0;
+  }
+  .living-canvas .interest-section {
+    padding-top: 16px;
+  }
+  .living-canvas .market-section-heading {
+    margin-bottom: 12px;
+  }
+  .living-canvas .market-section-heading h2 {
+    font-size: 20px;
+  }
+  .living-canvas .canvas-discovery-content .market-section-heading p {
+    display: none;
+  }
+  .illustrated-categories {
+    gap: 14px;
+  }
+  .illustrated-category {
+    flex: 0 0 76px;
+    font-size: 11px;
+    gap: 7px;
+  }
+  .category-tile-art {
+    height: 76px;
+    aspect-ratio: 1;
+    border-radius: 9px;
+  }
+  .auth-painted-art {
+    height: 240px;
+  }
+  .onboarding-artwork {
+    width: 90px;
+    height: 90px;
+    margin-left: 12px;
+  }
+  .consumer-poster.event-art .poster-title {
+    font-size: 21px !important;
+    top: 34px;
+    left: 12px;
+    right: 10px;
+    letter-spacing: -0.7px;
+  }
+  .consumer-poster .poster-topline {
+    left: 10px;
+    top: 10px;
+    font-size: 6px;
+  }
+  .consumer-poster .poster-topline > span:first-child {
+    padding: 3px 5px;
+  }
+  .consumer-poster .poster-footnote {
+    left: 12px;
+    bottom: 12px;
+    font-size: 6px;
+  }
+  .card-compact .consumer-poster.event-art .poster-title {
+    font-size: 13px !important;
+    top: 24px;
+    left: 8px;
+  }
+  .consumer-shell .detail-hero .consumer-poster .poster-title {
+    font-size: 31px !important;
+    top: 48px;
+    left: 20px;
+    max-width: 78%;
+  }
+  .consumer-shell .detail-hero .poster-topline {
+    left: 20px;
+    top: 17px;
+  }
+  .consumer-shell .detail-hero .poster-footnote {
+    left: 20px;
+    bottom: 18px;
+    font-size: 8px;
+  }
+}
+@media (max-width: 360px) {
+  .consumer-shell .living-hero h1 {
+    font-size: 24px;
+    letter-spacing: -0.8px;
+  }
+  .canvas-eyebrow {
+    font-size: 6px;
+  }
+  .living-hero-art {
+    width: 49%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .living-canvas *,
+  .living-canvas *:before,
+  .living-canvas *:after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Discovery page. Keep section sizing based on its rendered content. */
+.living-canvas .consumer-header .global-search,
+.living-canvas .consumer-header .consumer-avatar {
+  background: var(--surface-warm);
+  border-color: var(--border);
+}
+.living-canvas .consumer-header .global-search input {
+  color: var(--text-primary);
+}
+.living-canvas .consumer-subnav a {
+  font-size: 13px;
+}
+
+.living-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 42fr) minmax(0, 53fr);
+  gap: 0 5%;
+  padding: 8px 0;
+  align-items: center;
+}
+.living-hero-copy {
+  max-width: none;
+}
+.canvas-eyebrow {
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  margin-bottom: 9px;
+}
+.consumer-shell .living-hero h1 {
+  font-size: clamp(36px, 3.2vw, 42px);
+}
+.consumer-shell .living-hero p {
+  font-size: 14px;
+  margin-top: 8px;
+}
+.campaign-discover-link {
+  min-height: 44px;
+  font-size: 14px;
+  margin-top: 2px;
+}
+.living-hero-art {
+  position: relative;
+  width: min(100%, calc(216px * var(--scene-aspect)));
+  inset: auto;
+  justify-self: start;
+}
+.consumer-masthead {
+  position: relative;
+  z-index: 2;
+}
+.living-canvas .masthead-intro {
+  padding-block: 0;
+}
+.living-canvas[data-vibe='live-concert'] .consumer-masthead {
+  --stage-background: #211422;
+  --stage-ink: #fff8ed;
+  --stage-muted: #eeded6;
+  --stage-accent: #ffcf72;
+  background: var(--stage-background);
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-header,
+[data-vibe='live-concert'] .consumer-masthead .consumer-subnav {
+  background: transparent;
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-header-inner {
+  padding-block: 18px;
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-subnav {
+  position: relative;
+  z-index: 3;
+  border-top-color: #fff8ed25;
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-brand .logo,
+[data-vibe='live-concert'] .consumer-masthead .location-picker,
+[data-vibe='live-concert'] .consumer-masthead .location-picker strong,
+[data-vibe='live-concert'] .consumer-masthead .consumer-header-actions > a {
+  color: var(--stage-ink);
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-brand .logo-mark i {
+  background: var(--stage-ink);
+}
+[data-vibe='live-concert'] .consumer-masthead .location-picker {
+  border-left-color: #fff8ed35;
+}
+[data-vibe='live-concert'] .consumer-masthead .location-picker small,
+[data-vibe='live-concert'] .consumer-masthead .consumer-subnav a {
+  color: var(--stage-muted);
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-subnav a {
+  min-height: 46px;
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-subnav a[aria-current='page'] {
+  color: var(--stage-accent);
+  border-color: var(--stage-accent);
+}
+[data-vibe='live-concert'] .consumer-masthead .consumer-subnav a:focus-visible {
+  outline-offset: -2px;
+}
+[data-vibe='live-concert']
+  .consumer-masthead
+  :is(
+    .consumer-brand,
+    .location-picker,
+    .consumer-header-actions a,
+    .consumer-subnav a
+  ):focus-visible {
+  outline-color: var(--stage-ink);
+}
+.consumer-shell .mood-live-concert h1 {
+  font-size: clamp(42px, 5vw, 70px);
+  line-height: 1;
+  letter-spacing: -0.045em;
+  color: var(--stage-ink);
+}
+.consumer-shell .mood-live-concert p {
+  margin-top: 26px;
+  font-size: 15px;
+  max-width: 425px;
+  color: var(--stage-muted);
+}
+.mood-live-concert .campaign-discover-link {
+  gap: 16px;
+  margin-top: 18px;
+  padding-inline: 20px 14px;
+  min-height: 48px;
+  border-radius: 10px;
+  background: var(--brand);
+  color: var(--surface);
+  mask:
+    radial-gradient(circle at calc(100% - 44px) 0, transparent 4px, black 5px),
+    radial-gradient(circle at calc(100% - 44px) 100%, transparent 4px, black 5px);
+  mask-composite: intersect;
+}
+.mood-live-concert .campaign-discover-link svg {
+  width: 31px;
+  height: 28px;
+  padding-left: 12px;
+  border-left: 1px dashed #ffffff99;
+}
+.mood-live-concert .campaign-discover-link:focus-visible {
+  mask: none;
+}
+.concert-phrase {
+  display: block;
+  white-space: nowrap;
+}
+.concert-phrase em {
+  color: var(--stage-accent);
+  font:
+    italic 400 1.16em/0.92 'DM Serif Display',
+    Georgia,
+    serif;
+  letter-spacing: -0.03em;
+  position: relative;
+}
+.concert-phrase em::after {
+  content: '';
+  position: absolute;
+  width: 106%;
+  height: 0.19em;
+  left: -3%;
+  bottom: -0.048em;
+  background: url('/assets/artwork/print/brush.svg') center/100% 100% no-repeat;
+  transform: rotate(-2deg);
+}
+
+.mood-live-concert .campaign-discover-link:hover {
+  background: var(--brand-hover);
+  text-decoration: none;
+}
+.mood-live-concert {
+  min-height: 340px;
+  padding-block: 25px;
+  position: static;
+  isolation: auto;
+}
+.mood-live-concert::before {
+  content: none;
+}
+.mood-live-concert .canvas-eyebrow {
+  color: var(--stage-muted);
+}
+.mood-live-concert .campaign-discover-link:focus-visible {
+  outline-color: var(--stage-ink);
+}
+.mood-live-concert .living-hero-art {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(1160px, 76%);
+  max-width: none;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 86% 8%, #543044, transparent 60%);
+  mask-image: linear-gradient(to right, transparent, #000 45%);
+}
+.mood-live-concert .living-hero-art::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, #211422e8, #211422a6 30%, transparent 69%);
+}
+.mood-live-concert .scene-painting {
+  height: 100%;
+}
+.mood-live-concert .scene-painting picture {
+  position: absolute;
+  inset: clamp(58px, 4vw, 62px) 0 0;
+  height: auto;
+  mask-image: linear-gradient(transparent, #000 82px);
+}
+.mood-live-concert .scene-painting img {
+  object-fit: cover;
+  object-position: center top;
+}
+.living-canvas .canvas-discovery-content {
+  display: flow-root;
+  padding-block: 28px 42px;
+}
+.living-canvas .canvas-discovery-content > * {
+  margin-block: 0;
+}
+.living-canvas .canvas-discovery-content > * + * {
+  margin-top: 28px;
+}
+.living-canvas .interest-section {
+  padding-top: 0;
+}
+.living-canvas .market-section-heading {
+  margin-bottom: 12px;
+}
+.living-canvas .market-section-heading h2 {
+  font-size: 25px;
+}
+.living-canvas .market-section-heading > a {
+  font-size: 13px;
+}
+.living-canvas .illustrated-categories {
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 18px;
+  overflow: visible;
+  margin-inline: 0;
+  padding-inline: 0;
+}
+.living-canvas .illustrated-category {
+  font-size: 14px;
+  font-weight: 650;
+  gap: 10px;
+  padding: 0;
+  transition: color 160ms ease;
+}
+.living-canvas .canvas-discovery-content .illustrated-category:is(:hover, :focus-visible) {
+  color: var(--brand);
+}
+.living-canvas .illustrated-category:hover .category-tile-art {
+  transform: none;
+}
+.living-canvas .category-tile-art {
+  display: block;
+  aspect-ratio: 1.5;
+  border-radius: var(--radius-poster);
+  height: auto;
+  background: var(--surface-subtle);
+}
+.living-canvas .category-art > img,
+.living-canvas .category-business > img,
+.living-canvas .poster-art > .painted-artwork,
+.living-canvas .poster-business > .painted-artwork {
+  object-position: center 8%;
+}
+.category-community > img,
+.category-networking > img,
+.poster-community > .painted-artwork,
+.poster-networking > .painted-artwork {
+  object-position: center 23%;
+}
+
+.category-workshop > img,
+.poster-workshop > .painted-artwork {
+  object-position: center 57%;
+}
+@media (min-width: 701px) {
+  .detail-hero .consumer-poster > .painted-artwork {
+    object-position: center 64%;
+  }
+  .detail-hero .poster-community > .painted-artwork {
+    object-position: center 78%;
+  }
+}
+.living-canvas .market-card-info h3 {
+  font-size: 17px;
+}
+.living-canvas .event-date-line,
+.living-canvas .event-location,
+.living-canvas .market-price span {
+  font-size: 12px;
+}
+.living-canvas .event-rail,
+.living-canvas .market-event-grid {
+  gap: 16px;
+}
+.living-canvas .collection-single {
+  max-width: 610px;
+}
+.living-canvas .collection-single > :last-child {
+  display: block;
+  padding: 0;
+  overflow: visible;
+}
+.living-canvas .collection-single .card-compact {
+  display: grid;
+  grid-template-columns: minmax(100px, 30%) minmax(0, 1fr);
+  align-items: center;
+  padding: 12px;
+  gap: 16px;
+  border-radius: var(--radius-poster);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+}
+.living-canvas .collection-single .market-poster-wrap {
+  width: 100%;
+}
+.living-canvas .collection-single .consumer-poster {
+  aspect-ratio: 1.2;
+}
+
+.living-canvas .discovery-promos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr));
+  gap: 16px;
+  padding: 0;
+  overflow: visible;
+  margin-inline: 0;
+}
+.living-canvas .discovery-promos .discovery-promo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 43%);
+  align-items: center;
+  min-height: 192px;
+  min-width: 0;
+  overflow: hidden;
+  padding: 18px;
+  gap: 10px;
+}
+.living-canvas .discovery-promos .discovery-promo > div {
+  max-width: none;
+}
+.living-canvas .discovery-promos .discovery-promo > img {
+  position: static;
+  width: 100%;
+  height: 176px;
+  object-fit: contain;
+  border-radius: 0;
+}
+.living-canvas .promo-free {
+  background: var(--celebration-yellow);
+  --promo-ink: var(--free-heading);
+  --promo-copy: var(--free-copy);
+}
+.living-canvas .promo-minds {
+  background: var(--business-canvas);
+  --promo-ink: var(--deep-plum);
+  --promo-copy: var(--business-copy);
+}
+.living-canvas .discovery-promos h2 {
+  font-size: clamp(19px, 2vw, 27px);
+  line-height: 1.15;
+  color: var(--promo-ink);
+}
+.living-canvas .discovery-promos p,
+.living-canvas .discovery-promos .discovery-promo > div > span {
+  font-size: 13px;
+  color: var(--promo-copy);
+  margin-top: 8px;
+  line-height: 1.45;
+}
+.living-canvas .discovery-promos .discovery-promo > div > span {
+  color: var(--promo-ink);
+  font-weight: 750;
+}
+
+.living-canvas .city-discovery > div:last-child {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 120px), 1fr));
+  gap: 14px;
+}
+.living-canvas .city-discovery button {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 9px;
+  padding: 8px;
+  background: var(--surface-warm);
+  border: 1px solid var(--border);
+  text-align: left;
+}
+.living-canvas .city-discovery button img {
+  grid-column: 1 / -1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  border-radius: 7px;
+}
+.living-canvas .city-discovery button > span {
+  padding: 0 3px 3px;
+}
+.living-canvas .city-discovery button strong {
+  font-size: 14px;
+}
+.living-canvas .city-discovery button small {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.living-canvas .city-discovery button > svg:last-child {
+  display: block;
+  color: var(--brand);
+}
+.auth-visual {
+  background: var(--surface-warm) !important;
+}
+.living-canvas .seasonal-promos .discovery-promo {
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 44%);
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  min-height: 160px;
+}
+.living-canvas .seasonal-promos .discovery-promo > div {
+  max-width: none;
+}
+.living-canvas .seasonal-promos .discovery-promo > img {
+  position: static;
+  width: 100%;
+  height: 134px;
+  object-fit: cover;
+}
+.living-canvas .seasonal-promos .discovery-promo h2,
+.living-canvas .seasonal-promos .discovery-promo p,
+.living-canvas .seasonal-promos .discovery-promo > div > span {
+  color: var(--text-primary);
+}
+.living-canvas .market-event-card.card-standard .consumer-poster {
+  aspect-ratio: 1.4;
+}
+.market-event-card .consumer-poster :is(.poster-title, .poster-footnote) {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .living-hero {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0 8px;
+    padding: 12px 0 5px;
+  }
+  .canvas-eyebrow {
+    font-size: 9px;
+    margin-bottom: 7px;
+  }
+  .consumer-shell .living-hero h1 {
+    font-size: clamp(23px, 6.5vw, 29px);
+  }
+  .campaign-discover-link {
+    font-size: 12px;
+  }
+  .living-hero-art {
+    width: 100%;
+    justify-self: end;
+  }
+  .consumer-shell .mood-live-concert h1 {
+    font-size: clamp(27px, 8.15vw, 46px);
+    line-height: 1.06;
+  }
+  .mood-live-concert .campaign-discover-link {
+    gap: 10px;
+    margin-top: 21px;
+    min-height: 44px;
+    padding-left: 12px;
+    white-space: nowrap;
+  }
+  .mood-live-concert {
+    min-height: 254px;
+    padding-block: 18px;
+  }
+  [data-vibe='live-concert'] .consumer-masthead .consumer-header-inner {
+    padding-block: 13px;
+  }
+  [data-vibe='live-concert'] .consumer-masthead .consumer-subnav a {
+    min-height: 42px;
+  }
+  .mood-live-concert .living-hero-art {
+    width: 80%;
+    mask-image: linear-gradient(to right, transparent, #000 54%);
+  }
+  .mood-live-concert .living-hero-art::after {
+    background: linear-gradient(to bottom, #211422e8, #2114229c 36%, transparent 67%);
+  }
+  .mood-live-concert .scene-painting picture {
+    inset-block-start: 125px;
+  }
+  .mood-live-concert .scene-painting img {
+    object-position: 0 top;
+  }
+
+  .living-canvas .canvas-discovery-content {
+    padding-top: 18px;
+  }
+  .living-canvas .market-section-heading h2 {
+    font-size: 21px;
+  }
+  .living-canvas .market-section-heading > a {
+    font-size: 12px;
+  }
+  .living-canvas .illustrated-categories {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 9px;
+    padding: 0;
+    margin: 0;
+    overflow: visible;
+  }
+  .living-canvas .illustrated-category {
+    flex: initial;
+    font-size: 11px;
+    padding: 0;
+    gap: 5px;
+  }
+  .living-canvas .category-tile-art {
+    aspect-ratio: 1.5;
+  }
+  .living-canvas .city-discovery > div:last-child {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .living-canvas .discovery-promos .discovery-promo {
+    min-height: 148px;
+    padding: 14px;
+  }
+  .living-canvas .discovery-promos .discovery-promo > img {
+    height: 132px;
+  }
+  .living-canvas .discovery-promos p,
+  .living-canvas .discovery-promos .discovery-promo > div > span {
+    font-size: 12px;
+  }
+}
+
+.living-canvas {
+  --paper: var(--surface);
+  --perforation: var(--border);
+}
+.discovery-paper {
+  background: var(--surface);
+}
+.discovery-paper:focus {
+  outline: none;
+}
+.discovery-paper .market-section-heading > a {
+  margin-left: auto;
+}
+.discovery-paper .market-section-heading > a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.program-filters,
+.program-filters button,
+.program-controls,
+.program-controls button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.program-filters {
+  padding: 4px;
+  min-width: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.program-filters button {
+  flex-shrink: 0;
+  min-height: 36px;
+  border-radius: 24px;
+  padding-inline: 14px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  background: var(--surface);
+  border: 1px solid #d9d2cd;
+}
+.program-filters button[aria-pressed='true'] {
+  color: white;
+  background: var(--brand);
+  border-color: var(--brand);
+}
+.program-controls button {
+  background: var(--surface);
+  border: 1px solid var(--perforation);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  justify-content: center;
+}
+.program-controls button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.program-controls button:hover:enabled,
+.program-filters button[aria-pressed='false']:hover {
+  color: var(--brand);
+  border-color: var(--brand);
+}
+.upcoming-program h2,
+.program-controls {
+  flex-shrink: 0;
+}
+.living-canvas .upcoming-program .event-rail {
+  --gutter: 16px;
+  grid-auto-columns: calc((100% - 3 * var(--gutter)) / 4);
+  gap: var(--gutter);
+  padding: 3px 0 6px;
+  scrollbar-width: none;
+}
+[data-still='false'] .upcoming-program .event-rail {
+  scroll-behavior: smooth;
+}
+.card-ticket {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-banner);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 2px 4px #5f38110a;
+  transition: border-color var(--motion-normal);
+}
+.card-ticket:hover {
+  border-color: var(--perforation);
+}
+.card-ticket .market-poster-wrap,
+.card-ticket .consumer-poster.event-art {
+  border-radius: 15px 15px 0 0;
+  aspect-ratio: 1.62;
+}
+.card-ticket .poster-topline {
+  display: none;
+}
+.ticket-date {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  display: grid;
+  pointer-events: none;
+  text-align: center;
+  min-width: 47px;
+  background: var(--surface-warm);
+  color: var(--brand);
+  border-radius: 9px;
+  box-shadow: 0 2px 6px #21142221;
+  line-height: 1.12;
+  text-transform: uppercase;
+  font-weight: 800;
+  font-size: 11px;
+  letter-spacing: 0.045em;
+  padding: 7px 4px;
+}
+.ticket-date strong {
+  font-size: 21px;
+  color: var(--text-primary);
+  letter-spacing: -0.035em;
+}
+.card-ticket .save-event:not(.is-saved) {
+  color: var(--text-primary);
+}
+.card-ticket .market-card-info {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 14px 15px 12px;
+  overflow-wrap: anywhere;
+}
+.card-ticket .event-date-line {
+  color: var(--brand) !important;
+  white-space: normal;
+}
+.card-ticket .event-date-line svg {
+  flex-shrink: 0;
+}
+.card-ticket .event-date-line > span {
+  font-size: 11px;
+  white-space: nowrap;
+}
+.card-ticket .event-location {
+  margin-bottom: 14px;
+}
+.card-ticket .market-price {
+  position: relative;
+  margin-top: auto;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+.card-ticket .market-price > svg {
+  width: 30px;
+  height: 30px;
+  padding: 6px;
+  border-radius: 50%;
+  background: var(--brand-soft);
+}
+.card-ticket:hover .market-price > svg {
+  background: var(--brand);
+  color: white;
+}
+.card-ticket h3 a:focus-visible {
+  outline-offset: 2px;
+}
+.card-ticket h3 a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+.discovery-paper .market-collection > h2 {
+  margin-bottom: 16px;
+}
+.discovery-paper .organizer-highlight {
+  background: var(--surface-warm);
+}
+.organizer-strip .organizer-highlight small {
+  font-size: 12px;
+}
+.organizer-strip .organizer-highlight strong {
+  font-size: 15px;
+}
+.discovery-paper :is(.organizer-highlight, .city-discovery button):hover {
+  border-color: var(--brand);
+}
+.discovery-paper .host-invitation {
+  background: #281929;
+  border-radius: var(--radius-banner);
+  color: var(--surface-warm);
+  border: 0;
+  padding: 26px 32px;
+}
+.discovery-paper .host-invitation h2 {
+  margin: 0 0 6px;
+}
+.discovery-paper .host-invitation p {
+  font-size: 14px;
+  color: var(--editorial-canvas);
+}
+.discovery-paper .host-invitation .button {
+  background: var(--celebration-yellow);
+  color: var(--free-heading);
+  border: 0;
+  font-size: 14px;
+}
+.discovery-paper .host-invitation .button:hover {
+  background: var(--surface-warm);
+}
+.living-canvas .consumer-footer {
+  background: var(--surface-warm);
+}
+@media (min-width: 921px) {
+  .upcoming-program .event-rail:is([data-count='1'], [data-count='2']) {
+    grid-auto-columns: calc((100% - var(--gutter)) / 2);
+  }
+  .event-rail:is([data-count='1'], [data-count='2']) .card-ticket {
+    display: grid;
+    grid-template-columns: 42% minmax(0, 1fr);
+  }
+  .event-rail:is([data-count='1'], [data-count='2'])
+    :is(.market-poster-wrap, .consumer-poster.event-art) {
+    border-radius: 15px 0 0 15px;
+    aspect-ratio: auto;
+    height: 100%;
+  }
+  .event-rail:is([data-count='1'], [data-count='2']) .market-poster-wrap a {
+    position: absolute;
+    inset: 0;
+  }
+  .event-rail:is([data-count='1'], [data-count='2']) .market-price::before {
+    display: none;
+  }
+  .organizer-strip:has(.organizer-highlight:only-child) {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+  }
+  .organizer-strip:has(.organizer-highlight:only-child) > h2 {
+    margin: 0;
+  }
+  .organizer-strip .organizer-rail:has(.organizer-highlight:only-child) {
+    display: block;
+    width: min(42%, 440px);
+  }
+}
+@media (max-width: 1170px) {
+  .upcoming-program .market-section-heading {
+    flex-wrap: wrap;
+    gap: 8px 14px;
+  }
+  .upcoming-program h2 {
+    flex-shrink: 1;
+    overflow-wrap: anywhere;
+  }
+  .program-filters {
+    order: 4;
+    flex-basis: 100%;
+    margin-inline: -4px;
+  }
+  .living-canvas .upcoming-program .event-rail {
+    grid-auto-columns: calc((100% - 2 * var(--gutter)) / 3);
+  }
+  .living-canvas .illustrated-categories {
+    gap: 12px;
+  }
+  .living-canvas .illustrated-category {
+    font-size: 12px;
+  }
+}
+@media (max-width: 920px) {
+  .living-canvas .upcoming-program .event-rail {
+    grid-auto-columns: calc((100% - var(--gutter)) / 2);
+  }
+  .living-canvas .illustrated-category {
+    font-size: 11px;
+  }
+}
+@media (max-width: 700px) {
+  .living-canvas .canvas-discovery-content {
+    padding-block: 20px 28px;
+  }
+  .living-canvas .illustrated-categories {
+    gap: 11px 9px;
+  }
+
+  .living-canvas .canvas-discovery-content > * + * {
+    margin-top: 20px;
+  }
+  .program-controls {
+    display: none;
+  }
+  .upcoming-program .market-section-heading {
+    gap: 2px 6px;
+    margin-bottom: 6px;
+  }
+  .program-filters button {
+    padding-inline: 11px;
+    font-size: 12px;
+  }
+  .living-canvas .upcoming-program .event-rail {
+    --gutter: 12px;
+    grid-auto-columns: min(78%, 295px);
+  }
+  .card-ticket .market-price span {
+    order: initial;
+    flex-basis: auto;
+  }
+  .card-ticket .event-location {
+    min-height: auto;
+  }
+  .discovery-paper .host-invitation {
+    padding: 20px;
+  }
+}
+@media (max-width: 360px) {
+  .living-canvas .market-section-heading h2 {
+    font-size: 18px;
+  }
+  .living-canvas .market-section-heading > a {
+    font-size: 11px;
+  }
+  .mood-live-concert .campaign-discover-link {
+    gap: 7px;
+    padding-left: 10px;
+  }
+  .living-canvas .illustrated-category {
+    font-size: 10px;
+  }
+}
