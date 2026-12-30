@@ -6,15 +6,15 @@ Gather uses server-side rendering and an Express API. Deploy the web workspace a
 
 In **Workers & Pages**, create or connect the **Worker** named `gather` to this repository. If you use another Worker name, update `name` in `apps/web/wrangler.jsonc` to match. For a Git-connected build use these settings:
 
-| Setting                                  | Value                                              |
-| ---------------------------------------- | -------------------------------------------------- |
-| Branch                                   | `main`                                             |
-| Root directory                           | `apps/web`                                         |
-| Build command                            | `npm ci --include=dev && npm run build:cloudflare` |
-| Deploy command                           | `npm run deploy:cloudflare`                        |
-| Build variable `SKIP_DEPENDENCY_INSTALL` | `true`                                             |
+| Setting                                  | Value                                                             |
+| ---------------------------------------- | ----------------------------------------------------------------- |
+| Branch                                   | `main`                                                            |
+| Root directory                           | `apps/web`                                                        |
+| Build command                            | `npm --prefix ../.. ci --include=dev && npm run build:cloudflare` |
+| Deploy command                           | `npm run deploy:cloudflare`                                       |
+| Build variable `SKIP_DEPENDENCY_INSTALL` | `true`                                                            |
 
-The build runs `npm ci` from the workspace against the repository's root lockfile. Use Node 22.12 or newer. Configure these values under the Worker's **Settings → Variables and Secrets**:
+The install runs at the repository root so shared build tools such as TypeScript and dotenv are installed. Use Node 22.12 or newer. Configure these values under the Worker's **Settings → Variables and Secrets**:
 
 - `API_INTERNAL_URL` is the HTTPS origin of the running backend, for example `https://api.example.com`. Use an origin with no extra path and a separate hostname from the Worker. If you use the Compose stack, publish its loopback web service on this hostname through a TLS ingress or Cloudflare Tunnel. The existing Next.js rewrite routes its API traffic to the private Express container.
 - `WEB_ORIGIN` is the exact public address of the Worker, for example `https://events.example.com`. Set the same value on the API host for login and checkout. Use one canonical origin for the live site.

@@ -7,9 +7,10 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
-      - run: npm ci
-      - run: npm run build:cloudflare -w @gather/web
-      - run: npm run deploy:cloudflare -w @gather/web -- --dry-run
+      - run: npm --prefix ../.. ci --include=dev && npm run build:cloudflare
+        working-directory: apps/web
+      - run: npm run deploy:cloudflare -- --dry-run
+        working-directory: apps/web
   verify:
     runs-on: ubuntu-latest
     services:
