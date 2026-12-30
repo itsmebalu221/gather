@@ -58,7 +58,7 @@ services:
     build: {context: ., target: migrate}
     environment:
       DATABASE_URL: ${MIGRATION_DATABASE_URL:?Set MIGRATION_DATABASE_URL}
-    command: [sh, -c, 'npx prisma migrate deploy && psql "$$DATABASE_URL" -v ON_ERROR_STOP=1 -f /app/ops/runtime-grants.sql']
+    command: [sh, -ec, 'npx prisma migrate deploy && node scripts/apply-runtime-grants.mjs']
     depends_on:
       postgres: {condition: service_healthy}
   api:

@@ -4,6 +4,8 @@
   "scripts": {
     "dev": "node ../../scripts/web.mjs dev --hostname 127.0.0.1",
     "build": "node ../../scripts/web.mjs build --webpack",
+    "build:cloudflare": "opennextjs-cloudflare build",
+    "deploy:cloudflare": "wrangler deploy",
     "start": "node ../../scripts/web.mjs start --hostname 0.0.0.0",
     "typecheck": "tsc --noEmit"
   },
@@ -15,7 +17,7 @@
     "@zxing/browser": "^0.2.1",
     "clsx": "^2.1.1",
     "lucide-react": "^0.562.0",
-    "next": "16.5.1",
+    "next": "16.5.2",
     "react": "^19.2.3",
     "react-dom": "^19.2.3",
     "react-hook-form": "^7.71.1",
@@ -26,6 +28,8 @@
     "@tailwindcss/postcss": "^4.1.18",
     "@types/react": "^19.2.10",
     "@types/react-dom": "^19.2.3",
-    "tailwindcss": "^4.1.18"
+    "tailwindcss": "^4.1.18",
+    "@opennextjs/cloudflare": "1.21.2",
+    "wrangler": "4.160.1"
   }
 }

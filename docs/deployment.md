@@ -1,5 +1,30 @@
 # Deployment
 
+## Cloudflare Workers
+
+Gather uses server-side rendering and an Express API. Deploy the web workspace as a Worker and run the API, background worker, PostgreSQL and Redis on the Node host described below. The Worker keeps browser API requests on the site's origin and forwards `/api/*` to the HTTPS API origin. The backend also serves uploaded media, tickets and payment webhooks.
+
+In **Workers & Pages**, create or connect the **Worker** named `gather` to this repository. If you use another Worker name, update `name` in `apps/web/wrangler.jsonc` to match. For a Git-connected build use these settings:
+
+| Setting                                  | Value                                              |
+| ---------------------------------------- | -------------------------------------------------- |
+| Branch                                   | `main`                                             |
+| Root directory                           | `apps/web`                                         |
+| Build command                            | `npm ci --include=dev && npm run build:cloudflare` |
+| Deploy command                           | `npm run deploy:cloudflare`                        |
+| Build variable `SKIP_DEPENDENCY_INSTALL` | `true`                                             |
+
+The build runs `npm ci` from the workspace against the repository's root lockfile. Use Node 22.12 or newer. Configure these values under the Worker's **Settings → Variables and Secrets**:
+
+- `API_INTERNAL_URL` is the HTTPS origin of the running backend, for example `https://api.example.com`. Use an origin with no extra path and a separate hostname from the Worker. If you use the Compose stack, publish its loopback web service on this hostname through a TLS ingress or Cloudflare Tunnel. The existing Next.js rewrite routes its API traffic to the private Express container.
+- `WEB_ORIGIN` is the exact public address of the Worker, for example `https://events.example.com`. Set the same value on the API host for login and checkout. Use one canonical origin for the live site.
+
+Set `WEB_ORIGIN` in **Build variables and secrets** as well for metadata generated during the build. Database, session, Redis, SMTP, storage and payment credentials belong on the API host.
+
+After deploying, verify `/api/v1/ready` through the Worker URL and test sign-in. A 503 with “The Gather API origin is not configured” means the runtime origin is missing or invalid. A 502 with “The Gather API could not be reached” means to check the API hostname, TLS and readiness. If you already run the entire Compose stack, you can also use Cloudflare Tunnel to publish the web service on port 3000 directly.
+
+[Cloudflare Workers Builds configuration](https://developers.cloudflare.com/workers/ci-cd/builds/configuration/)
+
 ## Separate environments and secrets
 
 Use isolated PostgreSQL, Redis, storage, Cashfree accounts/keys, SMTP credentials and application keys for development, staging and production. `.env.example` is for local work; `.env.production.example` is the production template. Actual environment files are ignored by Git and excluded from builds. Keep secrets in your host's secret manager. See [launch checklist](launch-checklist.md) for required accounts and business configuration.

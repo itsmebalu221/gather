@@ -9,3 +9,7 @@ node_modules
 test-results
 playwright-report
 coverage
+**/.open-next
+**/.wrangler
+**/.dev.vars
+**/.dev.vars.*

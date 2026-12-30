@@ -13,3 +13,7 @@ test-results/
 *.tsbuildinfo
 
 tmp/
+.open-next/
+.wrangler/
+.dev.vars
+.dev.vars.*
